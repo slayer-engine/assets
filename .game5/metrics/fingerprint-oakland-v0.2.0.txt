@@ -15,9 +15,9 @@ total code 3980 tests 2700 statements 1240 covered 1037 coverage 83.6 declared 9
 sha256 38d8506d935e5eef20d95645f658a94d48a69ebbc6ce1fb7bf368119fdf7aa35
 
 unhashed
-timing icons 0.256s
-timing oakland 0.239s
-timing rigs/members 0.165s
-timing rigs/skin 0.149s
-timing rigs/voxels 0.232s
-timing rigs/wave 0.213s
+timing icons (sealed)
+timing oakland (sealed)
+timing rigs/members (sealed)
+timing rigs/skin (sealed)
+timing rigs/voxels (sealed)
+timing rigs/wave (sealed)
