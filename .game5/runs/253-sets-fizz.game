@@ -1,0 +1,1 @@
+sets-fizz . :: sh tools/assess.sh sets/fizz.yaml

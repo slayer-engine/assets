@@ -1,0 +1,28 @@
+# 0.1 m voxels. A small red timber house with a zinc-coloured roof.
+# West is the courtyard frontage. The glass is a painted exterior proxy.
+dims: [90, 126, 68]
+keep: grounded
+palette:
+  1: [109, 40, 30]
+  2: [69, 78, 82]
+  3: [205, 196, 172]
+  4: [71, 68, 61]
+  5: [48, 64, 66]
+  6: [41, 29, 23]
+ops:
+  - fill: {box: {min: [3, 3, 0], max: [87, 123, 10]}, paint: 4}
+  - fill: {box: {min: [3, 3, 10], max: [87, 123, 66]}, paint: 1}
+  - fill: {box: {min: [0, 0, 44], max: [90, 126, 68]}, paint: 2}
+  - carve: {ellipsoid: {centre: [-447214, 63, 894471], radii: [1000000, 1000000, 1000000]}}
+  - carve: {ellipsoid: {centre: [447304, 63, 894471], radii: [1000000, 1000000, 1000000]}}
+  - fill: {box: {min: [2, 12, 22], max: [4, 42, 39]}, paint: 3}
+  - fill: {box: {min: [1, 14, 24], max: [3, 40, 37]}, paint: 5}
+  - fill: {box: {min: [0, 26, 24], max: [2, 27, 37]}, paint: 3}
+  - fill: {box: {min: [2, 51, 10], max: [4, 75, 37]}, paint: 3}
+  - fill: {box: {min: [1, 53, 10], max: [3, 73, 35]}, paint: 6}
+  - fill: {box: {min: [2, 84, 22], max: [4, 114, 39]}, paint: 3}
+  - fill: {box: {min: [1, 86, 24], max: [3, 112, 37]}, paint: 5}
+  - fill: {box: {min: [0, 99, 24], max: [2, 100, 37]}, paint: 3}
+  - fill: {box: {min: [29, 2, 21], max: [61, 4, 38]}, paint: 3}
+  - fill: {box: {min: [31, 1, 23], max: [59, 3, 36]}, paint: 5}
+  - fill: {box: {min: [63, 89, 40], max: [71, 97, 67]}, paint: 4}

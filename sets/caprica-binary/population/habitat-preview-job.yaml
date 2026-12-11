@@ -1,0 +1,6 @@
+"$schema": https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {set: habitat.yaml}
+camera: {name: habitat-overview}
+film: {width: 640, height: 360, rays: 1}
+outputs:
+  picture: ../../../out/caprica-population/habitat-preview-v2.png

@@ -1,0 +1,4 @@
+PRIMA Observatory
+Source page: https://prima.ipac.caltech.edu/page/observatory
+Table excerpt: Telescope | 1.8-m | all aluminum | 4.5 Kelvin
+Retrieved from the live page on 2026-11-17 for source verification.

@@ -1,0 +1,1 @@
+sets-swarm . :: sh tools/assess.sh sets/swarm.yaml

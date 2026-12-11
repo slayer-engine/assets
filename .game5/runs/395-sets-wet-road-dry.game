@@ -1,0 +1,1 @@
+sets-wet-road-dry . :: sh tools/assess.sh sets/wet-road-dry.yaml

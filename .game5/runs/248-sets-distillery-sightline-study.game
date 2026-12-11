@@ -1,0 +1,1 @@
+sets-distillery-sightline-study . :: sh tools/assess.sh sets/distillery/sightline-study.yaml

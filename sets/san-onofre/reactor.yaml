@@ -1,0 +1,273 @@
+version: gadget-assembly/v1
+name: san-onofre-reactor
+title: San Onofre reactor and primary system
+sources:
+  - https://newsroom.edison.com/stories/nuclear-plant-veterans-lead-safe-defueling-of-unit-2
+  - https://ia.cpuc.ca.gov/Environment/Info/aspen/sanonofre/sanonofre.htm
+  - https://ia.cpuc.ca.gov/environment/info/aspen/sanonofre/pea/PEA%2001.pdf
+  - https://ww2.nrc.gov/sites/default/files/doc_library/cdn/legacy/reading-rm/basic-ref/students/for-educators/04.pdf
+geometry-notes: "Visual reconstruction: 217 fuel assemblies each shown with nine representative rods and structural parts; exact dimensions, internal layout, materials and pipe routing are illustrative. Not a full rod inventory or engineering model. Two steam generators per unit."
+drives: {inspection: {hz: 1}}
+parts:
+  - id: vessel
+    parts:
+      - {id: shell, at: [0, 3, 0], rotate-deg: [-90, 0, 0], cover: true, solid: {kind: ring, finish: casting, radius: 2.45, bore: 2.22, length: 7}}
+      - {id: lower-head, at: [0, -0.55, 0], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: casting, radius: 2.45, length: 0.4}}
+      - {id: head, at: [0, 6.65, 0], rotate-deg: [-90, 0, 0], cover: true, solid: {kind: cylinder, finish: casting, radius: 2.5, length: 0.5}}
+      - {id: flange, at: [0, 6.3, 0], rotate-deg: [-90, 0, 0], solid: {kind: ring, finish: steel, radius: 2.7, bore: 2.17, length: 0.3}}
+      - id: flange-studs
+        at: [0, 6.45, 0]
+        rotate-deg: [-90, 0, 0]
+        parts:
+          - {id: stud, at: [0, 2.57, 0], repeat: {count: 48, turn-deg: 7.5}, solid: {kind: cylinder, finish: steel, radius: 0.055, length: 0.45}}
+  - id: core
+    parts:
+      - id: row-1
+        at: [-0.880, 0, -1.540]
+        repeat: {count: 9, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-2
+        at: [-1.100, 0, -1.320]
+        repeat: {count: 11, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-3
+        at: [-1.320, 0, -1.100]
+        repeat: {count: 13, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-4
+        at: [-1.540, 0, -0.880]
+        repeat: {count: 15, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-5
+        at: [-1.540, 0, -0.660]
+        repeat: {count: 15, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-6
+        at: [-1.760, 0, -0.440]
+        repeat: {count: 17, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-7
+        at: [-1.980, 0, -0.220]
+        repeat: {count: 19, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-8
+        at: [-1.980, 0, 0.000]
+        repeat: {count: 19, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-9
+        at: [-1.980, 0, 0.220]
+        repeat: {count: 19, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-10
+        at: [-1.760, 0, 0.440]
+        repeat: {count: 17, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-11
+        at: [-1.540, 0, 0.660]
+        repeat: {count: 15, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-12
+        at: [-1.540, 0, 0.880]
+        repeat: {count: 15, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-13
+        at: [-1.320, 0, 1.100]
+        repeat: {count: 13, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-14
+        at: [-1.100, 0, 1.320]
+        repeat: {count: 11, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+      - id: row-15
+        at: [-0.880, 0, 1.540]
+        repeat: {count: 9, step: [0.22, 0, 0]}
+        parts:
+          - {id: bottom-nozzle, at: [0, 0.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: top-nozzle, at: [0, 4.05, 0], solid: {kind: box, finish: steel, size: [0.19, 0.1, 0.19]}}
+          - {id: spacer-grid, at: [0, 2.05, 0], solid: {kind: box, finish: fin, size: [0.19, 0.05, 0.19]}}
+          - id: rod-row
+            at: [-0.06, 2.05, -0.06]
+            repeat: {count: 3, step: [0.06, 0, 0]}
+            parts:
+              - {id: fuel-rod, rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [0, 0, 0.06]}, solid: {kind: cylinder, finish: steel, radius: 0.009, length: 3.9}}
+  - id: steam-generator-left
+    at: [-6, 0, 0]
+    parts:
+      - {id: shell, at: [0, 9.9, 0], rotate-deg: [-90, 0, 0], cover: true, solid: {kind: ring, finish: casting, radius: 2.13, bore: 1.95, length: 19.5}}
+      - {id: lower-plenum, at: [0, 0.5, 0], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: casting, radius: 1.8, length: 0.7}}
+      - {id: tube-sheet, at: [0, 1.2, 0], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: steel, radius: 1.58, length: 0.18}}
+      - {id: tube-bank, at: [-1.2, 10, -1.2], repeat: {count: 12, step: [0.2, 0, 0]}, parts: [{id: tube, rotate-deg: [-90, 0, 0], repeat: {count: 12, step: [0, 0, 0.2]}, solid: {kind: cylinder, finish: steel, radius: 0.025, length: 17}}]}
+      - {id: upper-shell, at: [0, 17, 0], rotate-deg: [-90, 0, 0], cover: true, solid: {kind: ring, finish: casting, radius: 3.35, bore: 3.15, length: 5}}
+      - id: tube-bend-row
+        at: [-1.1, 18.5, -1.2]
+        repeat: {count: 6, step: [0.4, 0, 0]}
+        parts:
+          - {id: bend, repeat: {count: 12, step: [0, 0, 0.2]}, solid: {kind: ring, finish: steel, radius: 0.1, bore: 0.075, length: 0.05, sweep-deg: 180}}
+  - id: coolant-pump-left
+    at: [-3.5, 1, 3]
+    parts:
+      - {id: casing, rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: casting, radius: 0.75, length: 1.8}}
+      - {id: motor, at: [0, 1.4, 0], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: dark, radius: 0.55, length: 1.2}}
+  - id: coolant-pump-left-rear
+    at: [-3.5, 1, -3]
+    parts:
+      - {id: casing, rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: casting, radius: 0.75, length: 1.8}}
+      - {id: motor, at: [0, 1.4, 0], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: dark, radius: 0.55, length: 1.2}}
+  - id: steam-generator-right
+    at: [6, 0, 0]
+    parts:
+      - {id: shell, at: [0, 9.9, 0], rotate-deg: [-90, 0, 0], cover: true, solid: {kind: ring, finish: casting, radius: 2.13, bore: 1.95, length: 19.5}}
+      - {id: lower-plenum, at: [0, 0.5, 0], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: casting, radius: 1.8, length: 0.7}}
+      - {id: tube-sheet, at: [0, 1.2, 0], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: steel, radius: 1.58, length: 0.18}}
+      - {id: tube-bank, at: [-1.2, 10, -1.2], repeat: {count: 12, step: [0.2, 0, 0]}, parts: [{id: tube, rotate-deg: [-90, 0, 0], repeat: {count: 12, step: [0, 0, 0.2]}, solid: {kind: cylinder, finish: steel, radius: 0.025, length: 17}}]}
+      - {id: upper-shell, at: [0, 17, 0], rotate-deg: [-90, 0, 0], cover: true, solid: {kind: ring, finish: casting, radius: 3.35, bore: 3.15, length: 5}}
+      - id: tube-bend-row
+        at: [-1.1, 18.5, -1.2]
+        repeat: {count: 6, step: [0.4, 0, 0]}
+        parts:
+          - {id: bend, repeat: {count: 12, step: [0, 0, 0.2]}, solid: {kind: ring, finish: steel, radius: 0.1, bore: 0.075, length: 0.05, sweep-deg: 180}}
+  - id: coolant-pump-right
+    at: [3.5, 1, 3]
+    parts:
+      - {id: casing, rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: casting, radius: 0.75, length: 1.8}}
+      - {id: motor, at: [0, 1.4, 0], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: dark, radius: 0.55, length: 1.2}}
+  - id: coolant-pump-right-rear
+    at: [3.5, 1, -3]
+    parts:
+      - {id: casing, rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: casting, radius: 0.75, length: 1.8}}
+      - {id: motor, at: [0, 1.4, 0], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: dark, radius: 0.55, length: 1.2}}
+  - id: pressurizer
+    at: [0, 0, -7]
+    parts:
+      - {id: shell, at: [0, 6, 0], rotate-deg: [-90, 0, 0], cover: true, solid: {kind: ring, finish: casting, radius: 1.1, bore: 0.95, length: 11}}
+      - {id: base, at: [0, 0.5, 0], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: casting, radius: 1.1, length: 0.5}}
+      - {id: top, at: [0, 11.5, 0], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: casting, radius: 1.1, length: 0.5}}
+  - id: primary-piping
+    parts:
+      - {id: left-hot-leg, at: [-4.1, 3.4, 0], rotate-deg: [0, 90, 0], solid: {kind: ring, finish: steel, radius: 0.52, bore: 0.43, length: 3.2}}
+      - {id: right-hot-leg, at: [4.1, 3.4, 0], rotate-deg: [0, 90, 0], solid: {kind: ring, finish: steel, radius: 0.52, bore: 0.43, length: 3.2}}
+      - {id: left-cold-leg, at: [-3.4, 1, 1.8], rotate-deg: [0, 90, 0], solid: {kind: ring, finish: fin, radius: 0.4, bore: 0.32, length: 2}}
+      - {id: right-cold-leg, at: [3.4, 1, 1.8], rotate-deg: [0, 90, 0], solid: {kind: ring, finish: fin, radius: 0.4, bore: 0.32, length: 2}}
+      - {id: pressurizer-surge-line, at: [0, 2.8, -4.5], solid: {kind: ring, finish: steel, radius: 0.3, bore: 0.23, length: 4}}
+  - id: vessel-internals
+    parts:
+      - {id: core-barrel, at: [0, 2.1, 0], rotate-deg: [-90, 0, 0], cover: true, solid: {kind: ring, finish: steel, radius: 2.15, bore: 2.04, length: 4.4}}
+      - {id: lower-support, at: [0, -0.1, 0], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: steel, radius: 2.1, length: 0.18}}
+      - {id: upper-support, at: [0, 4.32, 0], rotate-deg: [-90, 0, 0], cover: true, solid: {kind: ring, finish: steel, radius: 2.1, bore: 1.8, length: 0.3}}
+      - id: control-drive-grid
+        at: [-1.4, 5, -1.4]
+        repeat: {count: 8, step: [0.4, 0, 0]}
+        parts:
+          - {id: drive, rotate-deg: [-90, 0, 0], repeat: {count: 8, step: [0, 0, 0.4]}, solid: {kind: cylinder, finish: dark, radius: 0.035, length: 2.1}}

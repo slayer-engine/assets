@@ -1,0 +1,1 @@
+sets-vanguard-anchor-interrupted . :: sh tools/assess.sh sets/vanguard/anchor-interrupted.yaml

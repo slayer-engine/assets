@@ -1,0 +1,1 @@
+sets-widow-smoke . :: sh tools/assess.sh sets/widow-smoke.yaml

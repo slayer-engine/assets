@@ -1,0 +1,1 @@
+sets-midwest-detail . :: sh tools/assess.sh sets/midwest-detail.yaml

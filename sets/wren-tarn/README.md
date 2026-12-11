@@ -1,0 +1,5 @@
+# Wren Tarn
+
+Wren Tarn is a fictional alpine lake with native spruce forest, a rock-lined shore and graded alpine snowfields under warm side light. The water traces reflections from the same lake, sky and placed objects. The overview camera sits 3.28 m above the mean water and the camera by the dock sits 1.44 m above it. The native civil survey floatplane is available separately for composing into an open-water scene. [Environment](alpine-lake.set.yaml) · [Terrain and rooted placement generator](source/make-alpine.go)
+
+The Go generator emits the three terrain GLBs and the native forest placement snippet in its working directory. All 456 tree instances use Slayer's embedded botanical forms through the checked local conifer profile. The four nearest detailed trees and 76 additional quick trees retain their original positions. Mid-distance clumps and distant hulls give both banks continuous cover. The timber dock is carried from the original study. [Lake metadata](alpine-lake.set.native.yaml) · [Aircraft](survey-floatplane.vehicle.yaml) · [Aircraft metadata](survey-floatplane.vehicle.native.yaml) · [Scale references](AIRCRAFT.md)

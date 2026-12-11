@@ -1,0 +1,697 @@
+# Original fictional alpine cover study. Map coordinates are east/north/up metres.
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Wren Tarn
+  setting: space
+  light: none
+  seed: 74
+  renderer: cpu
+  film: {width: 1536, height: 864, rays: 3, wide: 63, exposure: 1.13}
+  cameras:
+    lake-overlook:
+      title: "A full-width view across the lake and its reflection"
+      location: {at: [-0.4, -22.0, 3.28]}
+      orientation: {look_at: [2.2, 68.0, 4.75]}
+    dock-height:
+      title: "A lower open-water perspective beside the timber dock"
+      location: {at: [-0.4, -22.0, 1.44]}
+      orientation: {look_at: [2.2, 68.0, 3.18]}
+  world:
+    unit: 1
+    materials:
+      tarn-water:
+        colour: {srgb_linear: [0.015, 0.048, 0.073]}
+        clear: {through: 1, index: 1.333, gloss: 1, rank: 0, extinction-per-metre: [0.48, 0.13, 0.083]}
+        source: "Art-directed freshwater hue and optical index."
+      headland-tone-00: {colour: {srgb_linear: [0.2640, 0.2180, 0.1520]}, source: eye}
+      headland-tone-01: {colour: {srgb_linear: [0.2556, 0.2152, 0.1490]}, source: eye}
+      headland-tone-02: {colour: {srgb_linear: [0.2473, 0.2123, 0.1460]}, source: eye}
+      headland-tone-03: {colour: {srgb_linear: [0.2389, 0.2095, 0.1430]}, source: eye}
+      headland-tone-04: {colour: {srgb_linear: [0.2305, 0.2067, 0.1400]}, source: eye}
+      headland-tone-05: {colour: {srgb_linear: [0.2221, 0.2038, 0.1370]}, source: eye}
+      headland-tone-06: {colour: {srgb_linear: [0.2137, 0.2010, 0.1340]}, source: eye}
+      headland-tone-07: {colour: {srgb_linear: [0.2054, 0.1982, 0.1310]}, source: eye}
+      headland-tone-08: {colour: {srgb_linear: [0.1970, 0.1953, 0.1280]}, source: eye}
+      headland-tone-09: {colour: {srgb_linear: [0.1886, 0.1925, 0.1250]}, source: eye}
+      headland-tone-10: {colour: {srgb_linear: [0.1803, 0.1897, 0.1220]}, source: eye}
+      headland-tone-11: {colour: {srgb_linear: [0.1719, 0.1868, 0.1190]}, source: eye}
+      headland-tone-12: {colour: {srgb_linear: [0.1635, 0.1840, 0.1160]}, source: eye}
+      headland-tone-13: {colour: {srgb_linear: [0.1551, 0.1812, 0.1130]}, source: eye}
+      headland-tone-14: {colour: {srgb_linear: [0.1467, 0.1783, 0.1100]}, source: eye}
+      headland-tone-15: {colour: {srgb_linear: [0.1384, 0.1755, 0.1070]}, source: eye}
+      headland-tone-16: {colour: {srgb_linear: [0.1300, 0.1727, 0.1040]}, source: eye}
+      headland-tone-17: {colour: {srgb_linear: [0.1216, 0.1698, 0.1010]}, source: eye}
+      headland-tone-18: {colour: {srgb_linear: [0.1133, 0.1670, 0.0980]}, source: eye}
+      headland-tone-19: {colour: {srgb_linear: [0.1049, 0.1642, 0.0950]}, source: eye}
+      headland-tone-20: {colour: {srgb_linear: [0.0965, 0.1613, 0.0920]}, source: eye}
+      headland-tone-21: {colour: {srgb_linear: [0.0881, 0.1585, 0.0890]}, source: eye}
+      headland-tone-22: {colour: {srgb_linear: [0.0798, 0.1557, 0.0860]}, source: eye}
+      headland-tone-23: {colour: {srgb_linear: [0.0714, 0.1528, 0.0830]}, source: eye}
+      headland-tone-24: {colour: {srgb_linear: [0.0630, 0.1500, 0.0800]}, source: eye}
+      foothill-tone-00: {colour: {srgb_linear: [0.1810, 0.2190, 0.2710]}, source: eye}
+      foothill-tone-01: {colour: {srgb_linear: [0.2053, 0.2423, 0.2930]}, source: eye}
+      foothill-tone-02: {colour: {srgb_linear: [0.2297, 0.2657, 0.3151]}, source: eye}
+      foothill-tone-03: {colour: {srgb_linear: [0.2540, 0.2890, 0.3371]}, source: eye}
+      foothill-tone-04: {colour: {srgb_linear: [0.2783, 0.3123, 0.3592]}, source: eye}
+      foothill-tone-05: {colour: {srgb_linear: [0.3027, 0.3357, 0.3812]}, source: eye}
+      foothill-tone-06: {colour: {srgb_linear: [0.3270, 0.3590, 0.4032]}, source: eye}
+      foothill-tone-07: {colour: {srgb_linear: [0.3513, 0.3823, 0.4253]}, source: eye}
+      foothill-tone-08: {colour: {srgb_linear: [0.3757, 0.4057, 0.4473]}, source: eye}
+      foothill-tone-09: {colour: {srgb_linear: [0.4000, 0.4290, 0.4694]}, source: eye}
+      foothill-tone-10: {colour: {srgb_linear: [0.4243, 0.4523, 0.4914]}, source: eye}
+      foothill-tone-11: {colour: {srgb_linear: [0.4487, 0.4757, 0.5135]}, source: eye}
+      foothill-tone-12: {colour: {srgb_linear: [0.4730, 0.4990, 0.5355]}, source: eye}
+      foothill-tone-13: {colour: {srgb_linear: [0.4973, 0.5223, 0.5575]}, source: eye}
+      foothill-tone-14: {colour: {srgb_linear: [0.5217, 0.5457, 0.5796]}, source: eye}
+      foothill-tone-15: {colour: {srgb_linear: [0.5460, 0.5690, 0.6016]}, source: eye}
+      foothill-tone-16: {colour: {srgb_linear: [0.5703, 0.5923, 0.6237]}, source: eye}
+      foothill-tone-17: {colour: {srgb_linear: [0.5947, 0.6157, 0.6457]}, source: eye}
+      foothill-tone-18: {colour: {srgb_linear: [0.6190, 0.6390, 0.6678]}, source: eye}
+      foothill-tone-19: {colour: {srgb_linear: [0.6433, 0.6623, 0.6898]}, source: eye}
+      foothill-tone-20: {colour: {srgb_linear: [0.6677, 0.6857, 0.7118]}, source: eye}
+      foothill-tone-21: {colour: {srgb_linear: [0.6920, 0.7090, 0.7339]}, source: eye}
+      foothill-tone-22: {colour: {srgb_linear: [0.7163, 0.7323, 0.7559]}, source: eye}
+      foothill-tone-23: {colour: {srgb_linear: [0.7407, 0.7557, 0.7780]}, source: eye}
+      foothill-tone-24: {colour: {srgb_linear: [0.7650, 0.7790, 0.8000]}, source: eye}
+      summit-tone-00: {colour: {srgb_linear: [0.2840, 0.3470, 0.4480]}, source: eye}
+      summit-tone-01: {colour: {srgb_linear: [0.3111, 0.3700, 0.4645]}, source: eye}
+      summit-tone-02: {colour: {srgb_linear: [0.3382, 0.3931, 0.4810]}, source: eye}
+      summit-tone-03: {colour: {srgb_linear: [0.3654, 0.4161, 0.4975]}, source: eye}
+      summit-tone-04: {colour: {srgb_linear: [0.3925, 0.4392, 0.5140]}, source: eye}
+      summit-tone-05: {colour: {srgb_linear: [0.4196, 0.4622, 0.5305]}, source: eye}
+      summit-tone-06: {colour: {srgb_linear: [0.4467, 0.4852, 0.5470]}, source: eye}
+      summit-tone-07: {colour: {srgb_linear: [0.4739, 0.5083, 0.5635]}, source: eye}
+      summit-tone-08: {colour: {srgb_linear: [0.5010, 0.5313, 0.5800]}, source: eye}
+      summit-tone-09: {colour: {srgb_linear: [0.5281, 0.5544, 0.5965]}, source: eye}
+      summit-tone-10: {colour: {srgb_linear: [0.5553, 0.5774, 0.6130]}, source: eye}
+      summit-tone-11: {colour: {srgb_linear: [0.5824, 0.6005, 0.6295]}, source: eye}
+      summit-tone-12: {colour: {srgb_linear: [0.6095, 0.6235, 0.6460]}, source: eye}
+      summit-tone-13: {colour: {srgb_linear: [0.6366, 0.6465, 0.6625]}, source: eye}
+      summit-tone-14: {colour: {srgb_linear: [0.6638, 0.6696, 0.6790]}, source: eye}
+      summit-tone-15: {colour: {srgb_linear: [0.6909, 0.6926, 0.6955]}, source: eye}
+      summit-tone-16: {colour: {srgb_linear: [0.7180, 0.7157, 0.7120]}, source: eye}
+      summit-tone-17: {colour: {srgb_linear: [0.7451, 0.7387, 0.7285]}, source: eye}
+      summit-tone-18: {colour: {srgb_linear: [0.7722, 0.7618, 0.7450]}, source: eye}
+      summit-tone-19: {colour: {srgb_linear: [0.7994, 0.7848, 0.7615]}, source: eye}
+      summit-tone-20: {colour: {srgb_linear: [0.8265, 0.8078, 0.7780]}, source: eye}
+      summit-tone-21: {colour: {srgb_linear: [0.8536, 0.8309, 0.7945]}, source: eye}
+      summit-tone-22: {colour: {srgb_linear: [0.8807, 0.8539, 0.8110]}, source: eye}
+      summit-tone-23: {colour: {srgb_linear: [0.9079, 0.8770, 0.8275]}, source: eye}
+      summit-tone-24: {colour: {srgb_linear: [0.9350, 0.9000, 0.8440]}, source: eye}
+      fastener: {colour: {srgb_linear: [0.087, 0.101, 0.106]}, source: "Original artistic Wren Tarn palette"}
+      timber: {colour: {srgb_linear: [0.344, 0.19, 0.105]}, source: "Original artistic Wren Tarn palette"}
+      timber-end: {colour: {srgb_linear: [0.184, 0.093, 0.052]}, source: "Original artistic Wren Tarn palette"}
+      timber-light: {colour: {srgb_linear: [0.45, 0.267, 0.151]}, source: "Original artistic Wren Tarn palette"}
+      timber-old: {colour: {srgb_linear: [0.28, 0.208, 0.144]}, source: "Original artistic Wren Tarn palette"}
+      timber-warm: {colour: {srgb_linear: [0.429, 0.221, 0.119]}, source: "Original artistic Wren Tarn palette"}
+    ocean:
+      material: tarn-water
+      middle: [0, 0, 0]
+      unbounded: true
+      sea:
+        wind: {value: 0.18, unit: m/s}
+        fetch: {value: 550, unit: m}
+        depth: {value: 32, unit: m}
+        toward: {value: 0.74, unit: rad}
+      glint: {model: artistic, roughness: 0.016}
+      seed: 74
+      time: {value: 0, unit: s}
+      source: "Original near-calm alpine lake surface with native Slayer optical reflection."
+    suns:
+      western-gold: {toward: [-0.88, -0.16, 0.42], colour: {srgb_linear: [2.45, 1.72, 1.10]}, source: eye}
+      blue-fill: {toward: [0.39, 0.52, 1.0], colour: {srgb_linear: [0.44, 0.63, 1.00]}, source: eye}
+    sky:
+      horizon: {srgb_linear: [0.83, 0.71, 0.55]}
+      zenith: {srgb_linear: [0.12, 0.34, 0.71]}
+      ground: {srgb_linear: [0.09, 0.18, 0.27]}
+      clouds:
+        - {azimuth: 347.0, elevation: 20.0, radius: 5.4, seed: 229}
+        - {azimuth: 353.6, elevation: 20.7, radius: 4.9, seed: 598}
+        - {azimuth: 358.3, elevation: 20.4, radius: 3.7, seed: 184}
+        - {azimuth: 22.0, elevation: 20.5, radius: 4.1, seed: 405}
+      source: "A native warm horizon, cool upper sky and illuminated cloud forms."
+    imports:
+      tarn-headlands:
+        file: assets/tarn-headlands.glb
+        at: [0, 0, 0]
+        source: "Original procedurally sampled terrain and smooth normals by Rowan."
+        license: CC0-1.0
+        materials:
+          material/0/headland-tone-00: headland-tone-00
+          material/1/headland-tone-01: headland-tone-01
+          material/2/headland-tone-02: headland-tone-02
+          material/3/headland-tone-03: headland-tone-03
+          material/4/headland-tone-04: headland-tone-04
+          material/5/headland-tone-05: headland-tone-05
+          material/6/headland-tone-06: headland-tone-06
+          material/7/headland-tone-07: headland-tone-07
+          material/8/headland-tone-08: headland-tone-08
+          material/9/headland-tone-09: headland-tone-09
+          material/10/headland-tone-10: headland-tone-10
+          material/11/headland-tone-11: headland-tone-11
+          material/12/headland-tone-12: headland-tone-12
+          material/13/headland-tone-13: headland-tone-13
+          material/14/headland-tone-14: headland-tone-14
+          material/15/headland-tone-15: headland-tone-15
+          material/16/headland-tone-16: headland-tone-16
+          material/17/headland-tone-17: headland-tone-17
+          material/18/headland-tone-18: headland-tone-18
+          material/19/headland-tone-19: headland-tone-19
+          material/20/headland-tone-20: headland-tone-20
+          material/21/headland-tone-21: headland-tone-21
+      tarn-foothills:
+        file: assets/tarn-foothills.glb
+        at: [0, 0, 0]
+        source: "Original procedurally sampled terrain and smooth normals by Rowan."
+        license: CC0-1.0
+        materials:
+          material/0/foothill-tone-00: foothill-tone-00
+          material/1/foothill-tone-01: foothill-tone-01
+          material/2/foothill-tone-02: foothill-tone-02
+          material/3/foothill-tone-03: foothill-tone-03
+          material/4/foothill-tone-04: foothill-tone-04
+          material/5/foothill-tone-05: foothill-tone-05
+          material/6/foothill-tone-06: foothill-tone-06
+          material/7/foothill-tone-07: foothill-tone-07
+          material/8/foothill-tone-08: foothill-tone-08
+          material/9/foothill-tone-09: foothill-tone-09
+          material/10/foothill-tone-10: foothill-tone-10
+          material/11/foothill-tone-11: foothill-tone-11
+          material/12/foothill-tone-12: foothill-tone-12
+          material/13/foothill-tone-13: foothill-tone-13
+          material/14/foothill-tone-14: foothill-tone-14
+          material/15/foothill-tone-15: foothill-tone-15
+          material/16/foothill-tone-16: foothill-tone-16
+          material/17/foothill-tone-17: foothill-tone-17
+          material/18/foothill-tone-18: foothill-tone-18
+          material/19/foothill-tone-19: foothill-tone-19
+          material/20/foothill-tone-20: foothill-tone-20
+          material/21/foothill-tone-21: foothill-tone-21
+          material/22/foothill-tone-22: foothill-tone-22
+          material/23/foothill-tone-23: foothill-tone-23
+          material/24/foothill-tone-24: foothill-tone-24
+      tarn-summits:
+        file: assets/tarn-summits.glb
+        at: [0, 0, 0]
+        source: "Original procedurally sampled terrain and smooth normals by Rowan."
+        license: CC0-1.0
+        materials:
+          material/0/summit-tone-00: summit-tone-00
+          material/1/summit-tone-01: summit-tone-01
+          material/2/summit-tone-02: summit-tone-02
+          material/3/summit-tone-03: summit-tone-03
+          material/4/summit-tone-04: summit-tone-04
+          material/5/summit-tone-05: summit-tone-05
+          material/6/summit-tone-06: summit-tone-06
+          material/7/summit-tone-07: summit-tone-07
+          material/8/summit-tone-08: summit-tone-08
+          material/9/summit-tone-09: summit-tone-09
+          material/10/summit-tone-10: summit-tone-10
+          material/11/summit-tone-11: summit-tone-11
+          material/12/summit-tone-12: summit-tone-12
+          material/13/summit-tone-13: summit-tone-13
+          material/14/summit-tone-14: summit-tone-14
+          material/15/summit-tone-15: summit-tone-15
+          material/16/summit-tone-16: summit-tone-16
+          material/17/summit-tone-17: summit-tone-17
+          material/18/summit-tone-18: summit-tone-18
+          material/19/summit-tone-19: summit-tone-19
+          material/20/summit-tone-20: summit-tone-20
+          material/21/summit-tone-21: summit-tone-21
+          material/22/summit-tone-22: summit-tone-22
+          material/23/summit-tone-23: summit-tone-23
+          material/24/summit-tone-24: summit-tone-24
+      survey-dock:
+        file: assets/survey-dock.glb
+        at: [6.7, -7.5, 0.56]
+        heading: {value: 328, unit: deg}
+        source: "Original plank-and-piling survey dock by Rowan, with visible grain and aged boards."
+        license: CC0-1.0
+        materials:
+          material/0/fastener: fastener
+          material/1/timber: timber
+          material/2/timber-end: timber-end
+          material/3/timber-light: timber-light
+          material/4/timber-old: timber-old
+          material/5/timber-warm: timber-warm
+  recipes:
+    atlas-spruce: {plant: {family: conifer, file: ../../models/plants/conifer-profiles.yaml, species: spruce}}
+    atlas-norway: {plant: {family: conifer, file: ../../models/plants/conifer-profiles.yaml, species: norway}}
+  set:
+    things:
+      fir-001: {recipe: atlas-norway, complexity: quick, seed: 918, scale: 1.213, heading: {value: 204, unit: deg}, position: {east: {value: -84.3306, unit: m}, north: {value: 179.0747, unit: m}, up: {value: 34.2991, unit: m}}}
+      fir-002: {recipe: atlas-norway, complexity: quick, seed: 955, scale: 1.193, heading: {value: 15, unit: deg}, position: {east: {value: 117.8852, unit: m}, north: {value: 211.6785, unit: m}, up: {value: 3.9623, unit: m}}}
+      fir-003: {recipe: atlas-norway, complexity: clumps, seed: 992, scale: 0.705, heading: {value: 315, unit: deg}, position: {east: {value: -57.8699, unit: m}, north: {value: 508.6372, unit: m}, up: {value: 37.3947, unit: m}}}
+      fir-004: {recipe: atlas-norway, complexity: clumps, seed: 1029, scale: 1.231, heading: {value: 145, unit: deg}, position: {east: {value: 157.8237, unit: m}, north: {value: 225.5323, unit: m}, up: {value: 10.1495, unit: m}}}
+      fir-005: {recipe: atlas-norway, complexity: clumps, seed: 1066, scale: 0.916, heading: {value: 296, unit: deg}, position: {east: {value: -27.5585, unit: m}, north: {value: 328.7439, unit: m}, up: {value: 25.5389, unit: m}}}
+      fir-006: {recipe: atlas-norway, complexity: quick, seed: 1103, scale: 0.763, heading: {value: 268, unit: deg}, position: {east: {value: -51.2385, unit: m}, north: {value: 85.9962, unit: m}, up: {value: 2.2858, unit: m}}}
+      fir-007: {recipe: atlas-spruce, complexity: clumps, seed: 1140, scale: 1.037, heading: {value: 118, unit: deg}, position: {east: {value: 94.2286, unit: m}, north: {value: 284.7077, unit: m}, up: {value: 39.1369, unit: m}}}
+      fir-008: {recipe: atlas-norway, complexity: clumps, seed: 1177, scale: 1.298, heading: {value: 74, unit: deg}, position: {east: {value: -51.7363, unit: m}, north: {value: 320.4367, unit: m}, up: {value: 32.7010, unit: m}}}
+      fir-009: {recipe: atlas-norway, complexity: clumps, seed: 1214, scale: 0.748, heading: {value: 194, unit: deg}, position: {east: {value: -89.6708, unit: m}, north: {value: 393.8171, unit: m}, up: {value: 65.9273, unit: m}}}
+      fir-010: {recipe: atlas-norway, complexity: quick, seed: 1251, scale: 1.116, heading: {value: 228, unit: deg}, position: {east: {value: -88.2299, unit: m}, north: {value: 191.7624, unit: m}, up: {value: 32.7086, unit: m}}}
+      fir-011: {recipe: atlas-norway, complexity: clumps, seed: 1288, scale: 1.296, heading: {value: 122, unit: deg}, position: {east: {value: -105.4524, unit: m}, north: {value: 261.6731, unit: m}, up: {value: 36.3593, unit: m}}}
+      fir-012: {recipe: atlas-spruce, complexity: clumps, seed: 1325, scale: 1.048, heading: {value: 92, unit: deg}, position: {east: {value: 130.4655, unit: m}, north: {value: 403.3293, unit: m}, up: {value: 82.6230, unit: m}}}
+      fir-013: {recipe: atlas-norway, complexity: quick, seed: 1362, scale: 1.018, heading: {value: 31, unit: deg}, position: {east: {value: 29.3407, unit: m}, north: {value: 243.2649, unit: m}, up: {value: 2.8200, unit: m}}}
+      fir-014: {recipe: atlas-spruce, complexity: clumps, seed: 1399, scale: 1.109, heading: {value: 329, unit: deg}, position: {east: {value: 3.7253, unit: m}, north: {value: 449.6795, unit: m}, up: {value: 28.0075, unit: m}}}
+      fir-015: {recipe: atlas-norway, complexity: quick, seed: 1436, scale: 1.421, heading: {value: 301, unit: deg}, position: {east: {value: 129.7440, unit: m}, north: {value: 214.8316, unit: m}, up: {value: 4.9427, unit: m}}}
+      fir-016: {recipe: atlas-norway, complexity: clumps, seed: 1473, scale: 1.347, heading: {value: 40, unit: deg}, position: {east: {value: -9.5278, unit: m}, north: {value: 333.1296, unit: m}, up: {value: 19.6996, unit: m}}}
+      fir-017: {recipe: atlas-norway, complexity: clumps, seed: 1510, scale: 1.051, heading: {value: 232, unit: deg}, position: {east: {value: 28.4565, unit: m}, north: {value: 732.9717, unit: m}, up: {value: 1.5156, unit: m}}}
+      fir-018: {recipe: atlas-norway, complexity: clumps, seed: 1547, scale: 1.404, heading: {value: 36, unit: deg}, position: {east: {value: -25.3619, unit: m}, north: {value: 288.5803, unit: m}, up: {value: 14.4077, unit: m}}}
+      fir-019: {recipe: atlas-norway, complexity: quick, seed: 1584, scale: 1.397, heading: {value: 298, unit: deg}, position: {east: {value: -57.1999, unit: m}, north: {value: 83.9257, unit: m}, up: {value: 2.7898, unit: m}}}
+      fir-020: {recipe: atlas-norway, complexity: clumps, seed: 1621, scale: 1.305, heading: {value: 301, unit: deg}, position: {east: {value: 189.3848, unit: m}, north: {value: 337.4630, unit: m}, up: {value: 65.9566, unit: m}}}
+      fir-021: {recipe: atlas-norway, complexity: clumps, seed: 1658, scale: 1.272, heading: {value: 239, unit: deg}, position: {east: {value: -76.8258, unit: m}, north: {value: 257.9846, unit: m}, up: {value: 25.4317, unit: m}}}
+      fir-022: {recipe: atlas-spruce, complexity: clumps, seed: 1695, scale: 0.895, heading: {value: 297, unit: deg}, position: {east: {value: 185.3049, unit: m}, north: {value: 350.1690, unit: m}, up: {value: 66.5118, unit: m}}}
+      fir-023: {recipe: atlas-spruce, complexity: clumps, seed: 1732, scale: 1.094, heading: {value: 268, unit: deg}, position: {east: {value: 126.7403, unit: m}, north: {value: 253.9013, unit: m}, up: {value: 21.0519, unit: m}}}
+      fir-024: {recipe: atlas-norway, complexity: quick, seed: 1769, scale: 0.949, heading: {value: 344, unit: deg}, position: {east: {value: 31.4549, unit: m}, north: {value: 239.3174, unit: m}, up: {value: 2.8775, unit: m}}}
+      fir-025: {recipe: atlas-spruce, complexity: quick, seed: 1806, scale: 1.002, heading: {value: 235, unit: deg}, position: {east: {value: 37.8415, unit: m}, north: {value: 254.2284, unit: m}, up: {value: 6.5629, unit: m}}}
+      fir-026: {recipe: atlas-norway, complexity: quick, seed: 1843, scale: 0.657, heading: {value: 328, unit: deg}, position: {east: {value: -49.0304, unit: m}, north: {value: 106.6242, unit: m}, up: {value: 9.5349, unit: m}}}
+      fir-027: {recipe: atlas-norway, complexity: quick, seed: 1880, scale: 0.884, heading: {value: 299, unit: deg}, position: {east: {value: 115.5336, unit: m}, north: {value: 218.5487, unit: m}, up: {value: 6.2717, unit: m}}}
+      fir-028: {recipe: atlas-norway, complexity: clumps, seed: 1917, scale: 1.452, heading: {value: 122, unit: deg}, position: {east: {value: -23.7065, unit: m}, north: {value: 304.4944, unit: m}, up: {value: 18.6593, unit: m}}}
+      fir-029: {recipe: atlas-norway, complexity: quick, seed: 1954, scale: 1.150, heading: {value: 165, unit: deg}, position: {east: {value: -93.1974, unit: m}, north: {value: 166.8775, unit: m}, up: {value: 34.9929, unit: m}}}
+      fir-030: {recipe: atlas-spruce, complexity: clumps, seed: 1991, scale: 1.294, heading: {value: 130, unit: deg}, position: {east: {value: -57.1076, unit: m}, north: {value: 341.4799, unit: m}, up: {value: 42.6440, unit: m}}}
+      fir-031: {recipe: atlas-norway, complexity: quick, seed: 2028, scale: 1.075, heading: {value: 186, unit: deg}, position: {east: {value: -95.1873, unit: m}, north: {value: 188.7381, unit: m}, up: {value: 33.8387, unit: m}}}
+      fir-032: {recipe: atlas-norway, complexity: quick, seed: 2065, scale: 1.117, heading: {value: 45, unit: deg}, position: {east: {value: -113.0595, unit: m}, north: {value: 218.4015, unit: m}, up: {value: 24.2705, unit: m}}}
+      fir-033: {recipe: atlas-norway, complexity: clumps, seed: 2102, scale: 0.964, heading: {value: 178, unit: deg}, position: {east: {value: -130.9693, unit: m}, north: {value: 254.3020, unit: m}, up: {value: 43.1339, unit: m}}}
+      fir-034: {recipe: atlas-norway, complexity: quick, seed: 2139, scale: 0.802, heading: {value: 11, unit: deg}, position: {east: {value: -78.5097, unit: m}, north: {value: 173.0777, unit: m}, up: {value: 31.8770, unit: m}}}
+      fir-035: {recipe: atlas-spruce, complexity: clumps, seed: 2176, scale: 1.283, heading: {value: 208, unit: deg}, position: {east: {value: -74.4950, unit: m}, north: {value: 345.4983, unit: m}, up: {value: 47.9879, unit: m}}}
+      fir-036: {recipe: atlas-norway, complexity: clumps, seed: 2213, scale: 0.815, heading: {value: 341, unit: deg}, position: {east: {value: -57.0134, unit: m}, north: {value: 265.1211, unit: m}, up: {value: 20.5397, unit: m}}}
+      fir-037: {recipe: atlas-norway, complexity: clumps, seed: 2250, scale: 1.313, heading: {value: 296, unit: deg}, position: {east: {value: 219.6479, unit: m}, north: {value: 308.3190, unit: m}, up: {value: 68.5123, unit: m}}}
+      fir-038: {recipe: atlas-norway, complexity: clumps, seed: 2287, scale: 1.083, heading: {value: 57, unit: deg}, position: {east: {value: -23.9312, unit: m}, north: {value: 534.1156, unit: m}, up: {value: 22.0449, unit: m}}}
+      fir-039: {recipe: atlas-norway, complexity: quick, seed: 2324, scale: 1.151, heading: {value: 138, unit: deg}, position: {east: {value: -88.9176, unit: m}, north: {value: 155.3352, unit: m}, up: {value: 33.8685, unit: m}}}
+      fir-040: {recipe: atlas-norway, complexity: clumps, seed: 2361, scale: 0.829, heading: {value: 5, unit: deg}, position: {east: {value: -91.0593, unit: m}, north: {value: 384.8139, unit: m}, up: {value: 62.8192, unit: m}}}
+      fir-041: {recipe: atlas-spruce, complexity: quick, seed: 2398, scale: 1.251, heading: {value: 276, unit: deg}, position: {east: {value: 139.0421, unit: m}, north: {value: 214.8455, unit: m}, up: {value: 4.8289, unit: m}}}
+      fir-042: {recipe: atlas-norway, complexity: clumps, seed: 2435, scale: 0.913, heading: {value: 225, unit: deg}, position: {east: {value: 216.1005, unit: m}, north: {value: 697.8408, unit: m}, up: {value: 75.1358, unit: m}}}
+      fir-043: {recipe: atlas-norway, complexity: quick, seed: 2472, scale: 0.907, heading: {value: 87, unit: deg}, position: {east: {value: -94.5614, unit: m}, north: {value: 218.4640, unit: m}, up: {value: 23.8335, unit: m}}}
+      fir-044: {recipe: atlas-norway, complexity: clumps, seed: 2509, scale: 0.662, heading: {value: 311, unit: deg}, position: {east: {value: 75.8405, unit: m}, north: {value: 786.9940, unit: m}, up: {value: 1.3250, unit: m}}}
+      fir-045: {recipe: atlas-spruce, complexity: quick, seed: 2546, scale: 0.718, heading: {value: 263, unit: deg}, position: {east: {value: -48.8433, unit: m}, north: {value: 123.0423, unit: m}, up: {value: 14.1286, unit: m}}}
+      fir-046: {recipe: atlas-norway, complexity: clumps, seed: 2583, scale: 1.296, heading: {value: 330, unit: deg}, position: {east: {value: 27.8211, unit: m}, north: {value: 565.9274, unit: m}, up: {value: 1.8200, unit: m}}}
+      fir-047: {recipe: atlas-norway, complexity: clumps, seed: 2620, scale: 1.385, heading: {value: 35, unit: deg}, position: {east: {value: -5.3706, unit: m}, north: {value: 280.8305, unit: m}, up: {value: 5.9149, unit: m}}}
+      fir-048: {recipe: atlas-spruce, complexity: clumps, seed: 2657, scale: 1.097, heading: {value: 255, unit: deg}, position: {east: {value: -95.7835, unit: m}, north: {value: 613.8433, unit: m}, up: {value: 68.6040, unit: m}}}
+      fir-049: {recipe: atlas-norway, complexity: quick, seed: 2694, scale: 0.706, heading: {value: 70, unit: deg}, position: {east: {value: -50.3992, unit: m}, north: {value: 144.2681, unit: m}, up: {value: 18.9697, unit: m}}}
+      fir-050: {recipe: atlas-spruce, complexity: clumps, seed: 2731, scale: 1.329, heading: {value: 359, unit: deg}, position: {east: {value: 138.8671, unit: m}, north: {value: 235.7303, unit: m}, up: {value: 13.2175, unit: m}}}
+      fir-051: {recipe: atlas-spruce, complexity: clumps, seed: 2768, scale: 1.259, heading: {value: 283, unit: deg}, position: {east: {value: -1.0857, unit: m}, north: {value: 534.6088, unit: m}, up: {value: 17.1459, unit: m}}}
+      fir-052: {recipe: atlas-spruce, complexity: clumps, seed: 2805, scale: 1.477, heading: {value: 239, unit: deg}, position: {east: {value: 170.5671, unit: m}, north: {value: 554.9334, unit: m}, up: {value: 80.6066, unit: m}}}
+      fir-053: {recipe: atlas-norway, complexity: clumps, seed: 2842, scale: 1.327, heading: {value: 308, unit: deg}, position: {east: {value: -2.8845, unit: m}, north: {value: 324.4957, unit: m}, up: {value: 15.2813, unit: m}}}
+      fir-054: {recipe: atlas-norway, complexity: quick, seed: 2879, scale: 1.421, heading: {value: 257, unit: deg}, position: {east: {value: -33.1069, unit: m}, north: {value: 98.0012, unit: m}, up: {value: 2.5631, unit: m}}}
+      fir-055: {recipe: atlas-spruce, complexity: clumps, seed: 2916, scale: 1.010, heading: {value: 128, unit: deg}, position: {east: {value: -94.3538, unit: m}, north: {value: 265.0856, unit: m}, up: {value: 33.1223, unit: m}}}
+      fir-056: {recipe: atlas-spruce, complexity: clumps, seed: 2953, scale: 0.862, heading: {value: 134, unit: deg}, position: {east: {value: 172.1211, unit: m}, north: {value: 350.1375, unit: m}, up: {value: 62.7263, unit: m}}}
+      fir-057: {recipe: atlas-norway, complexity: clumps, seed: 2990, scale: 1.207, heading: {value: 288, unit: deg}, position: {east: {value: 322.6715, unit: m}, north: {value: 762.4535, unit: m}, up: {value: 86.0061, unit: m}}}
+      fir-058: {recipe: atlas-norway, complexity: clumps, seed: 3027, scale: 1.070, heading: {value: 72, unit: deg}, position: {east: {value: 103.7496, unit: m}, north: {value: 292.3902, unit: m}, up: {value: 41.7975, unit: m}}}
+      fir-059: {recipe: atlas-spruce, complexity: clumps, seed: 3064, scale: 1.094, heading: {value: 316, unit: deg}, position: {east: {value: 196.7696, unit: m}, north: {value: 296.3239, unit: m}, up: {value: 57.8824, unit: m}}}
+      fir-060: {recipe: atlas-spruce, complexity: quick, seed: 3101, scale: 1.131, heading: {value: 58, unit: deg}, position: {east: {value: -41.2024, unit: m}, north: {value: 179.0326, unit: m}, up: {value: 13.0906, unit: m}}}
+      fir-061: {recipe: atlas-norway, complexity: clumps, seed: 3138, scale: 0.936, heading: {value: 278, unit: deg}, position: {east: {value: -11.8200, unit: m}, north: {value: 440.6094, unit: m}, up: {value: 35.2026, unit: m}}}
+      fir-062: {recipe: atlas-norway, complexity: clumps, seed: 3175, scale: 1.031, heading: {value: 284, unit: deg}, position: {east: {value: 94.8888, unit: m}, north: {value: 324.7350, unit: m}, up: {value: 55.7905, unit: m}}}
+      fir-063: {recipe: atlas-spruce, complexity: clumps, seed: 3212, scale: 1.076, heading: {value: 86, unit: deg}, position: {east: {value: -143.0972, unit: m}, north: {value: 284.2650, unit: m}, up: {value: 58.0273, unit: m}}}
+      fir-064: {recipe: atlas-norway, complexity: clumps, seed: 3249, scale: 1.383, heading: {value: 56, unit: deg}, position: {east: {value: 311.8087, unit: m}, north: {value: 762.4374, unit: m}, up: {value: 85.2590, unit: m}}}
+      fir-065: {recipe: atlas-norway, complexity: quick, seed: 3286, scale: 0.897, heading: {value: 180, unit: deg}, position: {east: {value: -53.5127, unit: m}, north: {value: 191.8032, unit: m}, up: {value: 16.7508, unit: m}}}
+      fir-066: {recipe: atlas-spruce, complexity: clumps, seed: 3323, scale: 0.909, heading: {value: 214, unit: deg}, position: {east: {value: 5.8246, unit: m}, north: {value: 624.6899, unit: m}, up: {value: 7.2143, unit: m}}}
+      fir-067: {recipe: atlas-spruce, complexity: clumps, seed: 3360, scale: 1.257, heading: {value: 68, unit: deg}, position: {east: {value: 228.7893, unit: m}, north: {value: 663.6823, unit: m}, up: {value: 82.2470, unit: m}}}
+      fir-068: {recipe: atlas-norway, complexity: clumps, seed: 3397, scale: 1.056, heading: {value: 312, unit: deg}, position: {east: {value: 113.6458, unit: m}, north: {value: 246.9276, unit: m}, up: {value: 17.6525, unit: m}}}
+      fir-069: {recipe: atlas-norway, complexity: quick, seed: 3434, scale: 1.057, heading: {value: 98, unit: deg}, position: {east: {value: -53.5140, unit: m}, north: {value: 136.1673, unit: m}, up: {value: 18.2731, unit: m}}}
+      fir-070: {recipe: atlas-norway, complexity: quick, seed: 3471, scale: 1.046, heading: {value: 78, unit: deg}, position: {east: {value: -54.4660, unit: m}, north: {value: 179.3992, unit: m}, up: {value: 18.4277, unit: m}}}
+      fir-071: {recipe: atlas-spruce, complexity: clumps, seed: 3508, scale: 1.184, heading: {value: 219, unit: deg}, position: {east: {value: 134.6796, unit: m}, north: {value: 235.7310, unit: m}, up: {value: 13.2746, unit: m}}}
+      fir-072: {recipe: atlas-norway, complexity: clumps, seed: 3545, scale: 1.225, heading: {value: 150, unit: deg}, position: {east: {value: 117.9723, unit: m}, north: {value: 394.2850, unit: m}, up: {value: 77.5432, unit: m}}}
+      fir-073: {recipe: atlas-norway, complexity: clumps, seed: 3582, scale: 1.386, heading: {value: 7, unit: deg}, position: {east: {value: 109.0386, unit: m}, north: {value: 613.7121, unit: m}, up: {value: 46.6329, unit: m}}}
+      fir-074: {recipe: atlas-norway, complexity: quick, seed: 3619, scale: 1.384, heading: {value: 199, unit: deg}, position: {east: {value: -75.4639, unit: m}, north: {value: 158.3436, unit: m}, up: {value: 30.7484, unit: m}}}
+      fir-075: {recipe: atlas-norway, complexity: quick, seed: 3656, scale: 0.979, heading: {value: 197, unit: deg}, position: {east: {value: -121.6135, unit: m}, north: {value: 218.3713, unit: m}, up: {value: 24.1185, unit: m}}}
+      fir-076: {recipe: atlas-norway, complexity: clumps, seed: 3693, scale: 0.868, heading: {value: 196, unit: deg}, position: {east: {value: -54.8450, unit: m}, north: {value: 349.8049, unit: m}, up: {value: 43.9271, unit: m}}}
+      fir-077: {recipe: atlas-norway, complexity: clumps, seed: 3730, scale: 0.912, heading: {value: 145, unit: deg}, position: {east: {value: -85.3371, unit: m}, north: {value: 354.1927, unit: m}, up: {value: 52.3098, unit: m}}}
+      fir-078: {recipe: atlas-spruce, complexity: clumps, seed: 3767, scale: 1.034, heading: {value: 282, unit: deg}, position: {east: {value: 220.4743, unit: m}, north: {value: 320.6632, unit: m}, up: {value: 70.8333, unit: m}}}
+      fir-079: {recipe: atlas-norway, complexity: quick, seed: 3804, scale: 1.459, heading: {value: 71, unit: deg}, position: {east: {value: -69.8331, unit: m}, north: {value: 125.6875, unit: m}, up: {value: 23.4212, unit: m}}}
+      fir-080: {recipe: atlas-norway, complexity: clumps, seed: 3841, scale: 0.850, heading: {value: 221, unit: deg}, position: {east: {value: 71.7461, unit: m}, north: {value: 762.5241, unit: m}, up: {value: 1.3572, unit: m}}}
+      fir-081: {recipe: atlas-norway, complexity: clumps, seed: 3878, scale: 0.732, heading: {value: 326, unit: deg}, position: {east: {value: 220.4203, unit: m}, north: {value: 686.8786, unit: m}, up: {value: 76.3662, unit: m}}}
+      fir-082: {recipe: atlas-norway, complexity: quick, seed: 3915, scale: 0.701, heading: {value: 296, unit: deg}, position: {east: {value: 33.0842, unit: m}, north: {value: 232.2137, unit: m}, up: {value: 2.3472, unit: m}}}
+      fir-083: {recipe: atlas-norway, complexity: quick, seed: 3952, scale: 1.256, heading: {value: 135, unit: deg}, position: {east: {value: -40.5073, unit: m}, north: {value: 106.5925, unit: m}, up: {value: 6.7325, unit: m}}}
+      fir-084: {recipe: atlas-norway, complexity: clumps, seed: 3989, scale: 1.401, heading: {value: 44, unit: deg}, position: {east: {value: -22.3547, unit: m}, north: {value: 478.7119, unit: m}, up: {value: 33.4768, unit: m}}}
+      fir-085: {recipe: atlas-spruce, complexity: quick, seed: 4026, scale: 1.116, heading: {value: 241, unit: deg}, position: {east: {value: 102.3247, unit: m}, north: {value: 204.7266, unit: m}, up: {value: 1.7681, unit: m}}}
+      fir-086: {recipe: atlas-norway, complexity: clumps, seed: 4063, scale: 0.791, heading: {value: 35, unit: deg}, position: {east: {value: -4.0294, unit: m}, north: {value: 721.0368, unit: m}, up: {value: 7.6567, unit: m}}}
+      fir-087: {recipe: atlas-norway, complexity: clumps, seed: 4100, scale: 0.906, heading: {value: 86, unit: deg}, position: {east: {value: -38.5404, unit: m}, north: {value: 316.6118, unit: m}, up: {value: 26.8042, unit: m}}}
+      fir-088: {recipe: atlas-spruce, complexity: quick, seed: 4137, scale: 0.953, heading: {value: 155, unit: deg}, position: {east: {value: -57.1336, unit: m}, north: {value: 100.0363, unit: m}, up: {value: 10.9804, unit: m}}}
+      fir-089: {recipe: atlas-spruce, complexity: quick, seed: 4174, scale: 1.397, heading: {value: 161, unit: deg}, position: {east: {value: -87.0768, unit: m}, north: {value: 169.8989, unit: m}, up: {value: 33.9807, unit: m}}}
+      fir-090: {recipe: atlas-norway, complexity: quick, seed: 4211, scale: 1.456, heading: {value: 189, unit: deg}, position: {east: {value: -80.2963, unit: m}, north: {value: 141.4911, unit: m}, up: {value: 30.4099, unit: m}}}
+      fir-091: {recipe: atlas-norway, complexity: clumps, seed: 4248, scale: 1.031, heading: {value: 192, unit: deg}, position: {east: {value: 291.5049, unit: m}, north: {value: 751.1131, unit: m}, up: {value: 88.7926, unit: m}}}
+      fir-092: {recipe: atlas-norway, complexity: quick, seed: 4285, scale: 1.072, heading: {value: 98, unit: deg}, position: {east: {value: -25.3383, unit: m}, north: {value: 120.7078, unit: m}, up: {value: 3.2361, unit: m}}}
+      fir-093: {recipe: atlas-norway, complexity: clumps, seed: 4322, scale: 0.977, heading: {value: 248, unit: deg}, position: {east: {value: 130.9171, unit: m}, north: {value: 324.8405, unit: m}, up: {value: 62.2296, unit: m}}}
+      fir-094: {recipe: atlas-norway, complexity: quick, seed: 4359, scale: 1.172, heading: {value: 153, unit: deg}, position: {east: {value: 111.9185, unit: m}, north: {value: 208.1219, unit: m}, up: {value: 2.8680, unit: m}}}
+      fir-095: {recipe: atlas-norway, complexity: quick, seed: 4396, scale: 0.855, heading: {value: 312, unit: deg}, position: {east: {value: -57.2195, unit: m}, north: {value: 158.2865, unit: m}, up: {value: 21.6513, unit: m}}}
+      fir-096: {recipe: atlas-norway, complexity: clumps, seed: 4433, scale: 0.875, heading: {value: 349, unit: deg}, position: {east: {value: -30.8360, unit: m}, north: {value: 483.7778, unit: m}, up: {value: 34.3537, unit: m}}}
+      fir-097: {recipe: atlas-spruce, complexity: clumps, seed: 4470, scale: 1.435, heading: {value: 164, unit: deg}, position: {east: {value: 9.9213, unit: m}, north: {value: 630.1960, unit: m}, up: {value: 6.5541, unit: m}}}
+      fir-098: {recipe: atlas-norway, complexity: quick, seed: 4507, scale: 1.310, heading: {value: 278, unit: deg}, position: {east: {value: 45.8341, unit: m}, north: {value: 239.3366, unit: m}, up: {value: 5.9611, unit: m}}}
+      fir-099: {recipe: atlas-norway, complexity: clumps, seed: 4544, scale: 1.214, heading: {value: 116, unit: deg}, position: {east: {value: -1.3106, unit: m}, north: {value: 488.7798, unit: m}, up: {value: 25.8617, unit: m}}}
+      fir-100: {recipe: atlas-spruce, complexity: clumps, seed: 4581, scale: 0.811, heading: {value: 103, unit: deg}, position: {east: {value: -144.1720, unit: m}, north: {value: 316.6392, unit: m}, up: {value: 75.1685, unit: m}}}
+      fir-101: {recipe: atlas-norway, complexity: clumps, seed: 4618, scale: 1.078, heading: {value: 295, unit: deg}, position: {east: {value: 2.3142, unit: m}, north: {value: 721.6897, unit: m}, up: {value: 6.9138, unit: m}}}
+      fir-102: {recipe: atlas-norway, complexity: clumps, seed: 4655, scale: 1.305, heading: {value: 119, unit: deg}, position: {east: {value: -150.0033, unit: m}, north: {value: 288.2886, unit: m}, up: {value: 60.1565, unit: m}}}
+      fir-103: {recipe: atlas-norway, complexity: clumps, seed: 4692, scale: 1.168, heading: {value: 182, unit: deg}, position: {east: {value: 0.1645, unit: m}, north: {value: 261.7270, unit: m}, up: {value: 3.9518, unit: m}}}
+      fir-104: {recipe: atlas-norway, complexity: quick, seed: 4729, scale: 0.969, heading: {value: 44, unit: deg}, position: {east: {value: -90.7636, unit: m}, north: {value: 175.9523, unit: m}, up: {value: 35.3264, unit: m}}}
+      fir-105: {recipe: atlas-norway, complexity: clumps, seed: 4766, scale: 1.169, heading: {value: 67, unit: deg}, position: {east: {value: -97.5910, unit: m}, north: {value: 560.6425, unit: m}, up: {value: 64.9837, unit: m}}}
+      fir-106: {recipe: atlas-norway, complexity: quick, seed: 4803, scale: 0.967, heading: {value: 304, unit: deg}, position: {east: {value: -43.0053, unit: m}, north: {value: 111.0567, unit: m}, up: {value: 8.4882, unit: m}}}
+      fir-107: {recipe: atlas-spruce, complexity: clumps, seed: 4840, scale: 1.270, heading: {value: 249, unit: deg}, position: {east: {value: -151.5729, unit: m}, north: {value: 284.7190, unit: m}, up: {value: 58.8105, unit: m}}}
+      fir-108: {recipe: atlas-norway, complexity: clumps, seed: 4877, scale: 1.184, heading: {value: 336, unit: deg}, position: {east: {value: -142.4602, unit: m}, north: {value: 417.1083, unit: m}, up: {value: 88.3482, unit: m}}}
+      fir-109: {recipe: atlas-norway, complexity: quick, seed: 4914, scale: 0.801, heading: {value: 232, unit: deg}, position: {east: {value: 113.7515, unit: m}, north: {value: 225.1560, unit: m}, up: {value: 8.8532, unit: m}}}
+      fir-110: {recipe: atlas-norway, complexity: clumps, seed: 4951, scale: 1.261, heading: {value: 114, unit: deg}, position: {east: {value: -1.2321, unit: m}, north: {value: 498.6715, unit: m}, up: {value: 24.1534, unit: m}}}
+      fir-111: {recipe: atlas-norway, complexity: clumps, seed: 4988, scale: 0.863, heading: {value: 108, unit: deg}, position: {east: {value: -18.5914, unit: m}, north: {value: 332.9502, unit: m}, up: {value: 23.2508, unit: m}}}
+      fir-112: {recipe: atlas-norway, complexity: quick, seed: 5025, scale: 1.341, heading: {value: 63, unit: deg}, position: {east: {value: -95.4050, unit: m}, north: {value: 195.2634, unit: m}, up: {value: 32.4309, unit: m}}}
+      fir-113: {recipe: atlas-norway, complexity: clumps, seed: 5062, scale: 1.416, heading: {value: 211, unit: deg}, position: {east: {value: 143.9662, unit: m}, north: {value: 254.2701, unit: m}, up: {value: 21.9572, unit: m}}}
+      fir-114: {recipe: atlas-norway, complexity: clumps, seed: 5099, scale: 1.374, heading: {value: 194, unit: deg}, position: {east: {value: 140.5001, unit: m}, north: {value: 613.7514, unit: m}, up: {value: 57.6076, unit: m}}}
+      fir-115: {recipe: atlas-spruce, complexity: clumps, seed: 5136, scale: 0.923, heading: {value: 257, unit: deg}, position: {east: {value: -59.4505, unit: m}, north: {value: 292.4854, unit: m}, up: {value: 28.8057, unit: m}}}
+      fir-116: {recipe: atlas-norway, complexity: quick, seed: 5173, scale: 0.641, heading: {value: 132, unit: deg}, position: {east: {value: 42.6408, unit: m}, north: {value: 246.8039, unit: m}, up: {value: 6.6830, unit: m}}}
+      fir-117: {recipe: atlas-norway, complexity: clumps, seed: 5210, scale: 1.310, heading: {value: 228, unit: deg}, position: {east: {value: -73.7672, unit: m}, north: {value: 380.7518, unit: m}, up: {value: 61.8940, unit: m}}}
+      fir-118: {recipe: atlas-norway, complexity: quick, seed: 5247, scale: 1.022, heading: {value: 302, unit: deg}, position: {east: {value: 151.0067, unit: m}, north: {value: 208.0623, unit: m}, up: {value: 2.8308, unit: m}}}
+      fir-119: {recipe: atlas-spruce, complexity: clumps, seed: 5284, scale: 0.869, heading: {value: 182, unit: deg}, position: {east: {value: -136.1797, unit: m}, north: {value: 288.5533, unit: m}, up: {value: 58.3891, unit: m}}}
+      fir-120: {recipe: atlas-norway, complexity: clumps, seed: 5321, scale: 0.915, heading: {value: 104, unit: deg}, position: {east: {value: -19.0298, unit: m}, north: {value: 276.6124, unit: m}, up: {value: 9.0999, unit: m}}}
+      fir-121: {recipe: atlas-norway, complexity: quick, seed: 5358, scale: 0.708, heading: {value: 321, unit: deg}, position: {east: {value: -45.4362, unit: m}, north: {value: 169.8693, unit: m}, up: {value: 16.4008, unit: m}}}
+      fir-122: {recipe: atlas-spruce, complexity: quick, seed: 5395, scale: 1.163, heading: {value: 324, unit: deg}, position: {east: {value: -44.5435, unit: m}, north: {value: 201.5691, unit: m}, up: {value: 11.3680, unit: m}}}
+      fir-123: {recipe: atlas-norway, complexity: clumps, seed: 5432, scale: 1.091, heading: {value: 232, unit: deg}, position: {east: {value: 163.3334, unit: m}, north: {value: 412.3797, unit: m}, up: {value: 88.4404, unit: m}}}
+      fir-124: {recipe: atlas-spruce, complexity: quick, seed: 5469, scale: 1.034, heading: {value: 323, unit: deg}, position: {east: {value: -29.9302, unit: m}, north: {value: 208.0640, unit: m}, up: {value: 4.4963, unit: m}}}
+      fir-125: {recipe: atlas-norway, complexity: clumps, seed: 5506, scale: 1.195, heading: {value: 340, unit: deg}, position: {east: {value: 221.9886, unit: m}, north: {value: 726.9318, unit: m}, up: {value: 66.1180, unit: m}}}
+      fir-126: {recipe: atlas-norway, complexity: quick, seed: 5543, scale: 1.205, heading: {value: 20, unit: deg}, position: {east: {value: -50.2412, unit: m}, north: {value: 185.5889, unit: m}, up: {value: 15.8003, unit: m}}}
+      fir-127: {recipe: atlas-norway, complexity: quick, seed: 5580, scale: 1.171, heading: {value: 190, unit: deg}, position: {east: {value: 134.8750, unit: m}, north: {value: 225.5618, unit: m}, up: {value: 8.7814, unit: m}}}
+      fir-128: {recipe: atlas-norway, complexity: quick, seed: 5617, scale: 0.841, heading: {value: 52, unit: deg}, position: {east: {value: -146.9200, unit: m}, north: {value: 204.8394, unit: m}, up: {value: 22.6207, unit: m}}}
+      fir-129: {recipe: atlas-norway, complexity: clumps, seed: 5654, scale: 1.225, heading: {value: 241, unit: deg}, position: {east: {value: -62.6471, unit: m}, north: {value: 337.0439, unit: m}, up: {value: 43.1226, unit: m}}}
+      fir-130: {recipe: atlas-norway, complexity: clumps, seed: 5691, scale: 1.076, heading: {value: 326, unit: deg}, position: {east: {value: 214.0402, unit: m}, north: {value: 774.9181, unit: m}, up: {value: 49.0722, unit: m}}}
+      fir-131: {recipe: atlas-norway, complexity: clumps, seed: 5728, scale: 1.177, heading: {value: 11, unit: deg}, position: {east: {value: -18.2797, unit: m}, north: {value: 523.8475, unit: m}, up: {value: 23.1195, unit: m}}}
+      fir-132: {recipe: atlas-spruce, complexity: clumps, seed: 5765, scale: 0.944, heading: {value: 37, unit: deg}, position: {east: {value: 9.2293, unit: m}, north: {value: 598.0043, unit: m}, up: {value: 6.7153, unit: m}}}
+      fir-133: {recipe: atlas-norway, complexity: clumps, seed: 5802, scale: 0.793, heading: {value: 225, unit: deg}, position: {east: {value: 157.0243, unit: m}, north: {value: 750.8931, unit: m}, up: {value: 28.2549, unit: m}}}
+      fir-134: {recipe: atlas-spruce, complexity: clumps, seed: 5839, scale: 1.340, heading: {value: 284, unit: deg}, position: {east: {value: -133.2331, unit: m}, north: {value: 257.8261, unit: m}, up: {value: 44.9777, unit: m}}}
+      fir-135: {recipe: atlas-spruce, complexity: clumps, seed: 5876, scale: 1.467, heading: {value: 193, unit: deg}, position: {east: {value: -175.8675, unit: m}, north: {value: 308.1332, unit: m}, up: {value: 76.6770, unit: m}}}
+      fir-136: {recipe: atlas-norway, complexity: clumps, seed: 5913, scale: 0.711, heading: {value: 15, unit: deg}, position: {east: {value: 168.9136, unit: m}, north: {value: 786.8079, unit: m}, up: {value: 27.2824, unit: m}}}
+      fir-137: {recipe: atlas-norway, complexity: clumps, seed: 5950, scale: 0.828, heading: {value: 183, unit: deg}, position: {east: {value: -89.4027, unit: m}, north: {value: 435.8896, unit: m}, up: {value: 58.6477, unit: m}}}
+      fir-138: {recipe: atlas-norway, complexity: clumps, seed: 5987, scale: 0.987, heading: {value: 247, unit: deg}, position: {east: {value: -5.3699, unit: m}, north: {value: 268.8766, unit: m}, up: {value: 5.5081, unit: m}}}
+      fir-139: {recipe: atlas-norway, complexity: quick, seed: 6024, scale: 1.060, heading: {value: 250, unit: deg}, position: {east: {value: 116.9560, unit: m}, north: {value: 205.1011, unit: m}, up: {value: 2.0459, unit: m}}}
+      fir-140: {recipe: atlas-norway, complexity: clumps, seed: 6061, scale: 1.387, heading: {value: 243, unit: deg}, position: {east: {value: 85.4742, unit: m}, north: {value: 308.1056, unit: m}, up: {value: 49.1717, unit: m}}}
+      fir-141: {recipe: atlas-norway, complexity: quick, seed: 6098, scale: 0.930, heading: {value: 301, unit: deg}, position: {east: {value: -75.5793, unit: m}, north: {value: 128.3848, unit: m}, up: {value: 26.2642, unit: m}}}
+      fir-142: {recipe: atlas-norway, complexity: clumps, seed: 6135, scale: 1.270, heading: {value: 17, unit: deg}, position: {east: {value: 297.6015, unit: m}, north: {value: 786.5378, unit: m}, up: {value: 73.2327, unit: m}}}
+      fir-143: {recipe: atlas-spruce, complexity: clumps, seed: 6172, scale: 0.683, heading: {value: 121, unit: deg}, position: {east: {value: 101.9450, unit: m}, north: {value: 403.3692, unit: m}, up: {value: 72.2251, unit: m}}}
+      fir-144: {recipe: atlas-norway, complexity: clumps, seed: 6209, scale: 0.981, heading: {value: 100, unit: deg}, position: {east: {value: -111.5297, unit: m}, north: {value: 254.3174, unit: m}, up: {value: 36.7534, unit: m}}}
+      fir-145: {recipe: atlas-norway, complexity: quick, seed: 6246, scale: 1.152, heading: {value: 198, unit: deg}, position: {east: {value: 37.0313, unit: m}, north: {value: 242.9703, unit: m}, up: {value: 4.7182, unit: m}}}
+      fir-146: {recipe: atlas-norway, complexity: clumps, seed: 6283, scale: 1.219, heading: {value: 115, unit: deg}, position: {east: {value: 204.9480, unit: m}, north: {value: 312.1588, unit: m}, up: {value: 63.5098, unit: m}}}
+      fir-147: {recipe: atlas-norway, complexity: quick, seed: 6320, scale: 1.227, heading: {value: 227, unit: deg}, position: {east: {value: -126.0481, unit: m}, north: {value: 211.4294, unit: m}, up: {value: 26.1440, unit: m}}}
+      fir-148: {recipe: atlas-norway, complexity: clumps, seed: 6357, scale: 1.354, heading: {value: 127, unit: deg}, position: {east: {value: 19.1237, unit: m}, north: {value: 619.3908, unit: m}, up: {value: 4.0026, unit: m}}}
+      fir-149: {recipe: atlas-norway, complexity: clumps, seed: 6394, scale: 1.246, heading: {value: 174, unit: deg}, position: {east: {value: -52.1607, unit: m}, north: {value: 280.4187, unit: m}, up: {value: 22.4688, unit: m}}}
+      fir-150: {recipe: atlas-spruce, complexity: clumps, seed: 6431, scale: 1.311, heading: {value: 1, unit: deg}, position: {east: {value: 134.7334, unit: m}, north: {value: 614.2356, unit: m}, up: {value: 56.4547, unit: m}}}
+      fir-151: {recipe: atlas-norway, complexity: quick, seed: 6468, scale: 0.915, heading: {value: 138, unit: deg}, position: {east: {value: -41.5152, unit: m}, north: {value: 133.4783, unit: m}, up: {value: 13.5799, unit: m}}}
+      fir-152: {recipe: atlas-spruce, complexity: clumps, seed: 6505, scale: 0.648, heading: {value: 15, unit: deg}, position: {east: {value: -57.5443, unit: m}, north: {value: 494.1072, unit: m}, up: {value: 42.4812, unit: m}}}
+      fir-153: {recipe: atlas-norway, complexity: clumps, seed: 6542, scale: 0.832, heading: {value: 113, unit: deg}, position: {east: {value: 136.9424, unit: m}, north: {value: 652.8851, unit: m}, up: {value: 44.2152, unit: m}}}
+      fir-154: {recipe: atlas-norway, complexity: clumps, seed: 6579, scale: 1.164, heading: {value: 349, unit: deg}, position: {east: {value: -22.1225, unit: m}, north: {value: 503.6601, unit: m}, up: {value: 28.8254, unit: m}}}
+      fir-155: {recipe: atlas-norway, complexity: clumps, seed: 6616, scale: 1.132, heading: {value: 287, unit: deg}, position: {east: {value: 223.1754, unit: m}, north: {value: 664.2387, unit: m}, up: {value: 81.9171, unit: m}}}
+      fir-156: {recipe: atlas-norway, complexity: quick, seed: 6653, scale: 1.392, heading: {value: 65, unit: deg}, position: {east: {value: -72.0378, unit: m}, north: {value: 146.9786, unit: m}, up: {value: 27.9314, unit: m}}}
+      fir-157: {recipe: atlas-norway, complexity: clumps, seed: 6690, scale: 0.661, heading: {value: 0, unit: deg}, position: {east: {value: 86.0252, unit: m}, north: {value: 757.0715, unit: m}, up: {value: 2.6901, unit: m}}}
+      fir-158: {recipe: atlas-spruce, complexity: clumps, seed: 6727, scale: 0.955, heading: {value: 28, unit: deg}, position: {east: {value: 112.1507, unit: m}, north: {value: 320.8219, unit: m}, up: {value: 56.6704, unit: m}}}
+      fir-159: {recipe: atlas-spruce, complexity: quick, seed: 6764, scale: 0.831, heading: {value: 271, unit: deg}, position: {east: {value: -32.3543, unit: m}, north: {value: 116.0013, unit: m}, up: {value: 5.5619, unit: m}}}
+      fir-160: {recipe: atlas-norway, complexity: quick, seed: 6801, scale: 0.935, heading: {value: 319, unit: deg}, position: {east: {value: -68.7782, unit: m}, north: {value: 146.9891, unit: m}, up: {value: 26.6289, unit: m}}}
+      fir-161: {recipe: atlas-norway, complexity: clumps, seed: 6838, scale: 0.937, heading: {value: 157, unit: deg}, position: {east: {value: -11.2434, unit: m}, north: {value: 407.7950, unit: m}, up: {value: 32.8818, unit: m}}}
+      fir-162: {recipe: atlas-spruce, complexity: quick, seed: 6875, scale: 1.262, heading: {value: 24, unit: deg}, position: {east: {value: 112.6863, unit: m}, north: {value: 236.1317, unit: m}, up: {value: 13.3740, unit: m}}}
+      fir-163: {recipe: atlas-spruce, complexity: clumps, seed: 6912, scale: 1.312, heading: {value: 61, unit: deg}, position: {east: {value: -62.2910, unit: m}, north: {value: 292.2011, unit: m}, up: {value: 29.6397, unit: m}}}
+      fir-164: {recipe: atlas-norway, complexity: clumps, seed: 6949, scale: 1.458, heading: {value: 138, unit: deg}, position: {east: {value: -59.2043, unit: m}, north: {value: 479.2673, unit: m}, up: {value: 46.2063, unit: m}}}
+      fir-165: {recipe: atlas-spruce, complexity: quick, seed: 6986, scale: 0.978, heading: {value: 94, unit: deg}, position: {east: {value: -27.5966, unit: m}, north: {value: 104.4966, unit: m}, up: {value: 1.9495, unit: m}}}
+      fir-166: {recipe: atlas-norway, complexity: quick, seed: 7023, scale: 0.770, heading: {value: 190, unit: deg}, position: {east: {value: -59.8700, unit: m}, north: {value: 128.3581, unit: m}, up: {value: 19.2452, unit: m}}}
+      fir-167: {recipe: atlas-spruce, complexity: quick, seed: 7060, scale: 0.870, heading: {value: 285, unit: deg}, position: {east: {value: 123.8692, unit: m}, north: {value: 204.7523, unit: m}, up: {value: 1.9679, unit: m}}}
+      fir-168: {recipe: atlas-spruce, complexity: clumps, seed: 7097, scale: 0.615, heading: {value: 75, unit: deg}, position: {east: {value: 93.7648, unit: m}, north: {value: 786.5523, unit: m}, up: {value: 2.5622, unit: m}}}
+      fir-169: {recipe: atlas-norway, complexity: clumps, seed: 7134, scale: 1.334, heading: {value: 46, unit: deg}, position: {east: {value: 197.4692, unit: m}, north: {value: 762.3756, unit: m}, up: {value: 46.8600, unit: m}}}
+      fir-170: {recipe: atlas-spruce, complexity: clumps, seed: 7171, scale: 1.452, heading: {value: 280, unit: deg}, position: {east: {value: 83.5850, unit: m}, north: {value: 316.2816, unit: m}, up: {value: 51.0957, unit: m}}}
+      fir-171: {recipe: atlas-norway, complexity: clumps, seed: 7208, scale: 0.919, heading: {value: 271, unit: deg}, position: {east: {value: -106.8736, unit: m}, north: {value: 464.0887, unit: m}, up: {value: 58.7567, unit: m}}}
+      fir-172: {recipe: atlas-norway, complexity: clumps, seed: 7245, scale: 1.456, heading: {value: 80, unit: deg}, position: {east: {value: -60.9468, unit: m}, north: {value: 269.2802, unit: m}, up: {value: 22.7163, unit: m}}}
+      fir-173: {recipe: atlas-norway, complexity: clumps, seed: 7282, scale: 0.842, heading: {value: 167, unit: deg}, position: {east: {value: -168.3139, unit: m}, north: {value: 272.6817, unit: m}, up: {value: 57.5873, unit: m}}}
+      fir-174: {recipe: atlas-norway, complexity: quick, seed: 7319, scale: 1.213, heading: {value: 304, unit: deg}, position: {east: {value: -126.7946, unit: m}, north: {value: 218.3567, unit: m}, up: {value: 23.3396, unit: m}}}
+      fir-175: {recipe: atlas-norway, complexity: clumps, seed: 7356, scale: 0.987, heading: {value: 304, unit: deg}, position: {east: {value: 167.0438, unit: m}, north: {value: 624.8919, unit: m}, up: {value: 54.4730, unit: m}}}
+      fir-176: {recipe: atlas-norway, complexity: quick, seed: 7393, scale: 1.043, heading: {value: 170, unit: deg}, position: {east: {value: -139.0743, unit: m}, north: {value: 211.4255, unit: m}, up: {value: 23.0230, unit: m}}}
+      fir-177: {recipe: atlas-spruce, complexity: clumps, seed: 7430, scale: 1.101, heading: {value: 256, unit: deg}, position: {east: {value: 193.8487, unit: m}, north: {value: 292.1437, unit: m}, up: {value: 55.6382, unit: m}}}
+      fir-178: {recipe: atlas-norway, complexity: quick, seed: 7467, scale: 0.683, heading: {value: 305, unit: deg}, position: {east: {value: -92.2381, unit: m}, north: {value: 158.0737, unit: m}, up: {value: 35.0737, unit: m}}}
+      fir-179: {recipe: atlas-spruce, complexity: quick, seed: 7504, scale: 0.902, heading: {value: 326, unit: deg}, position: {east: {value: 36.5654, unit: m}, north: {value: 222.0798, unit: m}, up: {value: 1.8745, unit: m}}}
+      fir-180: {recipe: atlas-spruce, complexity: clumps, seed: 7541, scale: 1.117, heading: {value: 259, unit: deg}, position: {east: {value: -47.0983, unit: m}, north: {value: 529.2880, unit: m}, up: {value: 28.6891, unit: m}}}
+      fir-181: {recipe: atlas-norway, complexity: clumps, seed: 7578, scale: 1.122, heading: {value: 220, unit: deg}, position: {east: {value: 150.6652, unit: m}, north: {value: 362.9686, unit: m}, up: {value: 76.3248, unit: m}}}
+      fir-182: {recipe: atlas-norway, complexity: quick, seed: 7615, scale: 1.025, heading: {value: 104, unit: deg}, position: {east: {value: -47.9616, unit: m}, north: {value: 198.1430, unit: m}, up: {value: 13.3532, unit: m}}}
+      fir-183: {recipe: atlas-norway, complexity: clumps, seed: 7652, scale: 0.641, heading: {value: 119, unit: deg}, position: {east: {value: 240.6193, unit: m}, north: {value: 675.2555, unit: m}, up: {value: 81.0481, unit: m}}}
+      fir-184: {recipe: atlas-norway, complexity: clumps, seed: 7689, scale: 1.293, heading: {value: 30, unit: deg}, position: {east: {value: 121.6813, unit: m}, north: {value: 284.6649, unit: m}, up: {value: 39.8938, unit: m}}}
+      fir-185: {recipe: atlas-norway, complexity: clumps, seed: 7726, scale: 1.123, heading: {value: 212, unit: deg}, position: {east: {value: -43.3561, unit: m}, north: {value: 276.9264, unit: m}, up: {value: 18.2904, unit: m}}}
+      fir-186: {recipe: atlas-norway, complexity: clumps, seed: 7763, scale: 1.223, heading: {value: 135, unit: deg}, position: {east: {value: 107.9831, unit: m}, north: {value: 284.2918, unit: m}, up: {value: 38.6659, unit: m}}}
+      fir-187: {recipe: atlas-norway, complexity: clumps, seed: 7800, scale: 0.960, heading: {value: 328, unit: deg}, position: {east: {value: -40.4651, unit: m}, north: {value: 513.9228, unit: m}, up: {value: 30.5657, unit: m}}}
+      fir-188: {recipe: atlas-spruce, complexity: clumps, seed: 7837, scale: 0.864, heading: {value: 275, unit: deg}, position: {east: {value: 210.9493, unit: m}, north: {value: 292.1210, unit: m}, up: {value: 61.1969, unit: m}}}
+      fir-189: {recipe: atlas-norway, complexity: clumps, seed: 7874, scale: 1.180, heading: {value: 219, unit: deg}, position: {east: {value: 161.8847, unit: m}, north: {value: 376.1293, unit: m}, up: {value: 75.5529, unit: m}}}
+      fir-190: {recipe: atlas-norway, complexity: quick, seed: 7911, scale: 0.717, heading: {value: 333, unit: deg}, position: {east: {value: 153.2700, unit: m}, north: {value: 211.5570, unit: m}, up: {value: 4.3152, unit: m}}}
+      fir-191: {recipe: atlas-norway, complexity: clumps, seed: 7948, scale: 0.704, heading: {value: 280, unit: deg}, position: {east: {value: 83.6411, unit: m}, north: {value: 380.8134, unit: m}, up: {value: 70.3545, unit: m}}}
+      fir-192: {recipe: atlas-norway, complexity: clumps, seed: 7985, scale: 1.433, heading: {value: 207, unit: deg}, position: {east: {value: 207.8614, unit: m}, north: {value: 692.5940, unit: m}, up: {value: 73.6592, unit: m}}}
+      fir-193: {recipe: atlas-norway, complexity: quick, seed: 8022, scale: 1.392, heading: {value: 13, unit: deg}, position: {east: {value: -49.8118, unit: m}, north: {value: 113.5574, unit: m}, up: {value: 11.4424, unit: m}}}
+      fir-194: {recipe: atlas-spruce, complexity: demo, seed: 8059, scale: 0.681, heading: {value: 83, unit: deg}, position: {east: {value: -50.9664, unit: m}, north: {value: 84.1012, unit: m}, up: {value: 1.4871, unit: m}}}
+      fir-195: {recipe: atlas-spruce, complexity: quick, seed: 8096, scale: 0.960, heading: {value: 22, unit: deg}, position: {east: {value: -86.2620, unit: m}, north: {value: 185.6569, unit: m}, up: {value: 34.2438, unit: m}}}
+      fir-196: {recipe: atlas-norway, complexity: quick, seed: 8133, scale: 0.996, heading: {value: 312, unit: deg}, position: {east: {value: -71.0531, unit: m}, north: {value: 128.0922, unit: m}, up: {value: 24.2902, unit: m}}}
+      fir-197: {recipe: atlas-norway, complexity: clumps, seed: 8170, scale: 0.717, heading: {value: 308, unit: deg}, position: {east: {value: -96.3334, unit: m}, north: {value: 756.9277, unit: m}, up: {value: 63.4239, unit: m}}}
+      fir-198: {recipe: atlas-norway, complexity: clumps, seed: 8207, scale: 0.845, heading: {value: 141, unit: deg}, position: {east: {value: 11.4225, unit: m}, north: {value: 646.8948, unit: m}, up: {value: 5.8579, unit: m}}}
+      fir-199: {recipe: atlas-spruce, complexity: clumps, seed: 8244, scale: 1.366, heading: {value: 167, unit: deg}, position: {east: {value: 110.5073, unit: m}, north: {value: 407.9042, unit: m}, up: {value: 73.7150, unit: m}}}
+      fir-200: {recipe: atlas-spruce, complexity: clumps, seed: 8281, scale: 1.433, heading: {value: 87, unit: deg}, position: {east: {value: 31.7307, unit: m}, north: {value: 625.1787, unit: m}, up: {value: 1.2836, unit: m}}}
+      fir-201: {recipe: atlas-spruce, complexity: quick, seed: 8318, scale: 1.395, heading: {value: 25, unit: deg}, position: {east: {value: -91.3153, unit: m}, north: {value: 138.7480, unit: m}, up: {value: 31.9661, unit: m}}}
+      fir-202: {recipe: atlas-norway, complexity: clumps, seed: 8355, scale: 0.615, heading: {value: 327, unit: deg}, position: {east: {value: 94.8937, unit: m}, north: {value: 697.9721, unit: m}, up: {value: 12.6661, unit: m}}}
+      fir-203: {recipe: atlas-norway, complexity: clumps, seed: 8392, scale: 1.470, heading: {value: 196, unit: deg}, position: {east: {value: 157.1294, unit: m}, north: {value: 641.5008, unit: m}, up: {value: 51.1639, unit: m}}}
+      fir-204: {recipe: atlas-spruce, complexity: quick, seed: 8429, scale: 0.897, heading: {value: 214, unit: deg}, position: {east: {value: 129.7565, unit: m}, north: {value: 205.0777, unit: m}, up: {value: 2.0369, unit: m}}}
+      fir-205: {recipe: atlas-norway, complexity: clumps, seed: 8466, scale: 1.472, heading: {value: 246, unit: deg}, position: {east: {value: 132.7807, unit: m}, north: {value: 636.2236, unit: m}, up: {value: 50.6304, unit: m}}}
+      fir-206: {recipe: atlas-spruce, complexity: clumps, seed: 8503, scale: 1.248, heading: {value: 179, unit: deg}, position: {east: {value: 110.1778, unit: m}, north: {value: 292.3727, unit: m}, up: {value: 41.7190, unit: m}}}
+      fir-207: {recipe: atlas-norway, complexity: quick, seed: 8540, scale: 1.058, heading: {value: 96, unit: deg}, position: {east: {value: 119.1578, unit: m}, north: {value: 221.9839, unit: m}, up: {value: 7.5331, unit: m}}}
+      fir-208: {recipe: atlas-norway, complexity: clumps, seed: 8577, scale: 1.134, heading: {value: 99, unit: deg}, position: {east: {value: -11.0885, unit: m}, north: {value: 292.1151, unit: m}, up: {value: 10.1746, unit: m}}}
+      fir-209: {recipe: atlas-norway, complexity: quick, seed: 8614, scale: 0.995, heading: {value: 24, unit: deg}, position: {east: {value: 46.8577, unit: m}, north: {value: 246.7876, unit: m}, up: {value: 7.6351, unit: m}}}
+      fir-210: {recipe: atlas-norway, complexity: clumps, seed: 8651, scale: 0.801, heading: {value: 158, unit: deg}, position: {east: {value: 102.1688, unit: m}, north: {value: 407.8909, unit: m}, up: {value: 72.1355, unit: m}}}
+      fir-211: {recipe: atlas-spruce, complexity: clumps, seed: 8688, scale: 1.320, heading: {value: 186, unit: deg}, position: {east: {value: 144.6013, unit: m}, north: {value: 412.2600, unit: m}, up: {value: 88.5335, unit: m}}}
+      fir-212: {recipe: atlas-spruce, complexity: clumps, seed: 8725, scale: 1.429, heading: {value: 56, unit: deg}, position: {east: {value: -35.9153, unit: m}, north: {value: 509.1522, unit: m}, up: {value: 30.8599, unit: m}}}
+      fir-213: {recipe: atlas-norway, complexity: clumps, seed: 8762, scale: 1.119, heading: {value: 89, unit: deg}, position: {east: {value: -7.4863, unit: m}, north: {value: 739.2971, unit: m}, up: {value: 7.6063, unit: m}}}
+      fir-214: {recipe: atlas-spruce, complexity: quick, seed: 8799, scale: 0.942, heading: {value: 119, unit: deg}, position: {east: {value: 130.7335, unit: m}, north: {value: 221.8236, unit: m}, up: {value: 7.3728, unit: m}}}
+      fir-215: {recipe: atlas-norway, complexity: clumps, seed: 8836, scale: 1.013, heading: {value: 285, unit: deg}, position: {east: {value: -0.9222, unit: m}, north: {value: 518.8275, unit: m}, up: {value: 20.8527, unit: m}}}
+      fir-216: {recipe: atlas-spruce, complexity: clumps, seed: 8873, scale: 1.207, heading: {value: 260, unit: deg}, position: {east: {value: 89.7190, unit: m}, north: {value: 292.2470, unit: m}, up: {value: 42.4424, unit: m}}}
+      fir-217: {recipe: atlas-norway, complexity: clumps, seed: 8910, scale: 1.469, heading: {value: 219, unit: deg}, position: {east: {value: -181.3632, unit: m}, north: {value: 312.3601, unit: m}, up: {value: 79.7404, unit: m}}}
+      fir-218: {recipe: atlas-norway, complexity: demo, seed: 8947, scale: 0.690, heading: {value: 272, unit: deg}, position: {east: {value: -47.6874, unit: m}, north: {value: 85.7699, unit: m}, up: {value: 1.5982, unit: m}}}
+      fir-219: {recipe: atlas-norway, complexity: clumps, seed: 8984, scale: 0.794, heading: {value: 178, unit: deg}, position: {east: {value: 87.8259, unit: m}, north: {value: 726.9036, unit: m}, up: {value: 3.2318, unit: m}}}
+      fir-220: {recipe: atlas-norway, complexity: clumps, seed: 9021, scale: 0.910, heading: {value: 6, unit: deg}, position: {east: {value: -74.3955, unit: m}, north: {value: 328.8686, unit: m}, up: {value: 42.9281, unit: m}}}
+      fir-221: {recipe: atlas-norway, complexity: clumps, seed: 9058, scale: 1.291, heading: {value: 69, unit: deg}, position: {east: {value: -169.7996, unit: m}, north: {value: 320.7829, unit: m}, up: {value: 78.7526, unit: m}}}
+      fir-222: {recipe: atlas-spruce, complexity: clumps, seed: 9095, scale: 1.212, heading: {value: 199, unit: deg}, position: {east: {value: -32.3651, unit: m}, north: {value: 312.6245, unit: m}, up: {value: 23.8202, unit: m}}}
+      fir-223: {recipe: atlas-norway, complexity: clumps, seed: 9132, scale: 1.051, heading: {value: 197, unit: deg}, position: {east: {value: -139.3503, unit: m}, north: {value: 253.9104, unit: m}, up: {value: 44.7479, unit: m}}}
+      fir-224: {recipe: atlas-spruce, complexity: demo, seed: 9169, scale: 0.659, heading: {value: 96, unit: deg}, position: {east: {value: -42.8216, unit: m}, north: {value: 87.7402, unit: m}, up: {value: 1.5170, unit: m}}}
+      fir-225: {recipe: atlas-norway, complexity: demo, seed: 9206, scale: 1.102, heading: {value: 83, unit: deg}, position: {east: {value: -65.3665, unit: m}, north: {value: 76.9625, unit: m}, up: {value: 1.3306, unit: m}}}
+      fir-226: {recipe: atlas-norway, complexity: clumps, seed: 9243, scale: 1.162, heading: {value: 350, unit: deg}, position: {east: {value: 145.7729, unit: m}, north: {value: 284.3775, unit: m}, up: {value: 42.6182, unit: m}}}
+      fir-227: {recipe: atlas-norway, complexity: clumps, seed: 9280, scale: 1.351, heading: {value: 184, unit: deg}, position: {east: {value: -205.5514, unit: m}, north: {value: 308.1950, unit: m}, up: {value: 87.0540, unit: m}}}
+      fir-228: {recipe: atlas-spruce, complexity: clumps, seed: 9317, scale: 1.290, heading: {value: 113, unit: deg}, position: {east: {value: -60.2280, unit: m}, north: {value: 320.7536, unit: m}, up: {value: 35.8453, unit: m}}}
+      fir-229: {recipe: atlas-spruce, complexity: clumps, seed: 9354, scale: 1.065, heading: {value: 102, unit: deg}, position: {east: {value: 109.4963, unit: m}, north: {value: 345.5399, unit: m}, up: {value: 67.9640, unit: m}}}
+      fir-230: {recipe: atlas-norway, complexity: clumps, seed: 9391, scale: 0.812, heading: {value: 15, unit: deg}, position: {east: {value: -65.2479, unit: m}, north: {value: 254.2781, unit: m}, up: {value: 19.5394, unit: m}}}
+      fir-231: {recipe: atlas-norway, complexity: clumps, seed: 9428, scale: 0.878, heading: {value: 62, unit: deg}, position: {east: {value: -84.6663, unit: m}, north: {value: 308.5230, unit: m}, up: {value: 38.6066, unit: m}}}
+      fir-232: {recipe: atlas-spruce, complexity: clumps, seed: 9465, scale: 1.014, heading: {value: 215, unit: deg}, position: {east: {value: 96.0872, unit: m}, north: {value: 222.0442, unit: m}, up: {value: 7.6017, unit: m}}}
+      fir-233: {recipe: atlas-spruce, complexity: clumps, seed: 9502, scale: 1.290, heading: {value: 174, unit: deg}, position: {east: {value: 172.6805, unit: m}, north: {value: 308.1852, unit: m}, up: {value: 52.7376, unit: m}}}
+      fir-234: {recipe: atlas-spruce, complexity: clumps, seed: 9539, scale: 0.855, heading: {value: 114, unit: deg}, position: {east: {value: -105.8981, unit: m}, north: {value: 141.2522, unit: m}, up: {value: 35.4038, unit: m}}}
+      fir-235: {recipe: atlas-norway, complexity: clumps, seed: 9576, scale: 1.302, heading: {value: 77, unit: deg}, position: {east: {value: 180.8238, unit: m}, north: {value: 300.5190, unit: m}, up: {value: 53.4420, unit: m}}}
+      fir-236: {recipe: atlas-norway, complexity: clumps, seed: 9613, scale: 0.978, heading: {value: 246, unit: deg}, position: {east: {value: 74.2668, unit: m}, north: {value: 215.1872, unit: m}, up: {value: 3.4553, unit: m}}}
+      fir-237: {recipe: atlas-spruce, complexity: clumps, seed: 9650, scale: 1.315, heading: {value: 325, unit: deg}, position: {east: {value: -35.5604, unit: m}, north: {value: 280.3936, unit: m}, up: {value: 16.0864, unit: m}}}
+      fir-238: {recipe: atlas-norway, complexity: clumps, seed: 9687, scale: 0.797, heading: {value: 330, unit: deg}, position: {east: {value: -120.5933, unit: m}, north: {value: 195.2348, unit: m}, up: {value: 34.9370, unit: m}}}
+      fir-239: {recipe: atlas-spruce, complexity: hull, seed: 9724, scale: 1.318, heading: {value: 54, unit: deg}, position: {east: {value: -106.8742, unit: m}, north: {value: 440.4394, unit: m}, up: {value: 63.9694, unit: m}}}
+      fir-240: {recipe: atlas-norway, complexity: hull, seed: 9761, scale: 1.197, heading: {value: 93, unit: deg}, position: {east: {value: -73.1822, unit: m}, north: {value: 454.8056, unit: m}, up: {value: 56.9792, unit: m}}}
+      fir-241: {recipe: atlas-norway, complexity: clumps, seed: 9798, scale: 1.290, heading: {value: 21, unit: deg}, position: {east: {value: -147.3972, unit: m}, north: {value: 250.2228, unit: m}, up: {value: 44.6592, unit: m}}}
+      fir-242: {recipe: atlas-norway, complexity: clumps, seed: 9835, scale: 1.232, heading: {value: 345, unit: deg}, position: {east: {value: 102.9388, unit: m}, north: {value: 358.4887, unit: m}, up: {value: 69.8694, unit: m}}}
+      fir-243: {recipe: atlas-norway, complexity: clumps, seed: 9872, scale: 1.373, heading: {value: 84, unit: deg}, position: {east: {value: -93.1726, unit: m}, north: {value: 128.0825, unit: m}, up: {value: 30.3593, unit: m}}}
+      fir-244: {recipe: atlas-spruce, complexity: hull, seed: 9909, scale: 1.268, heading: {value: 6, unit: deg}, position: {east: {value: 96.0244, unit: m}, north: {value: 745.1566, unit: m}, up: {value: 3.4315, unit: m}}}
+      fir-245: {recipe: atlas-norway, complexity: hull, seed: 9946, scale: 0.881, heading: {value: 277, unit: deg}, position: {east: {value: 225.7015, unit: m}, north: {value: 354.3192, unit: m}, up: {value: 89.1737, unit: m}}}
+      fir-246: {recipe: atlas-norway, complexity: hull, seed: 9983, scale: 0.836, heading: {value: 278, unit: deg}, position: {east: {value: 99.2904, unit: m}, north: {value: 468.9363, unit: m}, up: {value: 77.7065, unit: m}}}
+      fir-247: {recipe: atlas-norway, complexity: clumps, seed: 10020, scale: 0.990, heading: {value: 270, unit: deg}, position: {east: {value: -114.8413, unit: m}, north: {value: 149.5094, unit: m}, up: {value: 41.1898, unit: m}}}
+      fir-248: {recipe: atlas-norway, complexity: hull, seed: 10057, scale: 0.789, heading: {value: 17, unit: deg}, position: {east: {value: -81.8524, unit: m}, north: {value: 483.9023, unit: m}, up: {value: 52.1582, unit: m}}}
+      fir-249: {recipe: atlas-norway, complexity: clumps, seed: 10094, scale: 0.926, heading: {value: 164, unit: deg}, position: {east: {value: -107.6002, unit: m}, north: {value: 188.6978, unit: m}, up: {value: 35.5687, unit: m}}}
+      fir-250: {recipe: atlas-spruce, complexity: hull, seed: 10131, scale: 1.019, heading: {value: 211, unit: deg}, position: {east: {value: 108.2912, unit: m}, north: {value: 757.0553, unit: m}, up: {value: 3.7877, unit: m}}}
+      fir-251: {recipe: atlas-norway, complexity: clumps, seed: 10168, scale: 0.809, heading: {value: 8, unit: deg}, position: {east: {value: -150.0366, unit: m}, north: {value: 269.0239, unit: m}, up: {value: 53.3749, unit: m}}}
+      fir-252: {recipe: atlas-norway, complexity: clumps, seed: 10205, scale: 1.295, heading: {value: 38, unit: deg}, position: {east: {value: 102.8028, unit: m}, north: {value: 236.1159, unit: m}, up: {value: 13.3772, unit: m}}}
+      fir-253: {recipe: atlas-norway, complexity: hull, seed: 10242, scale: 1.221, heading: {value: 101, unit: deg}, position: {east: {value: -86.0094, unit: m}, north: {value: 709.8039, unit: m}, up: {value: 64.7287, unit: m}}}
+      fir-254: {recipe: atlas-norway, complexity: clumps, seed: 10279, scale: 1.376, heading: {value: 15, unit: deg}, position: {east: {value: -113.0767, unit: m}, north: {value: 164.1697, unit: m}, up: {value: 43.5454, unit: m}}}
+      fir-255: {recipe: atlas-norway, complexity: hull, seed: 10316, scale: 0.817, heading: {value: 105, unit: deg}, position: {east: {value: 226.2349, unit: m}, north: {value: 763.0459, unit: m}, up: {value: 53.8978, unit: m}}}
+      fir-256: {recipe: atlas-norway, complexity: clumps, seed: 10353, scale: 0.994, heading: {value: 7, unit: deg}, position: {east: {value: 122.6934, unit: m}, north: {value: 358.4450, unit: m}, up: {value: 74.4204, unit: m}}}
+      fir-257: {recipe: atlas-spruce, complexity: clumps, seed: 10390, scale: 0.900, heading: {value: 165, unit: deg}, position: {east: {value: 43.0517, unit: m}, north: {value: 276.6803, unit: m}, up: {value: 11.6270, unit: m}}}
+      fir-258: {recipe: atlas-norway, complexity: hull, seed: 10427, scale: 1.350, heading: {value: 292, unit: deg}, position: {east: {value: 176.1661, unit: m}, north: {value: 431.1216, unit: m}, up: {value: 87.9719, unit: m}}}
+      fir-259: {recipe: atlas-spruce, complexity: clumps, seed: 10464, scale: 1.034, heading: {value: 78, unit: deg}, position: {east: {value: 68.5782, unit: m}, north: {value: 232.5959, unit: m}, up: {value: 8.8723, unit: m}}}
+      fir-260: {recipe: atlas-norway, complexity: clumps, seed: 10501, scale: 1.203, heading: {value: 51, unit: deg}, position: {east: {value: -50.3912, unit: m}, north: {value: 225.1595, unit: m}, up: {value: 8.8951, unit: m}}}
+      fir-261: {recipe: atlas-spruce, complexity: clumps, seed: 10538, scale: 1.146, heading: {value: 145, unit: deg}, position: {east: {value: -116.6254, unit: m}, north: {value: 172.9496, unit: m}, up: {value: 43.5043, unit: m}}}
+      fir-262: {recipe: atlas-norway, complexity: hull, seed: 10575, scale: 1.186, heading: {value: 159, unit: deg}, position: {east: {value: -74.3481, unit: m}, north: {value: 494.0884, unit: m}, up: {value: 48.5943, unit: m}}}
+      fir-263: {recipe: atlas-norway, complexity: clumps, seed: 10612, scale: 1.370, heading: {value: 182, unit: deg}, position: {east: {value: 88.3177, unit: m}, north: {value: 354.0592, unit: m}, up: {value: 65.9433, unit: m}}}
+      fir-264: {recipe: atlas-spruce, complexity: clumps, seed: 10649, scale: 1.317, heading: {value: 251, unit: deg}, position: {east: {value: -139.0369, unit: m}, north: {value: 367.1034, unit: m}, up: {value: 88.6017, unit: m}}}
+      fir-265: {recipe: atlas-norway, complexity: hull, seed: 10686, scale: 1.320, heading: {value: 264, unit: deg}, position: {east: {value: -105.1715, unit: m}, north: {value: 768.3589, unit: m}, up: {value: 64.0600, unit: m}}}
+      fir-266: {recipe: atlas-spruce, complexity: clumps, seed: 10723, scale: 0.987, heading: {value: 160, unit: deg}, position: {east: {value: -46.9075, unit: m}, north: {value: 246.9731, unit: m}, up: {value: 12.5977, unit: m}}}
+      fir-267: {recipe: atlas-spruce, complexity: clumps, seed: 10760, scale: 1.284, heading: {value: 298, unit: deg}, position: {east: {value: -108.7803, unit: m}, north: {value: 176.3125, unit: m}, up: {value: 40.9921, unit: m}}}
+      fir-268: {recipe: atlas-norway, complexity: hull, seed: 10797, scale: 0.798, heading: {value: 260, unit: deg}, position: {east: {value: 90.5761, unit: m}, north: {value: 608.5726, unit: m}, up: {value: 39.3483, unit: m}}}
+      fir-269: {recipe: atlas-norway, complexity: clumps, seed: 10834, scale: 0.973, heading: {value: 97, unit: deg}, position: {east: {value: 104.1705, unit: m}, north: {value: 246.9053, unit: m}, up: {value: 17.7390, unit: m}}}
+      fir-270: {recipe: atlas-norway, complexity: clumps, seed: 10871, scale: 1.409, heading: {value: 257, unit: deg}, position: {east: {value: -107.0431, unit: m}, north: {value: 155.4007, unit: m}, up: {value: 40.7033, unit: m}}}
+      fir-271: {recipe: atlas-norway, complexity: clumps, seed: 10908, scale: 1.229, heading: {value: 100, unit: deg}, position: {east: {value: 113.9880, unit: m}, north: {value: 367.0917, unit: m}, up: {value: 72.5065, unit: m}}}
+      fir-272: {recipe: atlas-norway, complexity: clumps, seed: 10945, scale: 1.371, heading: {value: 16, unit: deg}, position: {east: {value: -63.5398, unit: m}, north: {value: 300.5209, unit: m}, up: {value: 32.1796, unit: m}}}
+      fir-273: {recipe: atlas-spruce, complexity: clumps, seed: 10982, scale: 0.977, heading: {value: 196, unit: deg}, position: {east: {value: 120.2120, unit: m}, north: {value: 349.9902, unit: m}, up: {value: 71.6192, unit: m}}}
+      fir-274: {recipe: atlas-norway, complexity: hull, seed: 11019, scale: 1.375, heading: {value: 297, unit: deg}, position: {east: {value: 141.8958, unit: m}, north: {value: 389.3980, unit: m}, up: {value: 82.4100, unit: m}}}
+      fir-275: {recipe: atlas-spruce, complexity: hull, seed: 11056, scale: 0.932, heading: {value: 273, unit: deg}, position: {east: {value: 93.3125, unit: m}, north: {value: 484.2018, unit: m}, up: {value: 71.6815, unit: m}}}
+      fir-276: {recipe: atlas-spruce, complexity: clumps, seed: 11093, scale: 1.194, heading: {value: 265, unit: deg}, position: {east: {value: -36.3622, unit: m}, north: {value: 324.9580, unit: m}, up: {value: 27.8864, unit: m}}}
+      fir-277: {recipe: atlas-norway, complexity: clumps, seed: 11130, scale: 1.208, heading: {value: 133, unit: deg}, position: {east: {value: 39.6064, unit: m}, north: {value: 296.1164, unit: m}, up: {value: 13.4060, unit: m}}}
+      fir-278: {recipe: atlas-norway, complexity: clumps, seed: 11167, scale: 1.185, heading: {value: 272, unit: deg}, position: {east: {value: 185.5665, unit: m}, north: {value: 328.8530, unit: m}, up: {value: 61.8778, unit: m}}}
+      fir-279: {recipe: atlas-norway, complexity: hull, seed: 11204, scale: 1.128, heading: {value: 205, unit: deg}, position: {east: {value: -95.7142, unit: m}, north: {value: 727.1893, unit: m}, up: {value: 67.5687, unit: m}}}
+      fir-280: {recipe: atlas-spruce, complexity: hull, seed: 11241, scale: 1.021, heading: {value: 27, unit: deg}, position: {east: {value: 202.3901, unit: m}, north: {value: 792.5188, unit: m}, up: {value: 39.7651, unit: m}}}
+      fir-281: {recipe: atlas-norway, complexity: clumps, seed: 11278, scale: 1.214, heading: {value: 26, unit: deg}, position: {east: {value: 141.2339, unit: m}, north: {value: 292.4038, unit: m}, up: {value: 45.5892, unit: m}}}
+      fir-282: {recipe: atlas-norway, complexity: clumps, seed: 11315, scale: 0.987, heading: {value: 303, unit: deg}, position: {east: {value: 166.6089, unit: m}, north: {value: 225.5131, unit: m}, up: {value: 11.6511, unit: m}}}
+      fir-283: {recipe: atlas-spruce, complexity: clumps, seed: 11352, scale: 1.360, heading: {value: 265, unit: deg}, position: {east: {value: 167.8983, unit: m}, north: {value: 324.9200, unit: m}, up: {value: 58.0342, unit: m}}}
+      fir-284: {recipe: atlas-spruce, complexity: hull, seed: 11389, scale: 0.895, heading: {value: 13, unit: deg}, position: {east: {value: 192.1343, unit: m}, north: {value: 440.3146, unit: m}, up: {value: 84.8363, unit: m}}}
+      fir-285: {recipe: atlas-norway, complexity: clumps, seed: 11426, scale: 0.853, heading: {value: 337, unit: deg}, position: {east: {value: -121.2611, unit: m}, north: {value: 155.4479, unit: m}, up: {value: 41.4523, unit: m}}}
+      fir-286: {recipe: atlas-norway, complexity: clumps, seed: 11463, scale: 1.346, heading: {value: 236, unit: deg}, position: {east: {value: -124.8354, unit: m}, north: {value: 182.4888, unit: m}, up: {value: 38.0563, unit: m}}}
+      fir-287: {recipe: atlas-norway, complexity: hull, seed: 11500, scale: 0.767, heading: {value: 223, unit: deg}, position: {east: {value: 118.4375, unit: m}, north: {value: 804.7662, unit: m}, up: {value: 4.0045, unit: m}}}
+      fir-288: {recipe: atlas-spruce, complexity: clumps, seed: 11537, scale: 0.953, heading: {value: 257, unit: deg}, position: {east: {value: 88.1830, unit: m}, north: {value: 232.5869, unit: m}, up: {value: 11.4875, unit: m}}}
+      fir-289: {recipe: atlas-spruce, complexity: clumps, seed: 11574, scale: 0.893, heading: {value: 113, unit: deg}, position: {east: {value: -29.2168, unit: m}, north: {value: 269.3146, unit: m}, up: {value: 11.0001, unit: m}}}
+      fir-290: {recipe: atlas-norway, complexity: clumps, seed: 11611, scale: 1.378, heading: {value: 15, unit: deg}, position: {east: {value: 95.3815, unit: m}, north: {value: 316.3050, unit: m}, up: {value: 52.9078, unit: m}}}
+      fir-291: {recipe: atlas-norway, complexity: hull, seed: 11648, scale: 1.042, heading: {value: 281, unit: deg}, position: {east: {value: -75.6365, unit: m}, north: {value: 508.6636, unit: m}, up: {value: 45.3600, unit: m}}}
+      fir-292: {recipe: atlas-spruce, complexity: clumps, seed: 11685, scale: 1.288, heading: {value: 350, unit: deg}, position: {east: {value: -158.8066, unit: m}, north: {value: 253.9512, unit: m}, up: {value: 47.8503, unit: m}}}
+      fir-293: {recipe: atlas-norway, complexity: hull, seed: 11722, scale: 0.931, heading: {value: 232, unit: deg}, position: {east: {value: 158.6787, unit: m}, north: {value: 586.6387, unit: m}, up: {value: 66.2537, unit: m}}}
+      fir-294: {recipe: atlas-norway, complexity: clumps, seed: 11759, scale: 1.302, heading: {value: 160, unit: deg}, position: {east: {value: -194.9422, unit: m}, north: {value: 304.5236, unit: m}, up: {value: 83.6063, unit: m}}}
+      fir-295: {recipe: atlas-norway, complexity: hull, seed: 11796, scale: 1.020, heading: {value: 242, unit: deg}, position: {east: {value: 173.8508, unit: m}, north: {value: 371.9724, unit: m}, up: {value: 70.5582, unit: m}}}
+      fir-296: {recipe: atlas-norway, complexity: clumps, seed: 11833, scale: 1.010, heading: {value: 106, unit: deg}, position: {east: {value: -160.4262, unit: m}, north: {value: 280.7298, unit: m}, up: {value: 58.2311, unit: m}}}
+      fir-297: {recipe: atlas-spruce, complexity: clumps, seed: 11870, scale: 1.154, heading: {value: 164, unit: deg}, position: {east: {value: 121.1014, unit: m}, north: {value: 239.4901, unit: m}, up: {value: 14.7821, unit: m}}}
+      fir-298: {recipe: atlas-norway, complexity: hull, seed: 11907, scale: 1.302, heading: {value: 260, unit: deg}, position: {east: {value: 240.7707, unit: m}, north: {value: 738.9734, unit: m}, up: {value: 68.0258, unit: m}}}
+      fir-299: {recipe: atlas-norway, complexity: clumps, seed: 11944, scale: 1.003, heading: {value: 122, unit: deg}, position: {east: {value: 91.2033, unit: m}, north: {value: 211.7592, unit: m}, up: {value: 3.5876, unit: m}}}
+      fir-300: {recipe: atlas-norway, complexity: clumps, seed: 11981, scale: 1.096, heading: {value: 270, unit: deg}, position: {east: {value: 165.5432, unit: m}, north: {value: 312.6170, unit: m}, up: {value: 53.0254, unit: m}}}
+      fir-301: {recipe: atlas-norway, complexity: clumps, seed: 12018, scale: 1.323, heading: {value: 239, unit: deg}, position: {east: {value: -65.1671, unit: m}, north: {value: 312.1605, unit: m}, up: {value: 34.8006, unit: m}}}
+      fir-302: {recipe: atlas-norway, complexity: clumps, seed: 12055, scale: 0.780, heading: {value: 91, unit: deg}, position: {east: {value: -92.6588, unit: m}, north: {value: 376.1010, unit: m}, up: {value: 61.0288, unit: m}}}
+      fir-303: {recipe: atlas-spruce, complexity: clumps, seed: 12092, scale: 0.792, heading: {value: 304, unit: deg}, position: {east: {value: 141.4661, unit: m}, north: {value: 328.9802, unit: m}, up: {value: 64.6833, unit: m}}}
+      fir-304: {recipe: atlas-spruce, complexity: clumps, seed: 12129, scale: 0.847, heading: {value: 344, unit: deg}, position: {east: {value: -46.4515, unit: m}, north: {value: 300.5152, unit: m}, up: {value: 26.2498, unit: m}}}
+      fir-305: {recipe: atlas-norway, complexity: clumps, seed: 12166, scale: 0.968, heading: {value: 195, unit: deg}, position: {east: {value: 190.1895, unit: m}, north: {value: 312.6302, unit: m}, up: {value: 57.5797, unit: m}}}
+      fir-306: {recipe: atlas-norway, complexity: clumps, seed: 12203, scale: 0.986, heading: {value: 136, unit: deg}, position: {east: {value: -32.0363, unit: m}, north: {value: 250.5490, unit: m}, up: {value: 9.6178, unit: m}}}
+      fir-307: {recipe: atlas-spruce, complexity: clumps, seed: 12240, scale: 1.053, heading: {value: 135, unit: deg}, position: {east: {value: -33.7285, unit: m}, north: {value: 239.6746, unit: m}, up: {value: 9.1494, unit: m}}}
+      fir-308: {recipe: atlas-spruce, complexity: clumps, seed: 12277, scale: 1.059, heading: {value: 5, unit: deg}, position: {east: {value: -218.9856, unit: m}, north: {value: 312.5347, unit: m}, up: {value: 88.3348, unit: m}}}
+      fir-309: {recipe: atlas-norway, complexity: hull, seed: 12314, scale: 0.996, heading: {value: 160, unit: deg}, position: {east: {value: -78.5740, unit: m}, north: {value: 469.2703, unit: m}, up: {value: 51.9387, unit: m}}}
+      fir-310: {recipe: atlas-spruce, complexity: clumps, seed: 12351, scale: 1.168, heading: {value: 216, unit: deg}, position: {east: {value: -64.6353, unit: m}, north: {value: 235.7325, unit: m}, up: {value: 12.0811, unit: m}}}
+      fir-311: {recipe: atlas-norway, complexity: clumps, seed: 12388, scale: 0.905, heading: {value: 29, unit: deg}, position: {east: {value: 80.9986, unit: m}, north: {value: 225.2017, unit: m}, up: {value: 7.9040, unit: m}}}
+      fir-312: {recipe: atlas-spruce, complexity: clumps, seed: 12425, scale: 0.783, heading: {value: 69, unit: deg}, position: {east: {value: 98.9906, unit: m}, north: {value: 345.9130, unit: m}, up: {value: 66.6982, unit: m}}}
+      fir-313: {recipe: atlas-norway, complexity: hull, seed: 12462, scale: 1.258, heading: {value: 272, unit: deg}, position: {east: {value: -97.9541, unit: m}, north: {value: 534.0862, unit: m}, up: {value: 57.9715, unit: m}}}
+      fir-314: {recipe: atlas-norway, complexity: clumps, seed: 12499, scale: 0.818, heading: {value: 184, unit: deg}, position: {east: {value: 147.5516, unit: m}, north: {value: 228.7054, unit: m}, up: {value: 9.6255, unit: m}}}
+      fir-315: {recipe: atlas-norway, complexity: hull, seed: 12536, scale: 0.969, heading: {value: 326, unit: deg}, position: {east: {value: 101.6980, unit: m}, north: {value: 768.5809, unit: m}, up: {value: 3.1787, unit: m}}}
+      fir-316: {recipe: atlas-norway, complexity: hull, seed: 12573, scale: 1.143, heading: {value: 208, unit: deg}, position: {east: {value: 154.2840, unit: m}, north: {value: 703.9656, unit: m}, up: {value: 35.4326, unit: m}}}
+      fir-317: {recipe: atlas-spruce, complexity: clumps, seed: 12610, scale: 0.978, heading: {value: 159, unit: deg}, position: {east: {value: -47.0750, unit: m}, north: {value: 312.1556, unit: m}, up: {value: 29.0788, unit: m}}}
+      fir-318: {recipe: atlas-norway, complexity: clumps, seed: 12647, scale: 1.224, heading: {value: 281, unit: deg}, position: {east: {value: -88.6296, unit: m}, north: {value: 205.1176, unit: m}, up: {value: 29.9118, unit: m}}}
+      fir-319: {recipe: atlas-norway, complexity: clumps, seed: 12684, scale: 1.144, heading: {value: 18, unit: deg}, position: {east: {value: 41.4638, unit: m}, north: {value: 308.4902, unit: m}, up: {value: 15.3164, unit: m}}}
+      fir-320: {recipe: atlas-norway, complexity: clumps, seed: 12721, scale: 1.205, heading: {value: 356, unit: deg}, position: {east: {value: 57.5337, unit: m}, north: {value: 221.6812, unit: m}, up: {value: 3.1840, unit: m}}}
+      fir-321: {recipe: atlas-spruce, complexity: hull, seed: 12758, scale: 1.158, heading: {value: 338, unit: deg}, position: {east: {value: 163.8699, unit: m}, north: {value: 799.1162, unit: m}, up: {value: 23.5215, unit: m}}}
+      fir-322: {recipe: atlas-spruce, complexity: clumps, seed: 12795, scale: 0.994, heading: {value: 197, unit: deg}, position: {east: {value: 36.8726, unit: m}, north: {value: 268.9466, unit: m}, up: {value: 8.1868, unit: m}}}
+      fir-323: {recipe: atlas-spruce, complexity: hull, seed: 12832, scale: 1.291, heading: {value: 247, unit: deg}, position: {east: {value: 193.1909, unit: m}, north: {value: 454.7051, unit: m}, up: {value: 88.4396, unit: m}}}
+      fir-324: {recipe: atlas-norway, complexity: hull, seed: 12869, scale: 1.152, heading: {value: 279, unit: deg}, position: {east: {value: 135.8680, unit: m}, north: {value: 549.9211, unit: m}, up: {value: 81.6347, unit: m}}}
+      fir-325: {recipe: atlas-spruce, complexity: clumps, seed: 12906, scale: 0.970, heading: {value: 71, unit: deg}, position: {east: {value: 100.9848, unit: m}, north: {value: 367.0922, unit: m}, up: {value: 70.2026, unit: m}}}
+      fir-326: {recipe: atlas-spruce, complexity: clumps, seed: 12943, scale: 0.945, heading: {value: 280, unit: deg}, position: {east: {value: 98.9740, unit: m}, north: {value: 375.9711, unit: m}, up: {value: 71.9232, unit: m}}}
+      fir-327: {recipe: atlas-spruce, complexity: hull, seed: 12980, scale: 1.082, heading: {value: 351, unit: deg}, position: {east: {value: 87.1663, unit: m}, north: {value: 565.8343, unit: m}, up: {value: 47.2356, unit: m}}}
+      fir-328: {recipe: atlas-spruce, complexity: clumps, seed: 13017, scale: 0.920, heading: {value: 246, unit: deg}, position: {east: {value: 183.1195, unit: m}, north: {value: 292.1648, unit: m}, up: {value: 52.4243, unit: m}}}
+      fir-329: {recipe: atlas-norway, complexity: clumps, seed: 13054, scale: 1.281, heading: {value: 30, unit: deg}, position: {east: {value: 86.2659, unit: m}, north: {value: 242.9135, unit: m}, up: {value: 15.7025, unit: m}}}
+      fir-330: {recipe: atlas-norway, complexity: clumps, seed: 13091, scale: 1.213, heading: {value: 223, unit: deg}, position: {east: {value: 175.6394, unit: m}, north: {value: 358.3816, unit: m}, up: {value: 66.0774, unit: m}}}
+      fir-331: {recipe: atlas-norway, complexity: hull, seed: 13128, scale: 0.820, heading: {value: 293, unit: deg}, position: {east: {value: -76.7079, unit: m}, north: {value: 398.3309, unit: m}, up: {value: 66.3038, unit: m}}}
+      fir-332: {recipe: atlas-norway, complexity: hull, seed: 13165, scale: 1.179, heading: {value: 111, unit: deg}, position: {east: {value: 117.8870, unit: m}, north: {value: 786.5966, unit: m}, up: {value: 4.3814, unit: m}}}
+      fir-333: {recipe: atlas-norway, complexity: clumps, seed: 13202, scale: 0.810, heading: {value: 169, unit: deg}, position: {east: {value: 169.2418, unit: m}, north: {value: 300.5208, unit: m}, up: {value: 50.6850, unit: m}}}
+      fir-334: {recipe: atlas-spruce, complexity: hull, seed: 13239, scale: 1.226, heading: {value: 279, unit: deg}, position: {east: {value: 107.3102, unit: m}, north: {value: 733.1485, unit: m}, up: {value: 4.4280, unit: m}}}
+      fir-335: {recipe: atlas-norway, complexity: hull, seed: 13276, scale: 0.810, heading: {value: 88, unit: deg}, position: {east: {value: -153.7911, unit: m}, north: {value: 440.3148, unit: m}, up: {value: 88.6739, unit: m}}}
+      fir-336: {recipe: atlas-norway, complexity: hull, seed: 13313, scale: 1.385, heading: {value: 69, unit: deg}, position: {east: {value: 127.7153, unit: m}, north: {value: 380.3321, unit: m}, up: {value: 77.3109, unit: m}}}
+      fir-337: {recipe: atlas-norway, complexity: hull, seed: 13350, scale: 1.041, heading: {value: 172, unit: deg}, position: {east: {value: 248.4508, unit: m}, north: {value: 652.4011, unit: m}, up: {value: 85.3443, unit: m}}}
+      fir-338: {recipe: atlas-spruce, complexity: clumps, seed: 13387, scale: 1.379, heading: {value: 167, unit: deg}, position: {east: {value: 165.8796, unit: m}, north: {value: 292.2040, unit: m}, up: {value: 48.2063, unit: m}}}
+      fir-339: {recipe: atlas-spruce, complexity: hull, seed: 13424, scale: 1.141, heading: {value: 237, unit: deg}, position: {east: {value: 157.7720, unit: m}, north: {value: 664.2771, unit: m}, up: {value: 44.9629, unit: m}}}
+      fir-340: {recipe: atlas-norway, complexity: hull, seed: 13461, scale: 0.988, heading: {value: 91, unit: deg}, position: {east: {value: 152.6132, unit: m}, north: {value: 597.8515, unit: m}, up: {value: 64.4499, unit: m}}}
+      fir-341: {recipe: atlas-norway, complexity: clumps, seed: 13498, scale: 1.225, heading: {value: 21, unit: deg}, position: {east: {value: 85.5402, unit: m}, north: {value: 341.7267, unit: m}, up: {value: 62.3739, unit: m}}}
+      fir-342: {recipe: atlas-spruce, complexity: hull, seed: 13535, scale: 0.914, heading: {value: 173, unit: deg}, position: {east: {value: 130.2284, unit: m}, north: {value: 669.6920, unit: m}, up: {value: 36.8595, unit: m}}}
+      fir-343: {recipe: atlas-norway, complexity: clumps, seed: 13572, scale: 1.070, heading: {value: 309, unit: deg}, position: {east: {value: 125.3160, unit: m}, north: {value: 371.8888, unit: m}, up: {value: 75.5302, unit: m}}}
+      fir-344: {recipe: atlas-norway, complexity: clumps, seed: 13609, scale: 1.202, heading: {value: 32, unit: deg}, position: {east: {value: 134.9006, unit: m}, north: {value: 250.4391, unit: m}, up: {value: 19.8874, unit: m}}}
+      fir-345: {recipe: atlas-spruce, complexity: hull, seed: 13646, scale: 0.831, heading: {value: 157, unit: deg}, position: {east: {value: -92.4732, unit: m}, north: {value: 503.5679, unit: m}, up: {value: 52.0944, unit: m}}}
+      fir-346: {recipe: atlas-norway, complexity: clumps, seed: 13683, scale: 1.036, heading: {value: 139, unit: deg}, position: {east: {value: 156.1628, unit: m}, north: {value: 296.4395, unit: m}, up: {value: 46.1758, unit: m}}}
+      fir-347: {recipe: atlas-norway, complexity: clumps, seed: 13720, scale: 0.975, heading: {value: 175, unit: deg}, position: {east: {value: 104.9878, unit: m}, north: {value: 329.0660, unit: m}, up: {value: 58.7920, unit: m}}}
+      fir-348: {recipe: atlas-norway, complexity: clumps, seed: 13757, scale: 1.351, heading: {value: 57, unit: deg}, position: {east: {value: 110.3532, unit: m}, north: {value: 380.8415, unit: m}, up: {value: 74.1090, unit: m}}}
+      fir-349: {recipe: atlas-norway, complexity: hull, seed: 13794, scale: 0.883, heading: {value: 208, unit: deg}, position: {east: {value: -104.7361, unit: m}, north: {value: 417.0248, unit: m}, up: {value: 64.1718, unit: m}}}
+      fir-350: {recipe: atlas-norway, complexity: hull, seed: 13831, scale: 0.814, heading: {value: 320, unit: deg}, position: {east: {value: 239.9951, unit: m}, north: {value: 692.5270, unit: m}, up: {value: 77.3321, unit: m}}}
+      fir-351: {recipe: atlas-norway, complexity: hull, seed: 13868, scale: 0.959, heading: {value: 38, unit: deg}, position: {east: {value: 180.6666, unit: m}, north: {value: 592.0836, unit: m}, up: {value: 66.9360, unit: m}}}
+      fir-352: {recipe: atlas-norway, complexity: hull, seed: 13905, scale: 0.925, heading: {value: 108, unit: deg}, position: {east: {value: 124.1860, unit: m}, north: {value: 658.5200, unit: m}, up: {value: 38.6325, unit: m}}}
+      fir-353: {recipe: atlas-norway, complexity: hull, seed: 13942, scale: 1.407, heading: {value: 90, unit: deg}, position: {east: {value: 149.5015, unit: m}, north: {value: 675.4972, unit: m}, up: {value: 40.4494, unit: m}}}
+      fir-354: {recipe: atlas-norway, complexity: hull, seed: 13979, scale: 0.794, heading: {value: 231, unit: deg}, position: {east: {value: 183.2173, unit: m}, north: {value: 793.1344, unit: m}, up: {value: 32.3511, unit: m}}}
+      fir-355: {recipe: atlas-norway, complexity: clumps, seed: 14016, scale: 1.175, heading: {value: 12, unit: deg}, position: {east: {value: 131.3765, unit: m}, north: {value: 288.1832, unit: m}, up: {value: 42.7066, unit: m}}}
+      fir-356: {recipe: atlas-norway, complexity: hull, seed: 14053, scale: 1.175, heading: {value: 206, unit: deg}, position: {east: {value: -104.7390, unit: m}, north: {value: 581.8153, unit: m}, up: {value: 68.2998, unit: m}}}
+      fir-357: {recipe: atlas-norway, complexity: hull, seed: 14090, scale: 1.044, heading: {value: 228, unit: deg}, position: {east: {value: -111.1971, unit: m}, north: {value: 602.9589, unit: m}, up: {value: 75.4795, unit: m}}}
+      fir-358: {recipe: atlas-norway, complexity: hull, seed: 14127, scale: 0.775, heading: {value: 147, unit: deg}, position: {east: {value: 94.7489, unit: m}, north: {value: 389.7602, unit: m}, up: {value: 73.0572, unit: m}}}
+      fir-359: {recipe: atlas-norway, complexity: clumps, seed: 14164, scale: 1.142, heading: {value: 299, unit: deg}, position: {east: {value: 228.4154, unit: m}, north: {value: 328.7315, unit: m}, up: {value: 75.4129, unit: m}}}
+      fir-360: {recipe: atlas-norway, complexity: hull, seed: 14201, scale: 0.960, heading: {value: 34, unit: deg}, position: {east: {value: 185.4108, unit: m}, north: {value: 421.8228, unit: m}, up: {value: 84.8832, unit: m}}}
+      fir-361: {recipe: atlas-norway, complexity: hull, seed: 14238, scale: 0.805, heading: {value: 172, unit: deg}, position: {east: {value: 112.4247, unit: m}, north: {value: 421.3840, unit: m}, up: {value: 76.9618, unit: m}}}
+      fir-362: {recipe: atlas-spruce, complexity: clumps, seed: 14275, scale: 0.915, heading: {value: 55, unit: deg}, position: {east: {value: 121.2125, unit: m}, north: {value: 332.8180, unit: m}, up: {value: 63.1879, unit: m}}}
+      fir-363: {recipe: atlas-norway, complexity: hull, seed: 14312, scale: 1.089, heading: {value: 355, unit: deg}, position: {east: {value: -85.5161, unit: m}, north: {value: 581.8437, unit: m}, up: {value: 61.6306, unit: m}}}
+      fir-364: {recipe: atlas-spruce, complexity: hull, seed: 14349, scale: 0.815, heading: {value: 257, unit: deg}, position: {east: {value: 149.1638, unit: m}, north: {value: 545.0043, unit: m}, up: {value: 85.3998, unit: m}}}
+      fir-365: {recipe: atlas-spruce, complexity: hull, seed: 14386, scale: 1.332, heading: {value: 233, unit: deg}, position: {east: {value: 156.3158, unit: m}, north: {value: 774.9980, unit: m}, up: {value: 23.9502, unit: m}}}
+      fir-366: {recipe: atlas-norway, complexity: hull, seed: 14423, scale: 0.971, heading: {value: 216, unit: deg}, position: {east: {value: 183.3431, unit: m}, north: {value: 565.6129, unit: m}, up: {value: 80.1577, unit: m}}}
+      fir-367: {recipe: atlas-norway, complexity: hull, seed: 14460, scale: 1.106, heading: {value: 186, unit: deg}, position: {east: {value: -92.8739, unit: m}, north: {value: 592.5992, unit: m}, up: {value: 65.9324, unit: m}}}
+      fir-368: {recipe: atlas-norway, complexity: hull, seed: 14497, scale: 0.789, heading: {value: 121, unit: deg}, position: {east: {value: 128.4039, unit: m}, north: {value: 697.9171, unit: m}, up: {value: 23.8315, unit: m}}}
+      fir-369: {recipe: atlas-spruce, complexity: hull, seed: 14534, scale: 0.953, heading: {value: 259, unit: deg}, position: {east: {value: 210.8731, unit: m}, north: {value: 756.9010, unit: m}, up: {value: 52.7469, unit: m}}}
+      fir-370: {recipe: atlas-norway, complexity: clumps, seed: 14571, scale: 1.358, heading: {value: 305, unit: deg}, position: {east: {value: 44.9603, unit: m}, north: {value: 316.7139, unit: m}, up: {value: 17.9683, unit: m}}}
+      fir-371: {recipe: atlas-norway, complexity: clumps, seed: 14608, scale: 1.325, heading: {value: 177, unit: deg}, position: {east: {value: 88.0602, unit: m}, north: {value: 367.0987, unit: m}, up: {value: 67.9862, unit: m}}}
+      fir-372: {recipe: atlas-spruce, complexity: clumps, seed: 14645, scale: 1.163, heading: {value: 283, unit: deg}, position: {east: {value: 173.5295, unit: m}, north: {value: 337.0800, unit: m}, up: {value: 61.4091, unit: m}}}
+      fir-373: {recipe: atlas-norway, complexity: hull, seed: 14682, scale: 0.837, heading: {value: 51, unit: deg}, position: {east: {value: 86.1585, unit: m}, north: {value: 464.4004, unit: m}, up: {value: 73.1590, unit: m}}}
+      fir-374: {recipe: atlas-norway, complexity: hull, seed: 14719, scale: 1.192, heading: {value: 346, unit: deg}, position: {east: {value: -110.3314, unit: m}, north: {value: 751.1347, unit: m}, up: {value: 69.1477, unit: m}}}
+      fir-375: {recipe: atlas-norway, complexity: clumps, seed: 14756, scale: 0.909, heading: {value: 316, unit: deg}, position: {east: {value: 179.5012, unit: m}, north: {value: 316.5421, unit: m}, up: {value: 56.0130, unit: m}}}
+      fir-376: {recipe: atlas-norway, complexity: clumps, seed: 14793, scale: 1.335, heading: {value: 110, unit: deg}, position: {east: {value: 35.8226, unit: m}, north: {value: 288.4108, unit: m}, up: {value: 10.8899, unit: m}}}
+      fir-377: {recipe: atlas-spruce, complexity: hull, seed: 14830, scale: 1.315, heading: {value: 337, unit: deg}, position: {east: {value: 276.2493, unit: m}, north: {value: 750.5024, unit: m}, up: {value: 86.7516, unit: m}}}
+      fir-378: {recipe: atlas-spruce, complexity: hull, seed: 14867, scale: 1.186, heading: {value: 226, unit: deg}, position: {east: {value: -97.7747, unit: m}, north: {value: 454.7461, unit: m}, up: {value: 57.9076, unit: m}}}
+      fir-379: {recipe: atlas-norway, complexity: hull, seed: 14904, scale: 0.964, heading: {value: 27, unit: deg}, position: {east: {value: -29.3407, unit: m}, north: {value: 464.6060, unit: m}, up: {value: 39.3307, unit: m}}}
+      fir-380: {recipe: atlas-norway, complexity: hull, seed: 14941, scale: 0.975, heading: {value: 344, unit: deg}, position: {east: {value: -62.0428, unit: m}, north: {value: 464.6150, unit: m}, up: {value: 52.2476, unit: m}}}
+      fir-381: {recipe: atlas-spruce, complexity: clumps, seed: 14978, scale: 0.841, heading: {value: 254, unit: deg}, position: {east: {value: 173.3053, unit: m}, north: {value: 284.4604, unit: m}, up: {value: 47.4380, unit: m}}}
+      fir-382: {recipe: atlas-norway, complexity: hull, seed: 15015, scale: 1.387, heading: {value: 42, unit: deg}, position: {east: {value: 222.6185, unit: m}, north: {value: 709.9470, unit: m}, up: {value: 72.2542, unit: m}}}
+      fir-383: {recipe: atlas-norway, complexity: clumps, seed: 15052, scale: 1.214, heading: {value: 245, unit: deg}, position: {east: {value: 203.6198, unit: m}, north: {value: 284.4256, unit: m}, up: {value: 56.3324, unit: m}}}
+      fir-384: {recipe: atlas-norway, complexity: clumps, seed: 15089, scale: 0.843, heading: {value: 307, unit: deg}, position: {east: {value: 194.0301, unit: m}, north: {value: 320.4338, unit: m}, up: {value: 60.8028, unit: m}}}
+      fir-385: {recipe: atlas-spruce, complexity: hull, seed: 15126, scale: 1.377, heading: {value: 213, unit: deg}, position: {east: {value: -96.9031, unit: m}, north: {value: 473.8464, unit: m}, up: {value: 55.4689, unit: m}}}
+      fir-386: {recipe: atlas-spruce, complexity: clumps, seed: 15163, scale: 1.368, heading: {value: 290, unit: deg}, position: {east: {value: 207.4177, unit: m}, north: {value: 300.0800, unit: m}, up: {value: 62.7625, unit: m}}}
+      fir-387: {recipe: atlas-norway, complexity: hull, seed: 15200, scale: 1.331, heading: {value: 29, unit: deg}, position: {east: {value: -99.9795, unit: m}, north: {value: 704.2488, unit: m}, up: {value: 70.4596, unit: m}}}
+      fir-388: {recipe: atlas-spruce, complexity: clumps, seed: 15237, scale: 1.193, heading: {value: 163, unit: deg}, position: {east: {value: 194.1953, unit: m}, north: {value: 304.4569, unit: m}, up: {value: 58.2600, unit: m}}}
+      fir-389: {recipe: atlas-norway, complexity: hull, seed: 15274, scale: 1.405, heading: {value: 356, unit: deg}, position: {east: {value: 82.7393, unit: m}, north: {value: 449.8685, unit: m}, up: {value: 71.5972, unit: m}}}
+      fir-390: {recipe: atlas-norway, complexity: hull, seed: 15311, scale: 1.271, heading: {value: 95, unit: deg}, position: {east: {value: 163.6650, unit: m}, north: {value: 608.4096, unit: m}, up: {value: 60.6618, unit: m}}}
+      fir-391: {recipe: atlas-norway, complexity: hull, seed: 15348, scale: 0.950, heading: {value: 104, unit: deg}, position: {east: {value: 217.5490, unit: m}, north: {value: 798.6011, unit: m}, up: {value: 41.7444, unit: m}}}
+      fir-392: {recipe: atlas-norway, complexity: clumps, seed: 15385, scale: 1.404, heading: {value: 244, unit: deg}, position: {east: {value: 212.6583, unit: m}, north: {value: 316.3226, unit: m}, up: {value: 67.2876, unit: m}}}
+      fir-393: {recipe: atlas-norway, complexity: hull, seed: 15422, scale: 0.842, heading: {value: 61, unit: deg}, position: {east: {value: 172.9788, unit: m}, north: {value: 389.5872, unit: m}, up: {value: 75.7025, unit: m}}}
+      fir-394: {recipe: atlas-norway, complexity: hull, seed: 15459, scale: 1.364, heading: {value: 339, unit: deg}, position: {east: {value: 175.3709, unit: m}, north: {value: 603.4149, unit: m}, up: {value: 63.5309, unit: m}}}
+      fir-395: {recipe: atlas-norway, complexity: hull, seed: 15496, scale: 1.374, heading: {value: 281, unit: deg}, position: {east: {value: -151.7401, unit: m}, north: {value: 798.5596, unit: m}, up: {value: 89.7233, unit: m}}}
+      fir-396: {recipe: atlas-norway, complexity: clumps, seed: 15533, scale: 1.138, heading: {value: 192, unit: deg}, position: {east: {value: 120.5875, unit: m}, north: {value: 320.3450, unit: m}, up: {value: 58.2222, unit: m}}}
+      fir-397: {recipe: atlas-spruce, complexity: hull, seed: 15570, scale: 0.956, heading: {value: 328, unit: deg}, position: {east: {value: 217.0136, unit: m}, north: {value: 739.0245, unit: m}, up: {value: 62.4430, unit: m}}}
+      fir-398: {recipe: atlas-norway, complexity: hull, seed: 15607, scale: 1.313, heading: {value: 262, unit: deg}, position: {east: {value: -39.4267, unit: m}, north: {value: 494.1195, unit: m}, up: {value: 35.6051, unit: m}}}
+      fir-399: {recipe: atlas-norway, complexity: hull, seed: 15644, scale: 0.970, heading: {value: 79, unit: deg}, position: {east: {value: 130.8717, unit: m}, north: {value: 810.7731, unit: m}, up: {value: 4.9901, unit: m}}}
+      fir-400: {recipe: atlas-norway, complexity: hull, seed: 15681, scale: 1.312, heading: {value: 187, unit: deg}, position: {east: {value: -85.5670, unit: m}, north: {value: 544.5362, unit: m}, up: {value: 55.1982, unit: m}}}
+      fir-401: {recipe: atlas-spruce, complexity: hull, seed: 15718, scale: 0.992, heading: {value: 187, unit: deg}, position: {east: {value: -85.0260, unit: m}, north: {value: 744.7990, unit: m}, up: {value: 59.6241, unit: m}}}
+      fir-402: {recipe: atlas-norway, complexity: clumps, seed: 15755, scale: 1.364, heading: {value: 210, unit: deg}, position: {east: {value: 181.7510, unit: m}, north: {value: 341.5403, unit: m}, up: {value: 63.9109, unit: m}}}
+      fir-403: {recipe: atlas-norway, complexity: hull, seed: 15792, scale: 1.325, heading: {value: 32, unit: deg}, position: {east: {value: 150.6486, unit: m}, north: {value: 630.7399, unit: m}, up: {value: 53.7901, unit: m}}}
+      fir-404: {recipe: atlas-norway, complexity: hull, seed: 15829, scale: 1.233, heading: {value: 124, unit: deg}, position: {east: {value: 238.4290, unit: m}, north: {value: 630.3386, unit: m}, up: {value: 89.5715, unit: m}}}
+      fir-405: {recipe: atlas-norway, complexity: clumps, seed: 15866, scale: 0.910, heading: {value: 99, unit: deg}, position: {east: {value: 44.9982, unit: m}, north: {value: 288.4216, unit: m}, up: {value: 14.6303, unit: m}}}
+      fir-406: {recipe: atlas-norway, complexity: clumps, seed: 15903, scale: 1.273, heading: {value: 121, unit: deg}, position: {east: {value: 78.0412, unit: m}, north: {value: 239.6312, unit: m}, up: {value: 13.3498, unit: m}}}
+      fir-407: {recipe: atlas-norway, complexity: hull, seed: 15940, scale: 0.829, heading: {value: 18, unit: deg}, position: {east: {value: 187.8041, unit: m}, north: {value: 804.9051, unit: m}, up: {value: 32.3572, unit: m}}}
+      fir-408: {recipe: atlas-norway, complexity: clumps, seed: 15977, scale: 1.348, heading: {value: 13, unit: deg}, position: {east: {value: 82.7707, unit: m}, north: {value: 215.2022, unit: m}, up: {value: 4.2824, unit: m}}}
+      fir-409: {recipe: atlas-norway, complexity: hull, seed: 16014, scale: 0.877, heading: {value: 19, unit: deg}, position: {east: {value: 153.8579, unit: m}, north: {value: 560.1374, unit: m}, up: {value: 79.9876, unit: m}}}
+      fir-410: {recipe: atlas-norway, complexity: clumps, seed: 16051, scale: 0.988, heading: {value: 184, unit: deg}, position: {east: {value: 103.2636, unit: m}, north: {value: 312.2951, unit: m}, up: {value: 52.1876, unit: m}}}
+      fir-411: {recipe: atlas-norway, complexity: hull, seed: 16088, scale: 1.037, heading: {value: 293, unit: deg}, position: {east: {value: 112.2473, unit: m}, north: {value: 698.3881, unit: m}, up: {value: 18.6397, unit: m}}}
+      fir-412: {recipe: atlas-norway, complexity: hull, seed: 16125, scale: 0.975, heading: {value: 311, unit: deg}, position: {east: {value: 213.3543, unit: m}, north: {value: 675.3679, unit: m}, up: {value: 76.9073, unit: m}}}
+      fir-413: {recipe: atlas-norway, complexity: hull, seed: 16162, scale: 1.317, heading: {value: 64, unit: deg}, position: {east: {value: 239.2029, unit: m}, north: {value: 709.5341, unit: m}, up: {value: 75.9554, unit: m}}}
+      fir-414: {recipe: atlas-spruce, complexity: clumps, seed: 16199, scale: 1.011, heading: {value: 310, unit: deg}, position: {east: {value: 232.6399, unit: m}, north: {value: 320.6274, unit: m}, up: {value: 73.6856, unit: m}}}
+      fir-415: {recipe: atlas-norway, complexity: clumps, seed: 16236, scale: 1.129, heading: {value: 52, unit: deg}, position: {east: {value: 67.0375, unit: m}, north: {value: 221.6845, unit: m}, up: {value: 4.7148, unit: m}}}
+      fir-416: {recipe: atlas-norway, complexity: hull, seed: 16273, scale: 0.945, heading: {value: 86, unit: deg}, position: {east: {value: 190.7538, unit: m}, north: {value: 554.9673, unit: m}, up: {value: 84.7668, unit: m}}}
+      fir-417: {recipe: atlas-spruce, complexity: clumps, seed: 16310, scale: 0.851, heading: {value: 60, unit: deg}, position: {east: {value: 187.1599, unit: m}, north: {value: 284.4775, unit: m}, up: {value: 50.8519, unit: m}}}
+      fir-418: {recipe: atlas-spruce, complexity: hull, seed: 16347, scale: 1.274, heading: {value: 282, unit: deg}, position: {east: {value: 208.1478, unit: m}, north: {value: 721.3717, unit: m}, up: {value: 64.3180, unit: m}}}
+      fir-419: {recipe: atlas-norway, complexity: clumps, seed: 16384, scale: 0.774, heading: {value: 137, unit: deg}, position: {east: {value: 96.0238, unit: m}, north: {value: 304.1716, unit: m}, up: {value: 48.2793, unit: m}}}
+      fir-420: {recipe: atlas-spruce, complexity: hull, seed: 16421, scale: 1.090, heading: {value: 210, unit: deg}, position: {east: {value: -110.4238, unit: m}, north: {value: 733.4001, unit: m}, up: {value: 69.8371, unit: m}}}
+      fir-421: {recipe: atlas-norway, complexity: clumps, seed: 16458, scale: 1.032, heading: {value: 54, unit: deg}, position: {east: {value: 131.0524, unit: m}, north: {value: 333.2939, unit: m}, up: {value: 65.2656, unit: m}}}
+      fir-422: {recipe: atlas-norway, complexity: hull, seed: 16495, scale: 1.227, heading: {value: 264, unit: deg}, position: {east: {value: 146.8747, unit: m}, north: {value: 786.8592, unit: m}, up: {value: 18.0621, unit: m}}}
+      fir-423: {recipe: atlas-norway, complexity: hull, seed: 16532, scale: 1.208, heading: {value: 354, unit: deg}, position: {east: {value: -86.6156, unit: m}, north: {value: 692.5633, unit: m}, up: {value: 66.7644, unit: m}}}
+      fir-424: {recipe: atlas-spruce, complexity: clumps, seed: 16569, scale: 1.005, heading: {value: 14, unit: deg}, position: {east: {value: 161.6643, unit: m}, north: {value: 214.8971, unit: m}, up: {value: 6.7618, unit: m}}}
+      fir-425: {recipe: atlas-norway, complexity: hull, seed: 16606, scale: 1.126, heading: {value: 131, unit: deg}, position: {east: {value: 126.8403, unit: m}, north: {value: 624.9880, unit: m}, up: {value: 52.0678, unit: m}}}
+      fir-426: {recipe: atlas-norway, complexity: clumps, seed: 16643, scale: 1.150, heading: {value: 82, unit: deg}, position: {east: {value: 129.6948, unit: m}, north: {value: 242.9661, unit: m}, up: {value: 16.4377, unit: m}}}
+      fir-427: {recipe: atlas-spruce, complexity: clumps, seed: 16680, scale: 0.796, heading: {value: 203, unit: deg}, position: {east: {value: 147.3159, unit: m}, north: {value: 218.6208, unit: m}, up: {value: 5.7901, unit: m}}}
+      fir-428: {recipe: atlas-norway, complexity: clumps, seed: 16717, scale: 1.299, heading: {value: 170, unit: deg}, position: {east: {value: 30.2151, unit: m}, north: {value: 280.4095, unit: m}, up: {value: 7.3988, unit: m}}}
+      fir-429: {recipe: atlas-spruce, complexity: hull, seed: 16754, scale: 1.285, heading: {value: 291, unit: deg}, position: {east: {value: -102.7981, unit: m}, north: {value: 403.0627, unit: m}, up: {value: 65.9367, unit: m}}}
+      fir-430: {recipe: atlas-norway, complexity: clumps, seed: 16791, scale: 0.958, heading: {value: 154, unit: deg}, position: {east: {value: 95.6055, unit: m}, north: {value: 242.9168, unit: m}, up: {value: 16.0656, unit: m}}}
+      fir-431: {recipe: atlas-spruce, complexity: clumps, seed: 16828, scale: 1.215, heading: {value: 0, unit: deg}, position: {east: {value: 227.8659, unit: m}, north: {value: 312.1818, unit: m}, up: {value: 71.1608, unit: m}}}
+      fir-432: {recipe: atlas-norway, complexity: clumps, seed: 16865, scale: 0.799, heading: {value: 222, unit: deg}, position: {east: {value: 85.1513, unit: m}, north: {value: 324.7266, unit: m}, up: {value: 54.3342, unit: m}}}
+      fir-433: {recipe: atlas-norway, complexity: hull, seed: 16902, scale: 0.879, heading: {value: 317, unit: deg}, position: {east: {value: -113.8849, unit: m}, north: {value: 570.9976, unit: m}, up: {value: 71.6345, unit: m}}}
+      fir-434: {recipe: atlas-norway, complexity: hull, seed: 16939, scale: 1.335, heading: {value: 262, unit: deg}, position: {east: {value: -30.3561, unit: m}, north: {value: 554.9600, unit: m}, up: {value: 17.7471, unit: m}}}
+      fir-435: {recipe: atlas-spruce, complexity: clumps, seed: 16976, scale: 1.327, heading: {value: 91, unit: deg}, position: {east: {value: 175.4544, unit: m}, north: {value: 328.8649, unit: m}, up: {value: 60.0799, unit: m}}}
+      fir-436: {recipe: atlas-spruce, complexity: clumps, seed: 17013, scale: 0.953, heading: {value: 7, unit: deg}, position: {east: {value: 159.5322, unit: m}, north: {value: 304.3629, unit: m}, up: {value: 49.1786, unit: m}}}
+      fir-437: {recipe: atlas-spruce, complexity: hull, seed: 17050, scale: 1.322, heading: {value: 243, unit: deg}, position: {east: {value: -38.0365, unit: m}, north: {value: 544.6367, unit: m}, up: {value: 22.4362, unit: m}}}
+      fir-438: {recipe: atlas-norway, complexity: hull, seed: 17087, scale: 0.945, heading: {value: 79, unit: deg}, position: {east: {value: -33.3136, unit: m}, north: {value: 524.3695, unit: m}, up: {value: 25.8322, unit: m}}}
+      fir-439: {recipe: atlas-norway, complexity: hull, seed: 17124, scale: 1.056, heading: {value: 181, unit: deg}, position: {east: {value: -29.3887, unit: m}, north: {value: 636.1169, unit: m}, up: {value: 26.4344, unit: m}}}
+      fir-440: {recipe: atlas-norway, complexity: hull, seed: 17161, scale: 0.858, heading: {value: 309, unit: deg}, position: {east: {value: 335.4975, unit: m}, north: {value: 756.6246, unit: m}, up: {value: 89.0639, unit: m}}}
+      fir-441: {recipe: atlas-spruce, complexity: clumps, seed: 17198, scale: 0.801, heading: {value: 44, unit: deg}, position: {east: {value: 111.7423, unit: m}, north: {value: 354.5509, unit: m}, up: {value: 71.2824, unit: m}}}
+      fir-442: {recipe: atlas-spruce, complexity: hull, seed: 17235, scale: 1.364, heading: {value: 42, unit: deg}, position: {east: {value: 150.9775, unit: m}, north: {value: 398.4583, unit: m}, up: {value: 86.0693, unit: m}}}
+      fir-443: {recipe: atlas-norway, complexity: hull, seed: 17272, scale: 0.895, heading: {value: 16, unit: deg}, position: {east: {value: 97.6695, unit: m}, north: {value: 576.3765, unit: m}, up: {value: 50.5712, unit: m}}}
+      fir-444: {recipe: atlas-spruce, complexity: hull, seed: 17309, scale: 1.075, heading: {value: 162, unit: deg}, position: {east: {value: -142.8494, unit: m}, north: {value: 431.1315, unit: m}, up: {value: 88.1388, unit: m}}}
+      fir-445: {recipe: atlas-norway, complexity: hull, seed: 17346, scale: 1.091, heading: {value: 84, unit: deg}, position: {east: {value: 175.6418, unit: m}, north: {value: 407.9621, unit: m}, up: {value: 84.1452, unit: m}}}
+      fir-446: {recipe: atlas-spruce, complexity: clumps, seed: 17383, scale: 0.917, heading: {value: 218, unit: deg}, position: {east: {value: 162.5818, unit: m}, north: {value: 284.4260, unit: m}, up: {value: 44.7992, unit: m}}}
+      fir-447: {recipe: atlas-spruce, complexity: hull, seed: 17420, scale: 1.332, heading: {value: 142, unit: deg}, position: {east: {value: -88.3010, unit: m}, north: {value: 407.4521, unit: m}, up: {value: 68.5428, unit: m}}}
+      fir-448: {recipe: atlas-spruce, complexity: clumps, seed: 17457, scale: 1.020, heading: {value: 317, unit: deg}, position: {east: {value: 146.9868, unit: m}, north: {value: 300.5080, unit: m}, up: {value: 48.9928, unit: m}}}
+      fir-449: {recipe: atlas-norway, complexity: hull, seed: 17494, scale: 0.986, heading: {value: 237, unit: deg}, position: {east: {value: 89.3321, unit: m}, north: {value: 686.5939, unit: m}, up: {value: 13.9992, unit: m}}}
+      fir-450: {recipe: atlas-spruce, complexity: clumps, seed: 17531, scale: 0.948, heading: {value: 223, unit: deg}, position: {east: {value: 144.2348, unit: m}, north: {value: 243.0025, unit: m}, up: {value: 16.5772, unit: m}}}
+      fir-451: {recipe: atlas-norway, complexity: hull, seed: 17568, scale: 1.234, heading: {value: 276, unit: deg}, position: {east: {value: -61.1467, unit: m}, north: {value: 393.8684, unit: m}, up: {value: 60.2663, unit: m}}}
+      fir-452: {recipe: atlas-norway, complexity: hull, seed: 17605, scale: 0.761, heading: {value: 193, unit: deg}, position: {east: {value: -84.6439, unit: m}, north: {value: 449.6042, unit: m}, up: {value: 57.3679, unit: m}}}
+      fir-453: {recipe: atlas-norway, complexity: hull, seed: 17642, scale: 0.770, heading: {value: 120, unit: deg}, position: {east: {value: -46.8716, unit: m}, north: {value: 483.8172, unit: m}, up: {value: 40.4883, unit: m}}}
+      fir-454: {recipe: atlas-spruce, complexity: clumps, seed: 17679, scale: 1.198, heading: {value: 10, unit: deg}, position: {east: {value: 85.1106, unit: m}, north: {value: 284.2674, unit: m}, up: {value: 39.0295, unit: m}}}
+      fir-455: {recipe: atlas-spruce, complexity: clumps, seed: 17716, scale: 0.902, heading: {value: 259, unit: deg}, position: {east: {value: 31.5799, unit: m}, north: {value: 261.7638, unit: m}, up: {value: 5.4534, unit: m}}}
+      fir-456: {recipe: atlas-norway, complexity: hull, seed: 17753, scale: 1.146, heading: {value: 268, unit: deg}, position: {east: {value: 209.4049, unit: m}, north: {value: 658.3379, unit: m}, up: {value: 80.1189, unit: m}}}

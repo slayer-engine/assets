@@ -1,0 +1,1 @@
+sets-searching-studies-summit-composite-job . :: sh tools/assess.sh sets/searching/studies/summit-composite-job.yaml

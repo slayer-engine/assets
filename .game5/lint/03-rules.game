@@ -1,0 +1,6 @@
+# Names that are written in capitals where they are named: the README file,
+# and the organisations and programmes the propulsion studies cite.
+abbreviations README MARAD NISMO NAVAIR BEAMS
+
+# Compiler variables that oakland's cgo bridge names.
+abbreviations CXXFLAGS SRCDIR

@@ -1,0 +1,1 @@
+sets-ferruccio-playground . :: sh tools/assess.sh sets/ferruccio-playground.yaml

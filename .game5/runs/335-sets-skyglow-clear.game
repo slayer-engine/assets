@@ -1,0 +1,1 @@
+sets-skyglow-clear . :: sh tools/assess.sh sets/skyglow-clear.yaml

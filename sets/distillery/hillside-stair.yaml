@@ -1,0 +1,546 @@
+version: gadget-assembly/v1
+name: distillery-hillside-stair
+title: "Switchback stair from the wisteria arbor to the yard"
+sources:
+  - "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N62_00_W008_00_DEM/Copernicus_DSM_COG_10_N62_00_W008_00_DEM.tif"
+geometry-notes: "Treads follow terrain sampled along eight flights. Flat landings turn between flights; paired steel rails follow the rise. Coordinates are metres from the foot of the stair. Luminarias (luminaria.yaml) line both edges of every flight."
+libraries: [luminaria.yaml]
+parts:
+  - id: flight-1
+    at: [0.1, 0.2, -0.2]
+    rotate-deg: [0, 65.2389, 0]
+    parts:
+      - {id: treads-1, at: [0.3676, -1.1967, 0], repeat: {count: 9, step: [0.2353, 0.1533, 0]}, solid: {kind: box, finish: asphalt, size: [0.2553, 2.7, 2.35]}}
+      - {id: uphill-rail-1, at: [1.3088, 1.65, -1.04], rotate-deg: [0, 0, 33.0906], solid: {kind: box, finish: dark, size: [2.5726, 0.074, 0.078]}}
+      - {id: uphill-post-1, at: [0.32, 0.48, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-1, at: [1.3088, 1.65, 1.04], rotate-deg: [0, 0, 33.0906], solid: {kind: box, finish: dark, size: [2.5726, 0.074, 0.078]}}
+      - {id: downhill-post-1, at: [0.32, 0.48, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-2, at: [2.9596, 0.18, 0], repeat: {count: 2, step: [1.1838, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [1.2038, 2.7, 2.35]}}
+      - {id: uphill-rail-2, at: [3.5515, 2.49, -1.04], rotate-deg: [0, 0, 7.2213], solid: {kind: box, finish: dark, size: [2.4316, 0.074, 0.078]}}
+      - {id: uphill-post-2, at: [2.4377, 1.86, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-2, at: [3.5515, 2.49, 1.04], rotate-deg: [0, 0, 7.2213], solid: {kind: box, finish: dark, size: [2.4316, 0.074, 0.078]}}
+      - {id: downhill-post-2, at: [2.4377, 1.86, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-3, at: [5.13, 0.4633, 0], repeat: {count: 3, step: [0.7892, 0.1333, 0]}, solid: {kind: box, finish: asphalt, size: [0.8092, 2.7, 2.35]}}
+      - {id: uphill-rail-3, at: [5.9192, 2.84, -1.04], rotate-deg: [0, 0, 9.5891], solid: {kind: box, finish: dark, size: [2.4462, 0.074, 0.078]}}
+      - {id: uphill-post-3, at: [4.8054, 2.16, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-3, at: [5.9192, 2.84, 1.04], rotate-deg: [0, 0, 9.5891], solid: {kind: box, finish: dark, size: [2.4462, 0.074, 0.078]}}
+      - {id: downhill-post-3, at: [4.8054, 2.16, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-4, at: [7.695, 0.88, 0], repeat: {count: 2, step: [1.1838, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [1.2038, 2.7, 2.35]}}
+      - {id: uphill-rail-4, at: [8.2869, 3.19, -1.04], rotate-deg: [0, 0, 7.2213], solid: {kind: box, finish: dark, size: [2.4316, 0.074, 0.078]}}
+      - {id: uphill-post-4, at: [7.173, 2.56, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-4, at: [8.2869, 3.19, 1.04], rotate-deg: [0, 0, 7.2213], solid: {kind: box, finish: dark, size: [2.4316, 0.074, 0.078]}}
+      - {id: downhill-post-4, at: [7.173, 2.56, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-5, at: [9.8653, 1.1967, 0], repeat: {count: 3, step: [0.7892, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.8092, 2.7, 2.35]}}
+      - {id: uphill-rail-5, at: [10.6546, 3.59, -1.04], rotate-deg: [0, 0, 11.9244], solid: {kind: box, finish: dark, size: [2.4649, 0.074, 0.078]}}
+      - {id: uphill-post-5, at: [9.5407, 2.86, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-5, at: [10.6546, 3.59, 1.04], rotate-deg: [0, 0, 11.9244], solid: {kind: box, finish: dark, size: [2.4649, 0.074, 0.078]}}
+      - {id: downhill-post-5, at: [9.5407, 2.86, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-6, at: [12.1344, 1.68, 0], repeat: {count: 4, step: [0.5919, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.6119, 2.7, 2.35]}}
+      - {id: uphill-rail-6, at: [13.0222, 4.14, -1.04], rotate-deg: [0, 0, 14.2201], solid: {kind: box, finish: dark, size: [2.4875, 0.074, 0.078]}}
+      - {id: uphill-post-6, at: [11.9084, 3.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-6, at: [13.0222, 4.14, 1.04], rotate-deg: [0, 0, 14.2201], solid: {kind: box, finish: dark, size: [2.4875, 0.074, 0.078]}}
+      - {id: downhill-post-6, at: [11.9084, 3.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-7, at: [14.4428, 2.27, 0], repeat: {count: 5, step: [0.4735, 0.14, 0]}, solid: {kind: box, finish: asphalt, size: [0.4935, 2.7, 2.35]}}
+      - {id: uphill-rail-7, at: [15.3899, 4.79, -1.04], rotate-deg: [0, 0, 16.4702], solid: {kind: box, finish: dark, size: [2.514, 0.074, 0.078]}}
+      - {id: uphill-post-7, at: [14.2761, 3.96, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-7, at: [15.3899, 4.79, 1.04], rotate-deg: [0, 0, 16.4702], solid: {kind: box, finish: dark, size: [2.514, 0.074, 0.078]}}
+      - {id: downhill-post-7, at: [14.2761, 3.96, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-8, at: [16.7711, 2.98, 0], repeat: {count: 6, step: [0.3946, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.4146, 2.7, 2.35]}}
+      - {id: uphill-rail-8, at: [17.7576, 5.59, -1.04], rotate-deg: [0, 0, 20.8128], solid: {kind: box, finish: dark, size: [2.578, 0.074, 0.078]}}
+      - {id: uphill-post-8, at: [16.6438, 4.66, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-8, at: [17.7576, 5.59, 1.04], rotate-deg: [0, 0, 20.8128], solid: {kind: box, finish: dark, size: [2.578, 0.074, 0.078]}}
+      - {id: downhill-post-8, at: [16.6438, 4.66, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-9, at: [19.1782, 3.87, 0], repeat: {count: 5, step: [0.4735, 0.14, 0]}, solid: {kind: box, finish: asphalt, size: [0.4935, 2.7, 2.35]}}
+      - {id: uphill-rail-9, at: [20.1253, 6.39, -1.04], rotate-deg: [0, 0, 16.4702], solid: {kind: box, finish: dark, size: [2.514, 0.074, 0.078]}}
+      - {id: uphill-post-9, at: [19.0114, 5.56, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-9, at: [20.1253, 6.39, 1.04], rotate-deg: [0, 0, 16.4702], solid: {kind: box, finish: dark, size: [2.514, 0.074, 0.078]}}
+      - {id: downhill-post-9, at: [19.0114, 5.56, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-10, at: [21.5459, 4.59, 0], repeat: {count: 5, step: [0.4735, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.4935, 2.7, 2.35]}}
+      - {id: uphill-rail-10, at: [22.4929, 7.14, -1.04], rotate-deg: [0, 0, 18.6693], solid: {kind: box, finish: dark, size: [2.5442, 0.074, 0.078]}}
+      - {id: uphill-post-10, at: [21.3791, 6.26, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-10, at: [22.4929, 7.14, 1.04], rotate-deg: [0, 0, 18.6693], solid: {kind: box, finish: dark, size: [2.5442, 0.074, 0.078]}}
+      - {id: downhill-post-10, at: [21.3791, 6.26, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-11, at: [23.9136, 5.39, 0], repeat: {count: 5, step: [0.4735, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.4935, 2.7, 2.35]}}
+      - {id: uphill-rail-11, at: [24.8606, 7.94, -1.04], rotate-deg: [0, 0, 18.6693], solid: {kind: box, finish: dark, size: [2.5442, 0.074, 0.078]}}
+      - {id: uphill-post-11, at: [23.7468, 7.06, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-11, at: [24.8606, 7.94, 1.04], rotate-deg: [0, 0, 18.6693], solid: {kind: box, finish: dark, size: [2.5442, 0.074, 0.078]}}
+      - {id: downhill-post-11, at: [23.7468, 7.06, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-12, at: [26.1562, 6.194, 0], repeat: {count: 5, step: [0.2235, 0.164, 0]}, solid: {kind: box, finish: asphalt, size: [0.2435, 2.7, 2.35]}}
+      - {id: uphill-rail-12, at: [26.6033, 8.75, -1.04], rotate-deg: [0, 0, 36.2661], solid: {kind: box, finish: dark, size: [1.4312, 0.074, 0.078]}}
+      - {id: uphill-post-12, at: [26.1145, 7.86, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-12, at: [26.6033, 8.75, 1.04], rotate-deg: [0, 0, 36.2661], solid: {kind: box, finish: dark, size: [1.4312, 0.074, 0.078]}}
+      - {id: downhill-post-12, at: [26.1145, 7.86, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+  - {id: landing-1, at: [0.02, -0.85, -0.32], solid: {kind: box, finish: asphalt, size: [2, 2.1, 2]}}
+  - id: flight-2
+    at: [12, 8.4, -26]
+    rotate-deg: [0, -56.8887, 0]
+    parts:
+      - {id: treads-1, at: [1.4058, -1.205, 0], repeat: {count: 4, step: [0.3116, 0.145, 0]}, solid: {kind: box, finish: asphalt, size: [0.3316, 2.7, 2.35]}}
+      - {id: uphill-rail-1, at: [1.8731, 1.25, -1.04], rotate-deg: [0, 0, 24.9566], solid: {kind: box, finish: dark, size: [1.4196, 0.074, 0.078]}}
+      - {id: uphill-post-1, at: [1.32, 0.48, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-1, at: [1.8731, 1.25, 1.04], rotate-deg: [0, 0, 24.9566], solid: {kind: box, finish: dark, size: [1.4196, 0.074, 0.078]}}
+      - {id: downhill-post-1, at: [1.32, 0.48, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-2, at: [2.9123, -0.6033, 0], repeat: {count: 3, step: [0.8321, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.8521, 2.7, 2.35]}}
+      - {id: uphill-rail-2, at: [3.7444, 1.79, -1.04], rotate-deg: [0, 0, 11.3264], solid: {kind: box, finish: dark, size: [2.5909, 0.074, 0.078]}}
+      - {id: uphill-post-2, at: [2.5663, 1.06, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-2, at: [3.7444, 1.79, 1.04], rotate-deg: [0, 0, 11.3264], solid: {kind: box, finish: dark, size: [2.5909, 0.074, 0.078]}}
+      - {id: downhill-post-2, at: [2.5663, 1.06, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-3, at: [5.6166, -0.12, 0], repeat: {count: 2, step: [1.2481, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [1.2681, 2.7, 2.35]}}
+      - {id: uphill-rail-3, at: [6.2407, 2.19, -1.04], rotate-deg: [0, 0, 6.8529], solid: {kind: box, finish: dark, size: [2.5592, 0.074, 0.078]}}
+      - {id: uphill-post-3, at: [5.0626, 1.56, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-3, at: [6.2407, 2.19, 1.04], rotate-deg: [0, 0, 6.8529], solid: {kind: box, finish: dark, size: [2.5592, 0.074, 0.078]}}
+      - {id: downhill-post-3, at: [5.0626, 1.56, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-4, at: [7.9049, 0.1967, 0], repeat: {count: 3, step: [0.8321, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.8521, 2.7, 2.35]}}
+      - {id: uphill-rail-4, at: [8.737, 2.59, -1.04], rotate-deg: [0, 0, 11.3264], solid: {kind: box, finish: dark, size: [2.5909, 0.074, 0.078]}}
+      - {id: uphill-post-4, at: [7.5588, 1.86, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-4, at: [8.737, 2.59, 1.04], rotate-deg: [0, 0, 11.3264], solid: {kind: box, finish: dark, size: [2.5909, 0.074, 0.078]}}
+      - {id: downhill-post-4, at: [7.5588, 1.86, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-5, at: [10.4012, 0.6967, 0], repeat: {count: 3, step: [0.8321, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.8521, 2.7, 2.35]}}
+      - {id: uphill-rail-5, at: [11.2333, 3.09, -1.04], rotate-deg: [0, 0, 11.3264], solid: {kind: box, finish: dark, size: [2.5909, 0.074, 0.078]}}
+      - {id: uphill-post-5, at: [10.0551, 2.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-5, at: [11.2333, 3.09, 1.04], rotate-deg: [0, 0, 11.3264], solid: {kind: box, finish: dark, size: [2.5909, 0.074, 0.078]}}
+      - {id: downhill-post-5, at: [10.0551, 2.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-6, at: [12.8974, 1.1967, 0], repeat: {count: 3, step: [0.8321, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.8521, 2.7, 2.35]}}
+      - {id: uphill-rail-6, at: [13.7295, 3.59, -1.04], rotate-deg: [0, 0, 11.3264], solid: {kind: box, finish: dark, size: [2.5909, 0.074, 0.078]}}
+      - {id: uphill-post-6, at: [12.5514, 2.86, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-6, at: [13.7295, 3.59, 1.04], rotate-deg: [0, 0, 11.3264], solid: {kind: box, finish: dark, size: [2.5909, 0.074, 0.078]}}
+      - {id: downhill-post-6, at: [12.5514, 2.86, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-7, at: [15.6017, 1.68, 0], repeat: {count: 2, step: [1.2481, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [1.2681, 2.7, 2.35]}}
+      - {id: uphill-rail-7, at: [16.2258, 3.99, -1.04], rotate-deg: [0, 0, 6.8529], solid: {kind: box, finish: dark, size: [2.5592, 0.074, 0.078]}}
+      - {id: uphill-post-7, at: [15.0477, 3.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-7, at: [16.2258, 3.99, 1.04], rotate-deg: [0, 0, 6.8529], solid: {kind: box, finish: dark, size: [2.5592, 0.074, 0.078]}}
+      - {id: downhill-post-7, at: [15.0477, 3.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-8, at: [17.682, 1.9967, 0], repeat: {count: 6, step: [0.416, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.436, 2.7, 2.35]}}
+      - {id: uphill-rail-8, at: [18.7221, 4.64, -1.04], rotate-deg: [0, 0, 21.8309], solid: {kind: box, finish: dark, size: [2.7341, 0.074, 0.078]}}
+      - {id: uphill-post-8, at: [17.5439, 3.66, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-8, at: [18.7221, 4.64, 1.04], rotate-deg: [0, 0, 21.8309], solid: {kind: box, finish: dark, size: [2.7341, 0.074, 0.078]}}
+      - {id: downhill-post-8, at: [17.5439, 3.66, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-9, at: [20.2199, 2.99, 0], repeat: {count: 5, step: [0.4993, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.5193, 2.7, 2.35]}}
+      - {id: uphill-rail-9, at: [21.2184, 5.54, -1.04], rotate-deg: [0, 0, 17.7695], solid: {kind: box, finish: dark, size: [2.6663, 0.074, 0.078]}}
+      - {id: uphill-post-9, at: [20.0402, 4.66, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-9, at: [21.2184, 5.54, 1.04], rotate-deg: [0, 0, 17.7695], solid: {kind: box, finish: dark, size: [2.6663, 0.074, 0.078]}}
+      - {id: downhill-post-9, at: [20.0402, 4.66, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-10, at: [22.6745, 3.7967, 0], repeat: {count: 6, step: [0.416, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.436, 2.7, 2.35]}}
+      - {id: uphill-rail-10, at: [23.7146, 6.44, -1.04], rotate-deg: [0, 0, 21.8309], solid: {kind: box, finish: dark, size: [2.7341, 0.074, 0.078]}}
+      - {id: uphill-post-10, at: [22.5365, 5.46, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-10, at: [23.7146, 6.44, 1.04], rotate-deg: [0, 0, 21.8309], solid: {kind: box, finish: dark, size: [2.7341, 0.074, 0.078]}}
+      - {id: downhill-post-10, at: [22.5365, 5.46, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-11, at: [25.1186, 4.785, 0], repeat: {count: 4, step: [0.3116, 0.155, 0]}, solid: {kind: box, finish: asphalt, size: [0.3316, 2.7, 2.35]}}
+      - {id: uphill-rail-11, at: [25.5859, 7.25, -1.04], rotate-deg: [0, 0, 26.4495], solid: {kind: box, finish: dark, size: [1.437, 0.074, 0.078]}}
+      - {id: uphill-post-11, at: [25.0328, 6.46, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-11, at: [25.5859, 7.25, 1.04], rotate-deg: [0, 0, 26.4495], solid: {kind: box, finish: dark, size: [1.437, 0.074, 0.078]}}
+      - {id: downhill-post-11, at: [25.0328, 6.46, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+  - {id: landing-2, at: [12, 7.35, -26], solid: {kind: box, finish: asphalt, size: [3.05, 2.1, 3.05]}}
+  - id: flight-3
+    at: [27, 15, -3]
+    rotate-deg: [0, 64.179, 0]
+    parts:
+      - {id: treads-1, at: [1.3172, -1.1967, 0], repeat: {count: 9, step: [0.1344, 0.1533, 0]}, solid: {kind: box, finish: asphalt, size: [0.1544, 2.7, 2.35]}}
+      - {id: uphill-rail-1, at: [1.8549, 1.65, -1.04], rotate-deg: [0, 0, 48.7581], solid: {kind: box, finish: dark, size: [1.8803, 0.074, 0.078]}}
+      - {id: uphill-post-1, at: [1.32, 0.48, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-1, at: [1.8549, 1.65, 1.04], rotate-deg: [0, 0, 48.7581], solid: {kind: box, finish: dark, size: [1.8803, 0.074, 0.078]}}
+      - {id: downhill-post-1, at: [1.32, 0.48, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-2, at: [2.6356, 0.1871, 0], repeat: {count: 7, step: [0.3514, 0.1571, 0]}, solid: {kind: box, finish: asphalt, size: [0.3714, 2.7, 2.35]}}
+      - {id: uphill-rail-2, at: [3.6898, 2.89, -1.04], rotate-deg: [0, 0, 24.093], solid: {kind: box, finish: dark, size: [2.7396, 0.074, 0.078]}}
+      - {id: uphill-post-2, at: [2.5299, 1.86, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-2, at: [3.6898, 2.89, 1.04], rotate-deg: [0, 0, 24.093], solid: {kind: box, finish: dark, size: [2.7396, 0.074, 0.078]}}
+      - {id: downhill-post-2, at: [2.5299, 1.86, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-3, at: [5.2272, 1.28, 0], repeat: {count: 4, step: [0.615, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.635, 2.7, 2.35]}}
+      - {id: uphill-rail-3, at: [6.1497, 3.74, -1.04], rotate-deg: [0, 0, 13.7076], solid: {kind: box, finish: dark, size: [2.577, 0.074, 0.078]}}
+      - {id: uphill-post-3, at: [4.9898, 2.96, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-3, at: [6.1497, 3.74, 1.04], rotate-deg: [0, 0, 13.7076], solid: {kind: box, finish: dark, size: [2.577, 0.074, 0.078]}}
+      - {id: downhill-post-3, at: [4.9898, 2.96, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-4, at: [7.6256, 1.89, 0], repeat: {count: 5, step: [0.492, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.512, 2.7, 2.35]}}
+      - {id: uphill-rail-4, at: [8.6096, 4.44, -1.04], rotate-deg: [0, 0, 18.0155], solid: {kind: box, finish: dark, size: [2.6317, 0.074, 0.078]}}
+      - {id: uphill-post-4, at: [7.4496, 3.56, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-4, at: [8.6096, 4.44, 1.04], rotate-deg: [0, 0, 18.0155], solid: {kind: box, finish: dark, size: [2.6317, 0.074, 0.078]}}
+      - {id: downhill-post-4, at: [7.4496, 3.56, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-5, at: [10.0855, 2.69, 0], repeat: {count: 5, step: [0.492, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.512, 2.7, 2.35]}}
+      - {id: uphill-rail-5, at: [11.0695, 5.24, -1.04], rotate-deg: [0, 0, 18.0155], solid: {kind: box, finish: dark, size: [2.6317, 0.074, 0.078]}}
+      - {id: uphill-post-5, at: [9.9095, 4.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-5, at: [11.0695, 5.24, 1.04], rotate-deg: [0, 0, 18.0155], solid: {kind: box, finish: dark, size: [2.6317, 0.074, 0.078]}}
+      - {id: downhill-post-5, at: [9.9095, 4.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-6, at: [12.4361, 3.4967, 0], repeat: {count: 9, step: [0.2733, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.2933, 2.7, 2.35]}}
+      - {id: uphill-rail-6, at: [13.5294, 6.39, -1.04], rotate-deg: [0, 0, 31.3742], solid: {kind: box, finish: dark, size: [2.9261, 0.074, 0.078]}}
+      - {id: uphill-post-6, at: [12.3694, 5.16, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-6, at: [13.5294, 6.39, 1.04], rotate-deg: [0, 0, 31.3742], solid: {kind: box, finish: dark, size: [2.9261, 0.074, 0.078]}}
+      - {id: downhill-post-6, at: [12.3694, 5.16, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-7, at: [14.913, 4.98, 0], repeat: {count: 8, step: [0.3075, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.3275, 2.7, 2.35]}}
+      - {id: uphill-rail-7, at: [15.9892, 7.74, -1.04], rotate-deg: [0, 0, 26.0044], solid: {kind: box, finish: dark, size: [2.782, 0.074, 0.078]}}
+      - {id: uphill-post-7, at: [14.8293, 6.66, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-7, at: [15.9892, 7.74, 1.04], rotate-deg: [0, 0, 26.0044], solid: {kind: box, finish: dark, size: [2.782, 0.074, 0.078]}}
+      - {id: downhill-post-7, at: [14.8293, 6.66, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-8, at: [17.3422, 6.2, 0], repeat: {count: 10, step: [0.246, 0.17, 0]}, solid: {kind: box, finish: asphalt, size: [0.266, 2.7, 2.35]}}
+      - {id: uphill-rail-8, at: [18.4491, 9.19, -1.04], rotate-deg: [0, 0, 34.648], solid: {kind: box, finish: dark, size: [3.0352, 0.074, 0.078]}}
+      - {id: uphill-post-8, at: [17.2892, 7.86, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-8, at: [18.4491, 9.19, 1.04], rotate-deg: [0, 0, 34.648], solid: {kind: box, finish: dark, size: [3.0352, 0.074, 0.078]}}
+      - {id: downhill-post-8, at: [17.2892, 7.86, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-9, at: [19.925, 7.89, 0], repeat: {count: 5, step: [0.492, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.512, 2.7, 2.35]}}
+      - {id: uphill-rail-9, at: [20.909, 10.44, -1.04], rotate-deg: [0, 0, 18.0155], solid: {kind: box, finish: dark, size: [2.6317, 0.074, 0.078]}}
+      - {id: uphill-post-9, at: [19.7491, 9.56, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-9, at: [20.909, 10.44, 1.04], rotate-deg: [0, 0, 18.0155], solid: {kind: box, finish: dark, size: [2.6317, 0.074, 0.078]}}
+      - {id: downhill-post-9, at: [19.7491, 9.56, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-10, at: [22.3146, 8.6871, 0], repeat: {count: 7, step: [0.3514, 0.1571, 0]}, solid: {kind: box, finish: asphalt, size: [0.3714, 2.7, 2.35]}}
+      - {id: uphill-rail-10, at: [23.3689, 11.39, -1.04], rotate-deg: [0, 0, 24.093], solid: {kind: box, finish: dark, size: [2.7396, 0.074, 0.078]}}
+      - {id: uphill-post-10, at: [22.2089, 10.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-10, at: [23.3689, 11.39, 1.04], rotate-deg: [0, 0, 24.093], solid: {kind: box, finish: dark, size: [2.7396, 0.074, 0.078]}}
+      - {id: downhill-post-10, at: [22.2089, 10.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-11, at: [24.7526, 9.78, 0], repeat: {count: 8, step: [0.3075, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.3275, 2.7, 2.35]}}
+      - {id: uphill-rail-11, at: [25.8288, 12.54, -1.04], rotate-deg: [0, 0, 26.0044], solid: {kind: box, finish: dark, size: [2.782, 0.074, 0.078]}}
+      - {id: uphill-post-11, at: [24.6688, 11.46, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-11, at: [25.8288, 12.54, 1.04], rotate-deg: [0, 0, 26.0044], solid: {kind: box, finish: dark, size: [2.782, 0.074, 0.078]}}
+      - {id: downhill-post-11, at: [24.6688, 11.46, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-12, at: [27.2124, 10.9925, 0], repeat: {count: 8, step: [0.3075, 0.1625, 0]}, solid: {kind: box, finish: asphalt, size: [0.3275, 2.7, 2.35]}}
+      - {id: uphill-rail-12, at: [28.2886, 13.79, -1.04], rotate-deg: [0, 0, 27.8556], solid: {kind: box, finish: dark, size: [2.8273, 0.074, 0.078]}}
+      - {id: uphill-post-12, at: [27.1287, 12.66, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-12, at: [28.2886, 13.79, 1.04], rotate-deg: [0, 0, 27.8556], solid: {kind: box, finish: dark, size: [2.8273, 0.074, 0.078]}}
+      - {id: downhill-post-12, at: [27.1287, 12.66, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-13, at: [29.7236, 12.28, 0], repeat: {count: 6, step: [0.41, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.43, 2.7, 2.35]}}
+      - {id: uphill-rail-13, at: [30.7485, 14.89, -1.04], rotate-deg: [0, 0, 20.0961], solid: {kind: box, finish: dark, size: [2.6644, 0.074, 0.078]}}
+      - {id: uphill-post-13, at: [29.5886, 13.96, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-13, at: [30.7485, 14.89, 1.04], rotate-deg: [0, 0, 20.0961], solid: {kind: box, finish: dark, size: [2.6644, 0.074, 0.078]}}
+      - {id: downhill-post-13, at: [29.5886, 13.96, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-14, at: [32.0793, 13.2, 0], repeat: {count: 6, step: [0.2016, 0.17, 0]}, solid: {kind: box, finish: asphalt, size: [0.2216, 2.7, 2.35]}}
+      - {id: uphill-rail-14, at: [32.5834, 15.85, -1.04], rotate-deg: [0, 0, 40.1328], solid: {kind: box, finish: dark, size: [1.6275, 0.074, 0.078]}}
+      - {id: uphill-post-14, at: [32.0485, 14.86, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-14, at: [32.5834, 15.85, 1.04], rotate-deg: [0, 0, 40.1328], solid: {kind: box, finish: dark, size: [1.6275, 0.074, 0.078]}}
+      - {id: downhill-post-14, at: [32.0485, 14.86, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+  - {id: landing-3, at: [27, 13.95, -3], solid: {kind: box, finish: asphalt, size: [3.05, 2.1, 3.05]}}
+  - id: flight-4
+    at: [42, 30.4, -34]
+    rotate-deg: [0, -63.4349, 0]
+    parts:
+      - {id: treads-1, at: [1.3932, -1.205, 0], repeat: {count: 4, step: [0.2864, 0.145, 0]}, solid: {kind: box, finish: asphalt, size: [0.3064, 2.7, 2.35]}}
+      - {id: uphill-rail-1, at: [1.8229, 1.25, -1.04], rotate-deg: [0, 0, 26.8486], solid: {kind: box, finish: dark, size: [1.3292, 0.074, 0.078]}}
+      - {id: uphill-post-1, at: [1.32, 0.48, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-1, at: [1.8229, 1.25, 1.04], rotate-deg: [0, 0, 26.8486], solid: {kind: box, finish: dark, size: [1.3292, 0.074, 0.078]}}
+      - {id: downhill-post-1, at: [1.32, 0.48, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-2, at: [2.6953, -0.62, 0], repeat: {count: 4, step: [0.5989, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.6189, 2.7, 2.35]}}
+      - {id: uphill-rail-2, at: [3.5937, 1.84, -1.04], rotate-deg: [0, 0, 14.0599], solid: {kind: box, finish: dark, size: [2.5148, 0.074, 0.078]}}
+      - {id: uphill-post-2, at: [2.4658, 1.06, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-2, at: [3.5937, 1.84, 1.04], rotate-deg: [0, 0, 14.0599], solid: {kind: box, finish: dark, size: [2.5148, 0.074, 0.078]}}
+      - {id: downhill-post-2, at: [2.4658, 1.06, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-3, at: [5.0312, -0.01, 0], repeat: {count: 5, step: [0.4792, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.4992, 2.7, 2.35]}}
+      - {id: uphill-rail-3, at: [5.9895, 2.54, -1.04], rotate-deg: [0, 0, 18.4652], solid: {kind: box, finish: dark, size: [2.5708, 0.074, 0.078]}}
+      - {id: uphill-post-3, at: [4.8616, 1.66, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-3, at: [5.9895, 2.54, 1.04], rotate-deg: [0, 0, 18.4652], solid: {kind: box, finish: dark, size: [2.5708, 0.074, 0.078]}}
+      - {id: downhill-post-3, at: [4.8616, 1.66, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-4, at: [7.5867, 0.7967, 0], repeat: {count: 3, step: [0.7986, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.8186, 2.7, 2.35]}}
+      - {id: uphill-rail-4, at: [8.3853, 3.19, -1.04], rotate-deg: [0, 0, 11.7884], solid: {kind: box, finish: dark, size: [2.4924, 0.074, 0.078]}}
+      - {id: uphill-post-4, at: [7.2574, 2.46, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-4, at: [8.3853, 3.19, 1.04], rotate-deg: [0, 0, 11.7884], solid: {kind: box, finish: dark, size: [2.4924, 0.074, 0.078]}}
+      - {id: downhill-post-4, at: [7.2574, 2.46, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-5, at: [9.9824, 1.2633, 0], repeat: {count: 3, step: [0.7986, 0.1333, 0]}, solid: {kind: box, finish: asphalt, size: [0.8186, 2.7, 2.35]}}
+      - {id: uphill-rail-5, at: [10.781, 3.64, -1.04], rotate-deg: [0, 0, 9.4787], solid: {kind: box, finish: dark, size: [2.4739, 0.074, 0.078]}}
+      - {id: uphill-post-5, at: [9.6531, 2.96, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-5, at: [10.781, 3.64, 1.04], rotate-deg: [0, 0, 9.4787], solid: {kind: box, finish: dark, size: [2.4739, 0.074, 0.078]}}
+      - {id: downhill-post-5, at: [9.6531, 2.96, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-6, at: [12.2185, 1.69, 0], repeat: {count: 5, step: [0.4792, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.4992, 2.7, 2.35]}}
+      - {id: uphill-rail-6, at: [13.1768, 4.24, -1.04], rotate-deg: [0, 0, 18.4652], solid: {kind: box, finish: dark, size: [2.5708, 0.074, 0.078]}}
+      - {id: uphill-post-6, at: [12.0489, 3.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-6, at: [13.1768, 4.24, 1.04], rotate-deg: [0, 0, 18.4652], solid: {kind: box, finish: dark, size: [2.5708, 0.074, 0.078]}}
+      - {id: downhill-post-6, at: [12.0489, 3.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-7, at: [14.774, 2.4633, 0], repeat: {count: 3, step: [0.7986, 0.1333, 0]}, solid: {kind: box, finish: asphalt, size: [0.8186, 2.7, 2.35]}}
+      - {id: uphill-rail-7, at: [15.5726, 4.84, -1.04], rotate-deg: [0, 0, 9.4787], solid: {kind: box, finish: dark, size: [2.4739, 0.074, 0.078]}}
+      - {id: uphill-post-7, at: [14.4447, 4.16, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-7, at: [15.5726, 4.84, 1.04], rotate-deg: [0, 0, 9.4787], solid: {kind: box, finish: dark, size: [2.4739, 0.074, 0.078]}}
+      - {id: downhill-post-7, at: [14.4447, 4.16, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-8, at: [17.0101, 2.89, 0], repeat: {count: 5, step: [0.4792, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.4992, 2.7, 2.35]}}
+      - {id: uphill-rail-8, at: [17.9684, 5.44, -1.04], rotate-deg: [0, 0, 18.4652], solid: {kind: box, finish: dark, size: [2.5708, 0.074, 0.078]}}
+      - {id: uphill-post-8, at: [16.8405, 4.56, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-8, at: [17.9684, 5.44, 1.04], rotate-deg: [0, 0, 18.4652], solid: {kind: box, finish: dark, size: [2.5708, 0.074, 0.078]}}
+      - {id: downhill-post-8, at: [16.8405, 4.56, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-9, at: [19.3659, 3.6967, 0], repeat: {count: 6, step: [0.3993, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.4193, 2.7, 2.35]}}
+      - {id: uphill-rail-9, at: [20.3642, 6.34, -1.04], rotate-deg: [0, 0, 22.6556], solid: {kind: box, finish: dark, size: [2.6411, 0.074, 0.078]}}
+      - {id: uphill-post-9, at: [19.2363, 5.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-9, at: [20.3642, 6.34, 1.04], rotate-deg: [0, 0, 22.6556], solid: {kind: box, finish: dark, size: [2.6411, 0.074, 0.078]}}
+      - {id: downhill-post-9, at: [19.2363, 5.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-10, at: [22.161, 4.63, 0], repeat: {count: 2, step: [1.1979, 0.1, 0]}, solid: {kind: box, finish: asphalt, size: [1.2179, 2.7, 2.35]}}
+      - {id: uphill-rail-10, at: [22.76, 6.94, -1.04], rotate-deg: [0, 0, 4.772], solid: {kind: box, finish: dark, size: [2.4491, 0.074, 0.078]}}
+      - {id: uphill-post-10, at: [21.6321, 6.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-10, at: [22.76, 6.94, 1.04], rotate-deg: [0, 0, 4.772], solid: {kind: box, finish: dark, size: [2.4491, 0.074, 0.078]}}
+      - {id: downhill-post-10, at: [21.6321, 6.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-11, at: [24.1575, 4.8967, 0], repeat: {count: 6, step: [0.3993, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.4193, 2.7, 2.35]}}
+      - {id: uphill-rail-11, at: [25.1558, 7.54, -1.04], rotate-deg: [0, 0, 22.6556], solid: {kind: box, finish: dark, size: [2.6411, 0.074, 0.078]}}
+      - {id: uphill-post-11, at: [24.0279, 6.56, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-11, at: [25.1558, 7.54, 1.04], rotate-deg: [0, 0, 22.6556], solid: {kind: box, finish: dark, size: [2.6411, 0.074, 0.078]}}
+      - {id: downhill-post-11, at: [24.0279, 6.56, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-12, at: [26.753, 5.8633, 0], repeat: {count: 3, step: [0.7986, 0.1333, 0]}, solid: {kind: box, finish: asphalt, size: [0.8186, 2.7, 2.35]}}
+      - {id: uphill-rail-12, at: [27.5516, 8.24, -1.04], rotate-deg: [0, 0, 9.4787], solid: {kind: box, finish: dark, size: [2.4739, 0.074, 0.078]}}
+      - {id: uphill-post-12, at: [26.4237, 7.56, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-12, at: [27.5516, 8.24, 1.04], rotate-deg: [0, 0, 9.4787], solid: {kind: box, finish: dark, size: [2.4739, 0.074, 0.078]}}
+      - {id: downhill-post-12, at: [26.4237, 7.56, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-13, at: [28.9491, 6.2967, 0], repeat: {count: 6, step: [0.3993, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.4193, 2.7, 2.35]}}
+      - {id: uphill-rail-13, at: [29.9473, 8.94, -1.04], rotate-deg: [0, 0, 22.6556], solid: {kind: box, finish: dark, size: [2.6411, 0.074, 0.078]}}
+      - {id: uphill-post-13, at: [28.8194, 7.96, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-13, at: [29.9473, 8.94, 1.04], rotate-deg: [0, 0, 22.6556], solid: {kind: box, finish: dark, size: [2.6411, 0.074, 0.078]}}
+      - {id: downhill-post-13, at: [28.8194, 7.96, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-14, at: [31.1893, 7.3008, 0], repeat: {count: 13, step: [0.0881, 0.1708, 0]}, solid: {kind: box, finish: asphalt, size: [0.1081, 2.7, 2.35]}}
+      - {id: uphill-rail-14, at: [31.7181, 10.55, -1.04], rotate-deg: [0, 0, 62.7008], solid: {kind: box, finish: dark, size: [2.5432, 0.074, 0.078]}}
+      - {id: uphill-post-14, at: [31.2152, 8.96, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-14, at: [31.7181, 10.55, 1.04], rotate-deg: [0, 0, 62.7008], solid: {kind: box, finish: dark, size: [2.5432, 0.074, 0.078]}}
+      - {id: downhill-post-14, at: [31.2152, 8.96, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+  - {id: landing-4, at: [42, 29.35, -34], solid: {kind: box, finish: asphalt, size: [3.05, 2.1, 3.05]}}
+  - id: flight-5
+    at: [57, 41.1, -4]
+    rotate-deg: [0, 64.1336, 0]
+    parts:
+      - {id: treads-1, at: [1.5487, -1.46, 0], repeat: {count: 2, step: [0.5975, -0.11, 0]}, solid: {kind: box, finish: asphalt, size: [0.6175, 2.7, 2.35]}}
+      - {id: uphill-rail-1, at: [1.8475, 0.85, -1.04], rotate-deg: [0, 0, -10.4318], solid: {kind: box, finish: dark, size: [1.26, 0.074, 0.078]}}
+      - {id: uphill-post-1, at: [1.32, 0.48, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-1, at: [1.8475, 0.85, 1.04], rotate-deg: [0, 0, -10.4318], solid: {kind: box, finish: dark, size: [1.26, 0.074, 0.078]}}
+      - {id: downhill-post-1, at: [1.32, 0.48, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-2, at: [2.6894, -1.41, 0], repeat: {count: 5, step: [0.489, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.509, 2.7, 2.35]}}
+      - {id: uphill-rail-2, at: [3.6674, 1.14, -1.04], rotate-deg: [0, 0, 18.1184], solid: {kind: box, finish: dark, size: [2.6175, 0.074, 0.078]}}
+      - {id: uphill-post-2, at: [2.5149, 0.26, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-2, at: [3.6674, 1.14, 1.04], rotate-deg: [0, 0, 18.1184], solid: {kind: box, finish: dark, size: [2.6175, 0.074, 0.078]}}
+      - {id: downhill-post-2, at: [2.5149, 0.26, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-3, at: [5.2974, -0.6033, 0], repeat: {count: 3, step: [0.815, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.835, 2.7, 2.35]}}
+      - {id: uphill-rail-3, at: [6.1124, 1.79, -1.04], rotate-deg: [0, 0, 11.5578], solid: {kind: box, finish: dark, size: [2.5406, 0.074, 0.078]}}
+      - {id: uphill-post-3, at: [4.9599, 1.06, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-3, at: [6.1124, 1.79, 1.04], rotate-deg: [0, 0, 11.5578], solid: {kind: box, finish: dark, size: [2.5406, 0.074, 0.078]}}
+      - {id: downhill-post-3, at: [4.9599, 1.06, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-4, at: [7.4877, -0.12, 0], repeat: {count: 8, step: [0.3056, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.3256, 2.7, 2.35]}}
+      - {id: uphill-rail-4, at: [8.5573, 2.64, -1.04], rotate-deg: [0, 0, 26.1422], solid: {kind: box, finish: dark, size: [2.7686, 0.074, 0.078]}}
+      - {id: uphill-post-4, at: [7.4048, 1.56, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-4, at: [8.5573, 2.64, 1.04], rotate-deg: [0, 0, 26.1422], solid: {kind: box, finish: dark, size: [2.7686, 0.074, 0.078]}}
+      - {id: downhill-post-4, at: [7.4048, 1.56, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-5, at: [9.9835, 1.0967, 0], repeat: {count: 6, step: [0.4075, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.4275, 2.7, 2.35]}}
+      - {id: uphill-rail-5, at: [11.0023, 3.74, -1.04], rotate-deg: [0, 0, 22.2449], solid: {kind: box, finish: dark, size: [2.6865, 0.074, 0.078]}}
+      - {id: uphill-post-5, at: [9.8498, 2.76, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-5, at: [11.0023, 3.74, 1.04], rotate-deg: [0, 0, 22.2449], solid: {kind: box, finish: dark, size: [2.6865, 0.074, 0.078]}}
+      - {id: downhill-post-5, at: [9.8498, 2.76, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-6, at: [12.3994, 2.0871, 0], repeat: {count: 7, step: [0.3493, 0.1571, 0]}, solid: {kind: box, finish: asphalt, size: [0.3693, 2.7, 2.35]}}
+      - {id: uphill-rail-6, at: [13.4472, 4.79, -1.04], rotate-deg: [0, 0, 24.2233], solid: {kind: box, finish: dark, size: [2.726, 0.074, 0.078]}}
+      - {id: uphill-post-6, at: [12.2947, 3.76, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-6, at: [13.4472, 4.79, 1.04], rotate-deg: [0, 0, 24.2233], solid: {kind: box, finish: dark, size: [2.726, 0.074, 0.078]}}
+      - {id: downhill-post-6, at: [12.2947, 3.76, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-7, at: [14.9142, 3.17, 0], repeat: {count: 5, step: [0.489, 0.14, 0]}, solid: {kind: box, finish: asphalt, size: [0.509, 2.7, 2.35]}}
+      - {id: uphill-rail-7, at: [15.8922, 5.69, -1.04], rotate-deg: [0, 0, 15.9767], solid: {kind: box, finish: dark, size: [2.5882, 0.074, 0.078]}}
+      - {id: uphill-post-7, at: [14.7397, 4.86, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-7, at: [15.8922, 5.69, 1.04], rotate-deg: [0, 0, 15.9767], solid: {kind: box, finish: dark, size: [2.5882, 0.074, 0.078]}}
+      - {id: downhill-post-7, at: [14.7397, 4.86, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-8, at: [17.3591, 3.89, 0], repeat: {count: 5, step: [0.489, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.509, 2.7, 2.35]}}
+      - {id: uphill-rail-8, at: [18.3371, 6.44, -1.04], rotate-deg: [0, 0, 18.1184], solid: {kind: box, finish: dark, size: [2.6175, 0.074, 0.078]}}
+      - {id: uphill-post-8, at: [17.1846, 5.56, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-8, at: [18.3371, 6.44, 1.04], rotate-deg: [0, 0, 18.1184], solid: {kind: box, finish: dark, size: [2.6175, 0.074, 0.078]}}
+      - {id: downhill-post-8, at: [17.1846, 5.56, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-9, at: [19.8041, 4.67, 0], repeat: {count: 5, step: [0.489, 0.14, 0]}, solid: {kind: box, finish: asphalt, size: [0.509, 2.7, 2.35]}}
+      - {id: uphill-rail-9, at: [20.7821, 7.19, -1.04], rotate-deg: [0, 0, 15.9767], solid: {kind: box, finish: dark, size: [2.5882, 0.074, 0.078]}}
+      - {id: uphill-post-9, at: [19.6296, 6.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-9, at: [20.7821, 7.19, 1.04], rotate-deg: [0, 0, 15.9767], solid: {kind: box, finish: dark, size: [2.5882, 0.074, 0.078]}}
+      - {id: downhill-post-9, at: [19.6296, 6.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-10, at: [22.2083, 5.38, 0], repeat: {count: 6, step: [0.4075, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.4275, 2.7, 2.35]}}
+      - {id: uphill-rail-10, at: [23.227, 7.99, -1.04], rotate-deg: [0, 0, 20.209], solid: {kind: box, finish: dark, size: [2.6503, 0.074, 0.078]}}
+      - {id: uphill-post-10, at: [22.0745, 7.06, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-10, at: [23.227, 7.99, 1.04], rotate-deg: [0, 0, 20.209], solid: {kind: box, finish: dark, size: [2.6503, 0.074, 0.078]}}
+      - {id: downhill-post-10, at: [22.0745, 7.06, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-11, at: [24.857, 6.2633, 0], repeat: {count: 3, step: [0.815, 0.1333, 0]}, solid: {kind: box, finish: asphalt, size: [0.835, 2.7, 2.35]}}
+      - {id: uphill-rail-11, at: [25.672, 8.64, -1.04], rotate-deg: [0, 0, 9.2914], solid: {kind: box, finish: dark, size: [2.5225, 0.074, 0.078]}}
+      - {id: uphill-post-11, at: [24.5195, 7.96, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-11, at: [25.672, 8.64, 1.04], rotate-deg: [0, 0, 9.2914], solid: {kind: box, finish: dark, size: [2.5225, 0.074, 0.078]}}
+      - {id: downhill-post-11, at: [24.5195, 7.96, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-12, at: [27.0982, 6.6967, 0], repeat: {count: 6, step: [0.4075, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.4275, 2.7, 2.35]}}
+      - {id: uphill-rail-12, at: [28.1169, 9.34, -1.04], rotate-deg: [0, 0, 22.2449], solid: {kind: box, finish: dark, size: [2.6865, 0.074, 0.078]}}
+      - {id: uphill-post-12, at: [26.9644, 8.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-12, at: [28.1169, 9.34, 1.04], rotate-deg: [0, 0, 22.2449], solid: {kind: box, finish: dark, size: [2.6865, 0.074, 0.078]}}
+      - {id: downhill-post-12, at: [26.9644, 8.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-13, at: [29.5839, 7.69, 0], repeat: {count: 5, step: [0.489, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.509, 2.7, 2.35]}}
+      - {id: uphill-rail-13, at: [30.5619, 10.24, -1.04], rotate-deg: [0, 0, 18.1184], solid: {kind: box, finish: dark, size: [2.6175, 0.074, 0.078]}}
+      - {id: uphill-post-13, at: [29.4094, 9.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-13, at: [30.5619, 10.24, 1.04], rotate-deg: [0, 0, 18.1184], solid: {kind: box, finish: dark, size: [2.6175, 0.074, 0.078]}}
+      - {id: downhill-post-13, at: [29.4094, 9.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-14, at: [31.959, 8.4871, 0], repeat: {count: 7, step: [0.3493, 0.1571, 0]}, solid: {kind: box, finish: asphalt, size: [0.3693, 2.7, 2.35]}}
+      - {id: uphill-rail-14, at: [33.0068, 11.19, -1.04], rotate-deg: [0, 0, 24.2233], solid: {kind: box, finish: dark, size: [2.726, 0.074, 0.078]}}
+      - {id: uphill-post-14, at: [31.8543, 10.16, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-14, at: [33.0068, 11.19, 1.04], rotate-deg: [0, 0, 24.2233], solid: {kind: box, finish: dark, size: [2.726, 0.074, 0.078]}}
+      - {id: downhill-post-14, at: [31.8543, 10.16, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-15, at: [34.3488, 9.594, 0], repeat: {count: 5, step: [0.239, 0.164, 0]}, solid: {kind: box, finish: asphalt, size: [0.259, 2.7, 2.35]}}
+      - {id: uphill-rail-15, at: [34.8268, 12.15, -1.04], rotate-deg: [0, 0, 34.4588], solid: {kind: box, finish: dark, size: [1.4942, 0.074, 0.078]}}
+      - {id: uphill-post-15, at: [34.2993, 11.26, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-15, at: [34.8268, 12.15, 1.04], rotate-deg: [0, 0, 34.4588], solid: {kind: box, finish: dark, size: [1.4942, 0.074, 0.078]}}
+      - {id: downhill-post-15, at: [34.2993, 11.26, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+  - {id: landing-5, at: [57, 40.05, -4], solid: {kind: box, finish: asphalt, size: [3.05, 2.1, 3.05]}}
+  - id: flight-6
+    at: [73, 52.7, -37]
+    rotate-deg: [0, -56.9761, 0]
+    parts:
+      - {id: treads-1, at: [1.3446, -1.2033, 0], repeat: {count: 6, step: [0.1892, 0.1467, 0]}, solid: {kind: box, finish: asphalt, size: [0.2092, 2.7, 2.35]}}
+      - {id: uphill-rail-1, at: [1.8177, 1.4, -1.04], rotate-deg: [0, 0, 37.7784], solid: {kind: box, finish: dark, size: [1.4815, 0.074, 0.078]}}
+      - {id: uphill-post-1, at: [1.32, 0.48, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-1, at: [1.8177, 1.4, 1.04], rotate-deg: [0, 0, 37.7784], solid: {kind: box, finish: dark, size: [1.4815, 0.074, 0.078]}}
+      - {id: downhill-post-1, at: [1.32, 0.48, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-2, at: [2.6835, -0.32, 0], repeat: {count: 4, step: [0.5963, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.6163, 2.7, 2.35]}}
+      - {id: uphill-rail-2, at: [3.5781, 2.14, -1.04], rotate-deg: [0, 0, 14.1189], solid: {kind: box, finish: dark, size: [2.5047, 0.074, 0.078]}}
+      - {id: uphill-post-2, at: [2.4554, 1.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-2, at: [3.5781, 2.14, 1.04], rotate-deg: [0, 0, 14.1189], solid: {kind: box, finish: dark, size: [2.5047, 0.074, 0.078]}}
+      - {id: downhill-post-2, at: [2.4554, 1.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-3, at: [4.9695, 0.28, 0], repeat: {count: 6, step: [0.3976, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.4176, 2.7, 2.35]}}
+      - {id: uphill-rail-3, at: [5.9634, 2.89, -1.04], rotate-deg: [0, 0, 20.6715], solid: {kind: box, finish: dark, size: [2.5945, 0.074, 0.078]}}
+      - {id: uphill-post-3, at: [4.8407, 1.96, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-3, at: [5.9634, 2.89, 1.04], rotate-deg: [0, 0, 20.6715], solid: {kind: box, finish: dark, size: [2.5945, 0.074, 0.078]}}
+      - {id: downhill-post-3, at: [4.8407, 1.96, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-4, at: [7.3265, 1.1871, 0], repeat: {count: 7, step: [0.3408, 0.1571, 0]}, solid: {kind: box, finish: asphalt, size: [0.3608, 2.7, 2.35]}}
+      - {id: uphill-rail-4, at: [8.3488, 3.89, -1.04], rotate-deg: [0, 0, 24.7565], solid: {kind: box, finish: dark, size: [2.6718, 0.074, 0.078]}}
+      - {id: uphill-post-4, at: [7.2261, 2.86, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-4, at: [8.3488, 3.89, 1.04], rotate-deg: [0, 0, 24.7565], solid: {kind: box, finish: dark, size: [2.6718, 0.074, 0.078]}}
+      - {id: downhill-post-4, at: [7.2261, 2.86, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-5, at: [9.6906, 2.28, 0], repeat: {count: 8, step: [0.2982, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.3182, 2.7, 2.35]}}
+      - {id: uphill-rail-5, at: [10.7342, 5.04, -1.04], rotate-deg: [0, 0, 26.7054], solid: {kind: box, finish: dark, size: [2.7152, 0.074, 0.078]}}
+      - {id: uphill-post-5, at: [9.6115, 3.96, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-5, at: [10.7342, 5.04, 1.04], rotate-deg: [0, 0, 26.7054], solid: {kind: box, finish: dark, size: [2.7152, 0.074, 0.078]}}
+      - {id: downhill-post-5, at: [9.6115, 3.96, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-6, at: [12.3244, 3.4967, 0], repeat: {count: 3, step: [0.7951, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.8151, 2.7, 2.35]}}
+      - {id: uphill-rail-6, at: [13.1195, 5.89, -1.04], rotate-deg: [0, 0, 11.8384], solid: {kind: box, finish: dark, size: [2.4822, 0.074, 0.078]}}
+      - {id: uphill-post-6, at: [11.9969, 5.16, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-6, at: [13.1195, 5.89, 1.04], rotate-deg: [0, 0, 11.8384], solid: {kind: box, finish: dark, size: [2.4822, 0.074, 0.078]}}
+      - {id: downhill-post-6, at: [11.9969, 5.16, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-7, at: [14.5508, 3.97, 0], repeat: {count: 5, step: [0.4771, 0.14, 0]}, solid: {kind: box, finish: asphalt, size: [0.4971, 2.7, 2.35]}}
+      - {id: uphill-rail-7, at: [15.5049, 6.49, -1.04], rotate-deg: [0, 0, 16.3546], solid: {kind: box, finish: dark, size: [2.531, 0.074, 0.078]}}
+      - {id: uphill-post-7, at: [14.3822, 5.66, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-7, at: [15.5049, 6.49, 1.04], rotate-deg: [0, 0, 16.3546], solid: {kind: box, finish: dark, size: [2.531, 0.074, 0.078]}}
+      - {id: downhill-post-7, at: [14.3822, 5.66, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-8, at: [16.9361, 4.69, 0], repeat: {count: 5, step: [0.4771, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.4971, 2.7, 2.35]}}
+      - {id: uphill-rail-8, at: [17.8903, 7.24, -1.04], rotate-deg: [0, 0, 18.5403], solid: {kind: box, finish: dark, size: [2.5609, 0.074, 0.078]}}
+      - {id: uphill-post-8, at: [16.7676, 6.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-8, at: [17.8903, 7.24, 1.04], rotate-deg: [0, 0, 18.5403], solid: {kind: box, finish: dark, size: [2.5609, 0.074, 0.078]}}
+      - {id: downhill-post-8, at: [16.7676, 6.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-9, at: [19.3811, 5.48, 0], repeat: {count: 4, step: [0.5963, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.6163, 2.7, 2.35]}}
+      - {id: uphill-rail-9, at: [20.2757, 7.94, -1.04], rotate-deg: [0, 0, 14.1189], solid: {kind: box, finish: dark, size: [2.5047, 0.074, 0.078]}}
+      - {id: uphill-post-9, at: [19.153, 7.16, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-9, at: [20.2757, 7.94, 1.04], rotate-deg: [0, 0, 14.1189], solid: {kind: box, finish: dark, size: [2.5047, 0.074, 0.078]}}
+      - {id: downhill-post-9, at: [19.153, 7.16, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-10, at: [21.6576, 6.07, 0], repeat: {count: 3, step: [0.3785, 0.14, 0]}, solid: {kind: box, finish: asphalt, size: [0.3985, 2.7, 2.35]}}
+      - {id: uphill-rail-10, at: [22.036, 8.45, -1.04], rotate-deg: [0, 0, 20.3006], solid: {kind: box, finish: dark, size: [1.2556, 0.074, 0.078]}}
+      - {id: uphill-post-10, at: [21.5383, 7.76, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-10, at: [22.036, 8.45, 1.04], rotate-deg: [0, 0, 20.3006], solid: {kind: box, finish: dark, size: [1.2556, 0.074, 0.078]}}
+      - {id: downhill-post-10, at: [21.5383, 7.76, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+  - {id: landing-6, at: [73, 51.65, -37], solid: {kind: box, finish: asphalt, size: [3.05, 2.1, 3.05]}}
+  - id: flight-7
+    at: [86, 60.4, -17]
+    rotate-deg: [0, 49.3987, 0]
+    parts:
+      - {id: treads-1, at: [1.3555, -1.194, 0], repeat: {count: 5, step: [0.211, 0.156, 0]}, solid: {kind: box, finish: asphalt, size: [0.231, 2.7, 2.35]}}
+      - {id: uphill-rail-1, at: [1.7774, 1.35, -1.04], rotate-deg: [0, 0, 36.4798], solid: {kind: box, finish: dark, size: [1.3569, 0.074, 0.078]}}
+      - {id: uphill-post-1, at: [1.32, 0.48, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-1, at: [1.7774, 1.35, 1.04], rotate-deg: [0, 0, 36.4798], solid: {kind: box, finish: dark, size: [1.3569, 0.074, 0.078]}}
+      - {id: downhill-post-1, at: [1.32, 0.48, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-2, at: [2.689, -0.4033, 0], repeat: {count: 3, step: [0.7683, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.7883, 2.7, 2.35]}}
+      - {id: uphill-rail-2, at: [3.4573, 1.99, -1.04], rotate-deg: [0, 0, 12.2396], solid: {kind: box, finish: dark, size: [2.4035, 0.074, 0.078]}}
+      - {id: uphill-post-2, at: [2.3749, 1.26, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-2, at: [3.4573, 1.99, 1.04], rotate-deg: [0, 0, 12.2396], solid: {kind: box, finish: dark, size: [2.4035, 0.074, 0.078]}}
+      - {id: downhill-post-2, at: [2.3749, 1.26, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-3, at: [4.8979, 0.08, 0], repeat: {count: 4, step: [0.5762, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.5962, 2.7, 2.35]}}
+      - {id: uphill-rail-3, at: [5.7622, 2.54, -1.04], rotate-deg: [0, 0, 14.5912], solid: {kind: box, finish: dark, size: [2.4267, 0.074, 0.078]}}
+      - {id: uphill-post-3, at: [4.6798, 1.76, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-3, at: [5.7622, 2.54, 1.04], rotate-deg: [0, 0, 14.5912], solid: {kind: box, finish: dark, size: [2.4267, 0.074, 0.078]}}
+      - {id: downhill-post-3, at: [4.6798, 1.76, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-4, at: [7.2988, 0.6967, 0], repeat: {count: 3, step: [0.7683, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.7883, 2.7, 2.35]}}
+      - {id: uphill-rail-4, at: [8.0671, 3.09, -1.04], rotate-deg: [0, 0, 12.2396], solid: {kind: box, finish: dark, size: [2.4035, 0.074, 0.078]}}
+      - {id: uphill-post-4, at: [6.9847, 2.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-4, at: [8.0671, 3.09, 1.04], rotate-deg: [0, 0, 12.2396], solid: {kind: box, finish: dark, size: [2.4035, 0.074, 0.078]}}
+      - {id: downhill-post-4, at: [6.9847, 2.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-5, at: [9.5077, 1.18, 0], repeat: {count: 4, step: [0.5762, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.5962, 2.7, 2.35]}}
+      - {id: uphill-rail-5, at: [10.372, 3.64, -1.04], rotate-deg: [0, 0, 14.5912], solid: {kind: box, finish: dark, size: [2.4267, 0.074, 0.078]}}
+      - {id: uphill-post-5, at: [9.2895, 2.86, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-5, at: [10.372, 3.64, 1.04], rotate-deg: [0, 0, 14.5912], solid: {kind: box, finish: dark, size: [2.4267, 0.074, 0.078]}}
+      - {id: downhill-post-5, at: [9.2895, 2.86, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-6, at: [11.9086, 1.7967, 0], repeat: {count: 3, step: [0.7683, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.7883, 2.7, 2.35]}}
+      - {id: uphill-rail-6, at: [12.6769, 4.19, -1.04], rotate-deg: [0, 0, 12.2396], solid: {kind: box, finish: dark, size: [2.4035, 0.074, 0.078]}}
+      - {id: uphill-post-6, at: [11.5944, 3.46, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-6, at: [12.6769, 4.19, 1.04], rotate-deg: [0, 0, 12.2396], solid: {kind: box, finish: dark, size: [2.4035, 0.074, 0.078]}}
+      - {id: downhill-post-6, at: [11.5944, 3.46, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-7, at: [14.2135, 2.2967, 0], repeat: {count: 3, step: [0.7683, 0.1667, 0]}, solid: {kind: box, finish: asphalt, size: [0.7883, 2.7, 2.35]}}
+      - {id: uphill-rail-7, at: [14.9818, 4.69, -1.04], rotate-deg: [0, 0, 12.2396], solid: {kind: box, finish: dark, size: [2.4035, 0.074, 0.078]}}
+      - {id: uphill-post-7, at: [13.8993, 3.96, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-7, at: [14.9818, 4.69, 1.04], rotate-deg: [0, 0, 12.2396], solid: {kind: box, finish: dark, size: [2.4035, 0.074, 0.078]}}
+      - {id: downhill-post-7, at: [13.8993, 3.96, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-8, at: [16.3979, 2.79, 0], repeat: {count: 2, step: [0.5274, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.5474, 2.7, 2.35]}}
+      - {id: uphill-rail-8, at: [16.6616, 5.1, -1.04], rotate-deg: [0, 0, 16.8752], solid: {kind: box, finish: dark, size: [1.1474, 0.074, 0.078]}}
+      - {id: uphill-post-8, at: [16.2042, 4.46, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-8, at: [16.6616, 5.1, 1.04], rotate-deg: [0, 0, 16.8752], solid: {kind: box, finish: dark, size: [1.1474, 0.074, 0.078]}}
+      - {id: downhill-post-8, at: [16.2042, 4.46, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+  - {id: landing-7, at: [86, 59.35, -17], solid: {kind: box, finish: asphalt, size: [3.05, 2.1, 3.05]}}
+  - id: flight-8
+    at: [98, 64.7, -31]
+    rotate-deg: [0, -9.4623, 0]
+    parts:
+      - {id: treads-1, at: [1.3055, -1.1957, 0], repeat: {count: 7, step: [0.1111, 0.1543, 0]}, solid: {kind: box, finish: asphalt, size: [0.1311, 2.7, 2.35]}}
+      - {id: uphill-rail-1, at: [1.6388, 1.5, -1.04], rotate-deg: [0, 0, 54.2465], solid: {kind: box, finish: dark, size: [1.3758, 0.074, 0.078]}}
+      - {id: uphill-post-1, at: [1.32, 0.48, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-1, at: [1.6388, 1.5, 1.04], rotate-deg: [0, 0, 54.2465], solid: {kind: box, finish: dark, size: [1.3758, 0.074, 0.078]}}
+      - {id: downhill-post-1, at: [1.32, 0.48, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-2, at: [2.2303, -0.11, 0], repeat: {count: 5, step: [0.4055, 0.16, 0]}, solid: {kind: box, finish: asphalt, size: [0.4255, 2.7, 2.35]}}
+      - {id: uphill-rail-2, at: [3.0414, 2.44, -1.04], rotate-deg: [0, 0, 21.5321], solid: {kind: box, finish: dark, size: [2.2247, 0.074, 0.078]}}
+      - {id: uphill-post-2, at: [2.0976, 1.56, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-2, at: [3.0414, 2.44, 1.04], rotate-deg: [0, 0, 21.5321], solid: {kind: box, finish: dark, size: [2.2247, 0.074, 0.078]}}
+      - {id: downhill-post-2, at: [2.0976, 1.56, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: treads-3, at: [4.1064, 0.6864, 0], repeat: {count: 11, step: [0.1025, 0.1564, 0]}, solid: {kind: box, finish: asphalt, size: [0.1225, 2.7, 2.35]}}
+      - {id: uphill-rail-3, at: [4.619, 3.7, -1.04], rotate-deg: [0, 0, 56.7522], solid: {kind: box, finish: dark, size: [2.1017, 0.074, 0.078]}}
+      - {id: uphill-post-3, at: [4.1252, 2.36, -1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+      - {id: downhill-rail-3, at: [4.619, 3.7, 1.04], rotate-deg: [0, 0, 56.7522], solid: {kind: box, finish: dark, size: [2.1017, 0.074, 0.078]}}
+      - {id: downhill-post-3, at: [4.1252, 2.36, 1.04], solid: {kind: box, finish: dark, size: [0.075, 0.97, 0.075]}}
+  - {id: landing-8, at: [98, 63.65, -31], solid: {kind: box, finish: asphalt, size: [3.05, 2.1, 3.05]}}
+  # luminarias (luminaria.yaml) up every flight, a line along each edge,
+  # 1.13 m off its middle: outside the rails' posts (1.04 m, 0.0375 m
+  # thick) and inside the treads' ends (1.175 m); one every 1.5 m from
+  # 0.6 m past the first tread's foot to 0.3 m short of the last tread's
+  # head, picked. Each line runs from the first tread's top to the last's,
+  # the flight's mean slope; its treads stand off that line by as much as
+  # the steps of a flight that follows its ground do, so each line starts
+  # halfway between the most a tread stands over it and under it at its
+  # bags, and reaches that half and 0.3 m more (worked from the treads
+  # here). Each bag settles onto the tread under it. Turned, leaned and
+  # sized as the lower walk's, picked. Flights 2 to 7 start 1.36 m
+  # past their first tread's foot, not 0.6: where they turn back from the
+  # landing their first bags stood on the flight before's last.
+  # The downhill row of flight 3 and the uphill row of flight 4 stop a
+  # bag early to keep the turn clear where adjacent rows meet.
+  - id: lights-1
+    at: [0.1, 0.2, -0.2]
+    rotate-deg: [0, 65.2389, 0]
+    parts:
+      - {id: downhill, at: [0.8399, 0.2157, 1.13], repeat: {count: 18, step: [1.5, 0.4524, 0]}, settle: {reach: 1.05}, vary: {seed: 1101, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: uphill, at: [0.8399, 0.2157, -1.13], repeat: {count: 18, step: [1.5, 0.4524, 0]}, settle: {reach: 1.05}, vary: {seed: 1102, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: lights-2
+    at: [12, 8.4, -26]
+    rotate-deg: [0, -56.8887, 0]
+    parts:
+      - {id: downhill, at: [2.6, 0.0852, 1.13], repeat: {count: 16, step: [1.5, 0.3928, 0]}, settle: {reach: 0.95}, vary: {seed: 1201, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: uphill, at: [2.6, 0.0852, -1.13], repeat: {count: 16, step: [1.5, 0.3928, 0]}, settle: {reach: 0.95}, vary: {seed: 1202, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: lights-3
+    at: [27, 15, -3]
+    rotate-deg: [0, 64.179, 0]
+    parts:
+      - {id: downhill, at: [2.6, 0.834, 1.13], repeat: {count: 20, step: [1.5, 0.7199, 0]}, settle: {reach: 1.0}, vary: {seed: 1301, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: uphill, at: [2.6, 0.834, -1.13], repeat: {count: 21, step: [1.5, 0.7199, 0]}, settle: {reach: 1.0}, vary: {seed: 1302, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: lights-4
+    at: [42, 30.4, -34]
+    rotate-deg: [0, -63.4349, 0]
+    parts:
+      - {id: downhill, at: [2.6, -0.3176, 1.13], repeat: {count: 20, step: [1.5, 0.5132, 0]}, settle: {reach: 1.33}, vary: {seed: 1401, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: uphill, at: [2.6, -0.3176, -1.13], repeat: {count: 19, step: [1.5, 0.5132, 0]}, settle: {reach: 1.33}, vary: {seed: 1402, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: lights-5
+    at: [57, 41.1, -4]
+    rotate-deg: [0, 64.1336, 0]
+    parts:
+      - {id: downhill, at: [2.6, -0.0913, 1.13], repeat: {count: 22, step: [1.5, 0.5204, 0]}, settle: {reach: 0.7}, vary: {seed: 1501, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: uphill, at: [2.6, -0.0913, -1.13], repeat: {count: 22, step: [1.5, 0.5204, 0]}, settle: {reach: 0.7}, vary: {seed: 1502, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: lights-6
+    at: [73, 52.7, -37]
+    rotate-deg: [0, -56.9761, 0]
+    parts:
+      - {id: downhill, at: [2.6, 0.9582, 1.13], repeat: {count: 14, step: [1.5, 0.5377, 0]}, settle: {reach: 0.7}, vary: {seed: 1601, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: uphill, at: [2.6, 0.9582, -1.13], repeat: {count: 14, step: [1.5, 0.5377, 0]}, settle: {reach: 0.7}, vary: {seed: 1602, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: lights-7
+    at: [86, 60.4, -17]
+    rotate-deg: [0, 49.3987, 0]
+    parts:
+      - {id: downhill, at: [2.6, 0.6693, 1.13], repeat: {count: 10, step: [1.5, 0.3992, 0]}, settle: {reach: 0.55}, vary: {seed: 1701, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: uphill, at: [2.6, 0.6693, -1.13], repeat: {count: 10, step: [1.5, 0.3992, 0]}, settle: {reach: 0.55}, vary: {seed: 1702, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: lights-8
+    at: [98, 64.7, -31]
+    rotate-deg: [0, -9.4623, 0]
+    parts:
+      - {id: downhill, at: [1.8399, 0.6472, 1.13], repeat: {count: 3, step: [1.5, 1.3511, 0]}, settle: {reach: 0.6}, vary: {seed: 1801, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: uphill, at: [1.8399, 0.6472, -1.13], repeat: {count: 3, step: [1.5, 1.3511, 0]}, settle: {reach: 0.6}, vary: {seed: 1802, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}

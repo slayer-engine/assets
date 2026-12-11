@@ -1,0 +1,9 @@
+$schema: https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {set: working-system.yaml}
+renderer: cpu
+camera: {name: caprica-imax-limb}
+film: {width: 240, height: 179, rays: 1}
+print: {knee: 0.72, top: 5, stops: -10}
+outputs:
+  picture: ../../out/caprica-optics/imax-limb-review.png
+  raw: ../../out/caprica-optics/imax-limb-review.pfm

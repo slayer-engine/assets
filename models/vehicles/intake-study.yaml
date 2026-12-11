@@ -1,0 +1,99 @@
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Aircraft inlet and nacelle studies
+  setting: space
+  light: none
+  seed: 5
+  film: {width: 930, height: 570, rays: 1, wide: 42, exposure: 1.07}
+  cameras:
+    f-14:
+      title: "Grumman F-14A Tomcat"
+      location: {at: [-10.0514,29.339,3.436]}
+      orientation: {look_at: [0,2.4,1.7]}
+    f-14-low:
+      title: "f-14 low intake view"
+      location: {at: [-2.316,18.139,0.53]}
+      orientation: {look_at: [0,4.05,1.13]}
+    f-14-plan:
+      title: "f-14 upper three-quarter"
+      location: {at: [-18.20376,19.9164,18.78108]}
+      orientation: {look_at: [0,1,1.4]}
+    mig-29:
+      title: "Mikoyan MiG-29"
+      location: {at: [257.0074,23.5475,3.24]}
+      orientation: {look_at: [265,2.4,1.7]}
+    mig-29-low:
+      title: "mig-29 low intake view"
+      location: {at: [262.924,15.829,0.53]}
+      orientation: {look_at: [265,3.2,1.13]}
+    mig-29-plan:
+      title: "mig-29 upper three-quarter"
+      location: {at: [248.68264,17.8204,16.78988]}
+      orientation: {look_at: [265,1,1.4]}
+    f-15:
+      title: "McDonnell Douglas F-15A Eagle"
+      location: {at: [521.0834,26.2975,3.24]}
+      orientation: {look_at: [530,2.4,1.7]}
+    f-15-low:
+      title: "f-15 low intake view"
+      location: {at: [527.684,18.039,0.53]}
+      orientation: {look_at: [530,3.95,1.13]}
+    mig-25:
+      title: "Mikoyan MiG-25 Foxbat"
+      location: {at: [785.298,28.635,3.24]}
+      orientation: {look_at: [795,2.4,1.7]}
+    mig-31:
+      title: "Mikoyan MiG-31 Foxhound"
+      location: {at: [1050.298,28.635,3.24]}
+      orientation: {look_at: [1060,2.4,1.7]}
+    tomahawk-display:
+      title: Tomahawk
+      location: {at: [1321.9,4,2.58]}
+      orientation: {look_at: [1325,0,0.61]}
+    mig-25-plan:
+      title: "MiG-25 upper three-quarter"
+      location: {at: [777.02,22.08,19.208]}
+      orientation: {look_at: [795,1,1.6]}
+    mig-31-plan:
+      title: "MiG-31 upper three-quarter"
+      location: {at: [1042.02,22.08,19.1888]}
+      orientation: {look_at: [1060,1,1.68]}
+  recipes:
+    f-14: {vehicle: {kind: f-14}}
+    mig-29: {vehicle: {kind: mig-29}}
+    f-15: {vehicle: {kind: f-15}}
+    mig-25: {vehicle: {kind: mig-25}}
+    mig-31: {vehicle: {kind: mig-31}}
+    tomahawk-display: {vehicle: {kind: tomahawk-display}}
+  set:
+    things:
+      f-14: {recipe: f-14, seed: 5, east: 0, north: 0}
+      mig-29: {recipe: mig-29, seed: 5, east: 265, north: 0}
+      f-15: {recipe: f-15, seed: 5, east: 530, north: 0}
+      mig-25: {recipe: mig-25, seed: 5, east: 795, north: 0}
+      mig-31: {recipe: mig-31, seed: 5, east: 1060, north: 0}
+      tomahawk-display: {recipe: tomahawk-display, seed: 5, east: 1325, north: 0}
+  world:
+    unit: 1
+    suns:
+      key:
+        toward: [-1.1, 1.35, 1.50]
+        colour: {srgb_linear: [2.15, 1.85, 1.58]}
+        source: eye
+      fill:
+        toward: [1.51, 0.41, 0.85]
+        colour: {srgb_linear: [0.80, 1.01, 1.29]}
+        source: eye
+      edge:
+        toward: [0.43, -1.96, 1.70]
+        colour: {srgb_linear: [1.21, 1.22, 1.40]}
+        source: eye
+      low-front-fill:
+        toward: [-0.42, 1.6, -0.32]
+        colour: {srgb_linear: [0.37, 0.43, 0.50]}
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.061, 0.086, 0.125]}
+      zenith: {srgb_linear: [0.024, 0.039, 0.069]}
+      ground: {srgb_linear: [0.061, 0.086, 0.125]}
+      source: eye

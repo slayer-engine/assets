@@ -1,0 +1,1 @@
+sets-restir-crowd-1k . :: sh tools/assess.sh sets/restir-crowd-1k.yaml

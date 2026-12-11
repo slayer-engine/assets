@@ -1,0 +1,1 @@
+models-spacecraft-new-horizons-study-vtad-study . :: sh tools/assess.sh models/spacecraft/new-horizons-study/vtad-study.yaml

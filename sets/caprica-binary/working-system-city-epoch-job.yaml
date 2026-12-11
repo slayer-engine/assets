@@ -1,0 +1,7 @@
+"$schema": https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {set: working-system-city-epoch.yaml}
+renderer: cpu
+camera: {name: caprica-city-epoch}
+film: {width: 400, height: 225, rays: 1}
+outputs:
+  picture: ../../out/caprica-city-epoch/caprica-city-epoch.png

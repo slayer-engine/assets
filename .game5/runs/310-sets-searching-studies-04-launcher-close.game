@@ -1,0 +1,1 @@
+sets-searching-studies-04-launcher-close . :: sh tools/assess.sh sets/searching/studies/04-launcher-close.yaml

@@ -1,0 +1,6 @@
+"$schema": https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {set: shoal-underlight.yaml}
+camera: {name: underlight}
+film: {width: 512, height: 288, rays: 2}
+outputs:
+  picture: ../../../out/caprica-population/shoal-underlight-v2.png

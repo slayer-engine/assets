@@ -1,0 +1,1 @@
+sets-retail-tower-foot . :: sh tools/assess.sh sets/retail-tower-foot.yaml

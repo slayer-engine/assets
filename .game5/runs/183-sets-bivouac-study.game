@@ -1,0 +1,1 @@
+sets-bivouac-study . :: sh tools/assess.sh sets/bivouac-study.yaml

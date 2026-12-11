@@ -1,0 +1,1 @@
+sets-caprica-binary-caprica-imax-limb-job . :: sh tools/assess.sh sets/caprica-binary/caprica-imax-limb-job.yaml

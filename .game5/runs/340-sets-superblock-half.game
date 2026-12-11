@@ -1,0 +1,1 @@
+sets-superblock-half . :: sh tools/assess.sh sets/superblock-half.yaml

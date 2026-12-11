@@ -1,0 +1,39 @@
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: "GE F110 rotating display"
+  setting: space
+  light: none
+  seed: 1
+  film: {width: 920, height: 620, rays: 2, wide: 43, exposure: 1.23}
+  cameras:
+    assembled:
+      title: "GE F110 rotating display assembled"
+      location: {at: [4.2036, 4.0671225, 2.20689]}
+      orientation: {look_at: [0, -0.16275, 0]}
+    cutaway:
+      title: "GE F110 rotating display cutaway"
+      location: {at: [48.8436, 4.0671225, 2.20689]}
+      orientation: {look_at: [44.64, -0.16275, 0]}
+    exploded:
+      title: "GE F110 rotating display exploded"
+      location: {at: [94.786716, 5.378383, 2.8910259]}
+      orientation: {look_at: [89.28, -0.16275, 0]}
+  recipes:
+    assembled: {gadget-assembly: {name: f110-power-unit, component: assembled}}
+    cutaway: {gadget-assembly: {name: f110-power-unit, component: cutaway}}
+    exploded: {gadget-assembly: {name: f110-power-unit, component: exploded}}
+  set:
+    things:
+      assembled: {recipe: assembled, seed: 1, complexity: quick, east: 0, north: 0}
+      cutaway: {recipe: cutaway, seed: 1, complexity: quick, east: 44.64, north: 0}
+      exploded: {recipe: exploded, seed: 1, complexity: quick, east: 89.28, north: 0}
+  world:
+    unit: 1
+    suns:
+      key: {toward: [-1.3, 1.4, 2.0], colour: {srgb_linear: [1.65, 1.50, 1.32]}, source: eye}
+      fill: {toward: [1.5, -0.5, 1], colour: {srgb_linear: [0.70, 0.79, 0.96]}, source: eye}
+    sky:
+      horizon: {srgb_linear: [0.083, 0.095, 0.118]}
+      zenith: {srgb_linear: [0.083, 0.095, 0.118]}
+      ground: {srgb_linear: [0.083, 0.095, 0.118]}
+      source: eye

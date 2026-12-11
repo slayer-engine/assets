@@ -1,0 +1,1 @@
+sets-caprica-binary-azure-flock-twilight-v15-job . :: sh tools/assess.sh sets/caprica-binary/azure-flock-twilight-v15-job.yaml

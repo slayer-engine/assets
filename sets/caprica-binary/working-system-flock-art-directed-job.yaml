@@ -1,0 +1,9 @@
+$schema: https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {set: working-system-flock-art-directed.yaml}
+renderer: cpu
+camera: {name: azure-flock-art-directed}
+film: {width: 288, height: 180, rays: 1}
+print: {knee: 0.72, top: 12, stops: -5}
+outputs:
+  picture: ../../out/azure-fitted-flock-art-directed-v3/proof.png
+  raw: ../../out/azure-fitted-flock-art-directed-v3/light.pfm

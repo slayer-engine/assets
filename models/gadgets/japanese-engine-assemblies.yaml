@@ -1,0 +1,76 @@
+# Installed and exploded views of four Japanese road-car engines.
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Nissan and Mazda engine assemblies
+  setting: space
+  light: none
+  seed: 5
+  film: {width: 1040, height: 650, rays: 2, wide: 38, exposure: 1.18}
+  cameras:
+    rb26dett-assembled:
+      title: Nissan RB26DETT assembled
+      location: {at: [1.43, 1.78, 1.14]}
+      orientation: {look_at: [0, 0, 0.295]}
+    rb26dett-exploded:
+      title: Nissan RB26DETT exploded
+      location: {at: [18.55, 2.88, 2.1]}
+      orientation: {look_at: [16, 0, 0.425]}
+    sr20det-assembled:
+      title: Nissan SR20DET assembled
+      location: {at: [33.26, 1.66, 1.1]}
+      orientation: {look_at: [32, 0, 0.296]}
+    sr20det-exploded:
+      title: Nissan SR20DET exploded
+      location: {at: [50.43, 2.68, 2.05]}
+      orientation: {look_at: [48, 0, 0.415]}
+    mazda-13b-assembled:
+      title: Mazda 13B-REW assembled
+      location: {at: [65.3, 1.47, 0.99]}
+      orientation: {look_at: [64, 0, 0.238]}
+    mazda-13b-exploded:
+      title: Mazda 13B-REW exploded
+      location: {at: [82.3, 2.58, 1.94]}
+      orientation: {look_at: [80, 0, 0.32]}
+    mazda-20b-assembled:
+      title: Mazda 20B-REW assembled
+      location: {at: [97.39, 1.59, 1.02]}
+      orientation: {look_at: [96, 0, 0.242]}
+    mazda-20b-exploded:
+      title: Mazda 20B-REW exploded
+      location: {at: [114.75, 2.8, 2.16]}
+      orientation: {look_at: [112, 0, 0.32]}
+  recipes:
+    rb26dett-assembled: {gadget-engine: {kind: rb26dett}}
+    rb26dett-exploded: {gadget-engine: {kind: rb26dett, component: exploded}}
+    sr20det-assembled: {gadget-engine: {kind: sr20det}}
+    sr20det-exploded: {gadget-engine: {kind: sr20det, component: exploded}}
+    mazda-13b-assembled: {gadget-engine: {kind: mazda-13b}}
+    mazda-13b-exploded: {gadget-engine: {kind: mazda-13b, component: exploded}}
+    mazda-20b-assembled: {gadget-engine: {kind: mazda-20b}}
+    mazda-20b-exploded: {gadget-engine: {kind: mazda-20b, component: exploded}}
+  set:
+    things:
+      rb26dett-assembled: {recipe: rb26dett-assembled, seed: 5, complexity: demo, east: 0, north: 0}
+      rb26dett-exploded: {recipe: rb26dett-exploded, seed: 5, complexity: demo, east: 16, north: 0}
+      sr20det-assembled: {recipe: sr20det-assembled, seed: 5, complexity: demo, east: 32, north: 0}
+      sr20det-exploded: {recipe: sr20det-exploded, seed: 5, complexity: demo, east: 48, north: 0}
+      mazda-13b-assembled: {recipe: mazda-13b-assembled, seed: 5, complexity: demo, east: 64, north: 0}
+      mazda-13b-exploded: {recipe: mazda-13b-exploded, seed: 5, complexity: demo, east: 80, north: 0}
+      mazda-20b-assembled: {recipe: mazda-20b-assembled, seed: 5, complexity: demo, east: 96, north: 0}
+      mazda-20b-exploded: {recipe: mazda-20b-exploded, seed: 5, complexity: demo, east: 112, north: 0}
+  world:
+    unit: 1
+    suns:
+      key:
+        toward: [1.4, 1.8, 2.4]
+        colour: {srgb_linear: [1.85, 1.65, 1.49]}
+        source: eye
+      fill:
+        toward: [-1.4, 0.3, 1.45]
+        colour: {srgb_linear: [0.72, 0.90, 1.17]}
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.08, 0.094, 0.118]}
+      zenith: {srgb_linear: [0.08, 0.094, 0.118]}
+      ground: {srgb_linear: [0.08, 0.094, 0.118]}
+      source: eye

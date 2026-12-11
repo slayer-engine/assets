@@ -1,0 +1,39 @@
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: "Arktika class (Project 10520) propulsion train"
+  setting: space
+  light: none
+  seed: 1
+  film: {width: 920, height: 620, rays: 2, wide: 51, exposure: 1.23}
+  cameras:
+    assembled:
+      title: "Arktika class (Project 10520) propulsion train assembled"
+      location: {at: [8.86711, 8.146782, 6.307791]}
+      orientation: {look_at: [0, -0.2394, 0.4160240]}
+    cutaway:
+      title: "Arktika class (Project 10520) propulsion train cutaway"
+      location: {at: [103.94516, 9.1531238, 6.744803]}
+      orientation: {look_at: [94.014, -0.2394, 0.146024]}
+    exploded:
+      title: "Arktika class (Project 10520) propulsion train exploded"
+      location: {at: [199.94391, 10.746498, 8.0735482]}
+      orientation: {look_at: [188.328, -0.2394, 0.4160240]}
+  recipes:
+    assembled: {gadget-assembly: {name: arktika-ok900a, component: assembled}}
+    cutaway: {gadget-assembly: {name: arktika-ok900a, component: cutaway}}
+    exploded: {gadget-assembly: {name: arktika-ok900a, component: exploded}}
+  set:
+    things:
+      assembled: {recipe: assembled, seed: 1, complexity: quick, east: 0, north: 0}
+      cutaway: {recipe: cutaway, seed: 1, complexity: quick, east: 94.164, north: 0}
+      exploded: {recipe: exploded, seed: 1, complexity: quick, east: 188.328, north: 0}
+  world:
+    unit: 1
+    suns:
+      key: {toward: [-1.3, 1.4, 2.0], colour: {srgb_linear: [1.65, 1.50, 1.32]}, source: eye}
+      fill: {toward: [1.5, -0.5, 1], colour: {srgb_linear: [0.70, 0.79, 0.96]}, source: eye}
+    sky:
+      horizon: {srgb_linear: [0.083, 0.095, 0.118]}
+      zenith: {srgb_linear: [0.083, 0.095, 0.118]}
+      ground: {srgb_linear: [0.083, 0.095, 0.118]}
+      source: eye

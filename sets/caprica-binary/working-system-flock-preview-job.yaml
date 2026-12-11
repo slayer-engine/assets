@@ -1,0 +1,8 @@
+$schema: https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {set: working-system-flock.yaml}
+renderer: cpu
+camera: {name: azure-flock}
+film: {width: 160, height: 100, rays: 1}
+outputs:
+  picture: ../../out/azure-fitted-flock-cpu/proof.png
+  raw: ../../out/azure-fitted-flock-cpu/light.pfm

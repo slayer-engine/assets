@@ -1,0 +1,1 @@
+models-spacecraft-prima-spacecraft-detailed-preview-job . :: sh tools/assess.sh models/spacecraft/prima-spacecraft-detailed-preview-job.yaml

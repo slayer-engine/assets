@@ -1,0 +1,39 @@
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: "GE/MTU LM1600 marine gas turbine"
+  setting: space
+  light: none
+  seed: 1
+  film: {width: 920, height: 620, rays: 2, wide: 43, exposure: 1.23}
+  cameras:
+    assembled:
+      title: "GE/MTU LM1600 marine gas turbine assembled"
+      location: {at: [5.455405, 4.9810219, 3.2020855]}
+      orientation: {look_at: [0, 0, 0]}
+    cutaway:
+      title: "GE/MTU LM1600 marine gas turbine cutaway"
+      location: {at: [63.388909, 4.9810219, 3.2020855]}
+      orientation: {look_at: [57.933504, 0, 0]}
+    exploded:
+      title: "GE/MTU LM1600 marine gas turbine exploded"
+      location: {at: [123.01359, 6.5251387, 4.194732]}
+      orientation: {look_at: [115.86701, 0, 0]}
+  recipes:
+    assembled: {gadget-assembly: {name: ge-lm1600, component: assembled}}
+    cutaway: {gadget-assembly: {name: ge-lm1600, component: cutaway}}
+    exploded: {gadget-assembly: {name: ge-lm1600, component: exploded}}
+  set:
+    things:
+      assembled: {recipe: assembled, seed: 1, complexity: quick, east: 0, north: 0}
+      cutaway: {recipe: cutaway, seed: 1, complexity: quick, east: 57.933504, north: 0}
+      exploded: {recipe: exploded, seed: 1, complexity: quick, east: 115.86701, north: 0}
+  world:
+    unit: 1
+    suns:
+      key: {toward: [-1.3, 1.4, 2.0], colour: {srgb_linear: [1.65, 1.50, 1.32]}, source: eye}
+      fill: {toward: [1.5, -0.5, 1], colour: {srgb_linear: [0.70, 0.79, 0.96]}, source: eye}
+    sky:
+      horizon: {srgb_linear: [0.083, 0.095, 0.118]}
+      zenith: {srgb_linear: [0.083, 0.095, 0.118]}
+      ground: {srgb_linear: [0.083, 0.095, 0.118]}
+      source: eye

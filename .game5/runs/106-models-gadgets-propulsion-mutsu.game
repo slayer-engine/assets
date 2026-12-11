@@ -1,0 +1,1 @@
+models-gadgets-propulsion-mutsu . :: sh tools/assess.sh models/gadgets/propulsion/mutsu.yaml

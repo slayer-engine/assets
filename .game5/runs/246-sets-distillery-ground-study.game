@@ -1,0 +1,1 @@
+sets-distillery-ground-study . :: sh tools/assess.sh sets/distillery/ground-study.yaml

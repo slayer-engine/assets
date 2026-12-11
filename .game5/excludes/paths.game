@@ -1,0 +1,3 @@
+# A never-word turns up by chance in the compressed bytes of this archive;
+# sweep cannot allow a never-word, so the archive is excluded, with approval.
+sets/distillery/distillery.yaz

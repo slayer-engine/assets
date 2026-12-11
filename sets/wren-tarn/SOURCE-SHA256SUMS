@@ -1,0 +1,10 @@
+4182eaf1be0a9f861c272ae4de2d094ff34b4bdd9582d4cd5b4a3ccf08eac32e  alpine-lake.set.yaml
+aaf077961165a619cca3818e482cb44f76fd0067b403ea4096dc950c79d03967  alpine-lake.set.native.yaml
+32f21a9087c1dad261ca91f0ad63b515281518ca18337506b17b56c7fa42c07a  ../../models/vehicles/survey-floatplane.vehicle.yaml
+1c716ab8515f1bcdeb0ca84e211446288f12a10394999883165de53bdbe30398  ../../models/vehicles/survey-floatplane.vehicle.native.yaml
+abefa59195a0d73dafa53f0175de721dc53847e68efd2a4f2084e009417fff43  ../../models/plants/conifer-profiles.yaml
+ad0ad1c7cf58e4f22cf65759778bfe7f73fd9d2833d7a391d16a7c1ba5d493d0  assets/survey-dock.glb
+df9a345b4620cfae5cca5ea36bb8bfbb648402ef8e9ff36d54e379ff805ef0f2  assets/tarn-foothills.glb
+5811f05ec38d3e6a673ed89b583e4ea8c6546501b7e815c2b16c1cf8d7b87dad  assets/tarn-headlands.glb
+ea5b11650cf96eb69d40c9448c3bd20152c838df285d20196ba30ef62f79cd95  assets/tarn-summits.glb
+f5f4820b1726ac5cf6e68f4702dfd74f51d23308052dc53e70d495c85b2cd3e5  source/make-alpine.go

@@ -1,0 +1,1 @@
+sets-vanguard-beam-interrupted . :: sh tools/assess.sh sets/vanguard/beam-interrupted.yaml

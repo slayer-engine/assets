@@ -1,0 +1,48 @@
+version: gadget-assembly/v1
+name: san-onofre-turbine-generator
+title: San Onofre turbine generator
+sources:
+  - https://www.songscommunity.com/decomm-digest/dismantlement-works-begins-on-turbine-deck
+geometry-notes: "One high-pressure turbine, three low-pressure turbines and a generator on a common shaft. Dimensions, internal blade shapes, blade counts, routing and mounting are visual reconstructions. Rotation is slowed for inspection."
+drives: {shaft: {hz: 0.2}}
+parts:
+  - id: foundation
+    solid: {kind: box, finish: casting, size: [9, 1, 36]}
+  - id: shaft
+    at: [0, 3, 0]
+    joint: {kind: spin, drive: shaft, ratio: 1}
+    solid: {kind: cylinder, finish: steel, radius: 0.35, length: 34}
+  - id: high-pressure
+    at: [0, 3, -12]
+    parts:
+      - {id: upper-casing, cover: true, solid: {kind: ring, finish: casting, radius: 2, bore: 1.85, length: 4.8, sweep-deg: 180}}
+      - {id: lower-casing, rotate-deg: [0, 0, 180], solid: {kind: ring, finish: casting, radius: 2, bore: 1.85, length: 4.8, sweep-deg: 180}}
+      - id: rotor
+        joint: {kind: spin, drive: shaft, ratio: 1}
+        parts:
+          - id: disc
+            at: [0, 0, -1.8]
+            repeat: {count: 7, step: [0, 0, 0.6]}
+            parts:
+              - {id: wheel, solid: {kind: cylinder, finish: steel, radius: 0.8, length: 0.15}}
+              - {id: blade, at: [0, 0.8, 0], repeat: {count: 32, turn-deg: 11.25}, solid: {kind: blade, finish: steel, size: [0.09, 0.9, 0.22], taper: 0.7}}
+  - id: low-pressure
+    at: [0, 3, -6]
+    repeat: {count: 3, step: [0, 0, 6]}
+    parts:
+      - {id: upper-casing, cover: true, solid: {kind: ring, finish: casting, radius: 2.6, bore: 2.4, length: 5, sweep-deg: 180}}
+      - {id: lower-casing, rotate-deg: [0, 0, 180], solid: {kind: ring, finish: casting, radius: 2.6, bore: 2.4, length: 5, sweep-deg: 180}}
+      - id: rotor
+        joint: {kind: spin, drive: shaft, ratio: 1}
+        parts:
+          - id: disc
+            at: [0, 0, -1.8]
+            repeat: {count: 7, step: [0, 0, 0.6]}
+            parts:
+              - {id: wheel, solid: {kind: cylinder, finish: steel, radius: 1.1, length: 0.16}}
+              - {id: blade, at: [0, 1.1, 0], repeat: {count: 36, turn-deg: 10}, solid: {kind: blade, finish: steel, size: [0.1, 1.1, 0.3], taper: 0.7}}
+  - id: generator
+    at: [0, 3, 13]
+    parts:
+      - {id: stator, cover: true, solid: {kind: ring, finish: dark, radius: 2.4, bore: 2.1, length: 5}}
+      - {id: rotor, joint: {kind: spin, drive: shaft, ratio: 1}, solid: {kind: cylinder, finish: copper, radius: 1.8, length: 4.8}}

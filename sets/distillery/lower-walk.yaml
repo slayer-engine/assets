@@ -1,0 +1,74 @@
+# Metres. The lower walk: from a landing 1.5 m past the arbor's south end
+# (east 1663.7, north 1293.0, the arbor's walk at 150.2 m) due west down
+# the hill to the edge of the valley floor (east 1449.8, 75.4 m), in the
+# hillside stair's frame (x east from its foot at east 1672, north 1324,
+# 150 m up; y up; z south), so it shares the arbor's frame (walk-arbor.yaml).
+#
+# The ground along north 1294.5 was measured every 4 m (a person stood at
+# each place and `slayer assess --places`): it falls 1 in 2.2 from the arbor
+# to east 1640 (140.0 m), 1 in 1.7 to east 1580 (103.9 m), 1 in 3.9 to east
+# 1500 (83.4 m) and 1 in 5 to east 1460 (75.3 m). Each stretch is one flight
+# of 0.15 m risers, its treads as long as make it fall as the ground does,
+# as the hillside stair's treads follow the ground.
+version: gadget-assembly/v1
+name: distillery-lower-walk
+title: "The lower walk, from the arbor down to the valley floor"
+sources:
+  - "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N62_00_W008_00_DEM/Copernicus_DSM_COG_10_N62_00_W008_00_DEM.tif"
+geometry-notes: "Risers 0.15 m, picked as the hillside stair's; treads 2.35 m wide and 1.5 m deep, picked as its treads' width and deep enough to reach the ground where it stands under the flight's line; going 0.329, 0.249, 0.588 and 0.741 m, worked from each stretch's fall. Landings 3.2 m square at the head and the foot, picked as the arbor's width. Luminarias (luminaria.yaml) line both edges of every flight, 1.13 m off the middle and 1.5 m apart along it, picked."
+libraries: [luminaria.yaml]
+parts:
+  - {id: head-landing, at: [-8.3000, -0.55, 31.0000], solid: {kind: box, finish: asphalt, size: [3.2, 1.5, 3.2]}}
+  - id: flight-1
+    at: [-9.9000, 0, 31.0000]
+    rotate-deg: [0, 180, 0]
+    parts:
+      - {id: treads, at: [0.1647, -0.7000, 0], repeat: {count: 68, step: [0.3294, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.3494, 1.5, 2.35]}}
+  - id: flight-2
+    at: [-32.3000, 0, 31.0000]
+    rotate-deg: [0, 180, 0]
+    parts:
+      - {id: treads, at: [0.1245, -10.9000, 0], repeat: {count: 241, step: [0.2490, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.2690, 1.5, 2.35]}}
+  - id: flight-3
+    at: [-92.3000, 0, 31.0000]
+    rotate-deg: [0, 180, 0]
+    parts:
+      - {id: treads, at: [0.2941, -47.0500, 0], repeat: {count: 136, step: [0.5882, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.6082, 1.5, 2.35]}}
+  - id: flight-4
+    at: [-172.3000, 0, 31.0000]
+    rotate-deg: [0, 180, 0]
+    parts:
+      - {id: treads, at: [0.3704, -67.4500, 0], repeat: {count: 54, step: [0.7407, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.7607, 1.5, 2.35]}}
+  - {id: foot-landing, at: [-213.9000, -75.4000, 31.0000], solid: {kind: box, finish: asphalt, size: [3.2, 1.5, 3.2]}}
+  # the luminarias: on each flight a line along each edge, 1.13 m off its
+  # middle (inside the treads' ends at 1.175 m and the arbor's posts at
+  # 1.6), one every 1.5 m from 0.75 m down it. Each line starts on the
+  # flight's slope through its treads' middles, the slope a going over
+  # 0.15 m, and each bag settles onto the tread under it: a riser's half,
+  # 0.075 m, is the most a tread's top stands off that line, so a reach of
+  # 0.3 m finds it. Turned (5 degrees), leaned (2) and sized (8%) each by
+  # its own draw of its line's seed, picked as a hand sets bags down.
+  - id: lights-1
+    at: [-9.9000, 0, 31.0000]
+    rotate-deg: [0, 180, 0]
+    parts:
+      - {id: north, at: [0.75, -0.2165, 1.13], repeat: {count: 15, step: [1.5, -0.6831, 0]}, settle: {reach: 0.3}, vary: {seed: 101, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -0.2165, -1.13], repeat: {count: 15, step: [1.5, -0.6831, 0]}, settle: {reach: 0.3}, vary: {seed: 102, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: lights-2
+    at: [-32.3000, 0, 31.0000]
+    rotate-deg: [0, 180, 0]
+    parts:
+      - {id: north, at: [0.75, -10.5268, 1.13], repeat: {count: 40, step: [1.5, -0.9036, 0]}, settle: {reach: 0.3}, vary: {seed: 201, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -10.5268, -1.13], repeat: {count: 40, step: [1.5, -0.9036, 0]}, settle: {reach: 0.3}, vary: {seed: 202, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: lights-3
+    at: [-92.3000, 0, 31.0000]
+    rotate-deg: [0, 180, 0]
+    parts:
+      - {id: north, at: [0.75, -46.4163, 1.13], repeat: {count: 53, step: [1.5, -0.3825, 0]}, settle: {reach: 0.3}, vary: {seed: 301, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -46.4163, -1.13], repeat: {count: 53, step: [1.5, -0.3825, 0]}, settle: {reach: 0.3}, vary: {seed: 302, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: lights-4
+    at: [-172.3000, 0, 31.0000]
+    rotate-deg: [0, 180, 0]
+    parts:
+      - {id: north, at: [0.75, -66.7769, 1.13], repeat: {count: 26, step: [1.5, -0.3038, 0]}, settle: {reach: 0.3}, vary: {seed: 401, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -66.7769, -1.13], repeat: {count: 26, step: [1.5, -0.3038, 0]}, settle: {reach: 0.3}, vary: {seed: 402, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}

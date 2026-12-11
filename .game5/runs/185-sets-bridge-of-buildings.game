@@ -1,0 +1,1 @@
+sets-bridge-of-buildings . :: sh tools/assess.sh sets/bridge-of-buildings.yaml

@@ -1,0 +1,1 @@
+sets-vanguard-narrow-before . :: sh tools/assess.sh sets/vanguard/narrow-before.yaml

@@ -1,0 +1,1 @@
+sets-weathering-gypsum . :: sh tools/assess.sh sets/weathering-gypsum.yaml

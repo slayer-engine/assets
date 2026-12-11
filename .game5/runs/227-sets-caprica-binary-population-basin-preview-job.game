@@ -1,0 +1,1 @@
+sets-caprica-binary-population-basin-preview-job . :: sh tools/assess.sh sets/caprica-binary/population/basin-preview-job.yaml

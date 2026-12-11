@@ -1,0 +1,59 @@
+# Prose that came with the sets, models and documents of slayer-sets: long
+# paragraphs, tables and long readmes of authored notes. They are the
+# authors' own text and rewrapping them would rewrite what they said.
+allow models/animals/vertebrates/mammals/primates/human/chest-materials/README.md paragraph rows width
+allow models/animals/vertebrates/mammals/primates/human/groom-study/MEDIUM.md paragraph
+allow models/animals/vertebrates/mammals/primates/human/groom-study/README.md paragraph rows
+allow models/animals/vertebrates/mammals/primates/human/groom-study/SCALP-FLOW.md paragraph
+allow models/animals/vertebrates/mammals/primates/human/iris-study/README.md paragraph rows
+allow models/gadgets/propulsion/README.md paragraph rows width
+allow sets/caprica-binary/AZURE-FLOCK.md paragraph
+allow sets/caprica-binary/AZURE-POSED.md paragraph
+allow sets/caprica-binary/AZURE-SHOT.md paragraph width
+allow sets/caprica-binary/AZURE-TWILIGHT.md paragraph
+allow sets/caprica-binary/BAJOR-PROOF.md paragraph width
+allow sets/caprica-binary/CAPRICA-CITY-EPOCH.md paragraph width
+allow sets/caprica-binary/CAPRICA-WATER-EPOCH.md paragraph
+allow sets/caprica-binary/DIRECTION.md paragraph width
+allow sets/caprica-binary/population/HABITAT.md paragraph
+allow sets/caprica-binary/population/README.md paragraph rows width
+allow sets/caprica-binary/README.md paragraph rows
+allow sets/caprica-binary/WORKING.md paragraph
+allow sets/oakland-larson/README.md paragraph rows
+allow sets/san-onofre/README.md paragraph rows
+allow sets/searching/MUSIC.md paragraph
+allow sets/searching/README.md paragraph rows
+allow sets/searching/SHOOT.md paragraph width
+allow sets/tidal-basin/README.md paragraph rows width
+allow sets/vanguard/README.md paragraph rows
+allow sets/wren-tarn/AIRCRAFT.md width
+
+# One line of a table of sources, a link and a long name each, which cannot
+# be broken without breaking the table.
+allow models/plants/flowering-studies/README.md width
+
+# Source kept as authored, beside the data it makes. It is not part of the
+# library's prose and is not rewritten here.
+allow sets/bajor/construction.go width
+allow sets/wren-tarn/source/make-alpine.go comments width
+
+# The warranty disclaimer must retain its upstream capitalization.
+allow oakland/internal/nanovdb/upstream/IMATH-LICENSE.md shout width
+
+# oakland came from slayer, whose lint rules are wider than these. Its source
+# and notes are carried byte for byte, so they are allowed here, not
+# rewrapped; wrapping them to 80 columns is a change of its own.
+allow oakland/affine.go width
+allow oakland/api.go width
+allow oakland/document.go width
+allow oakland/export.go width
+allow oakland/nanovdb.go width
+allow oakland/nanovdb_disabled.go width
+allow oakland/nanovdb_enabled.go width
+allow oakland/schema.go width
+allow oakland/source.go width
+allow oakland/internal/nanovdb/bridge.go width
+allow oakland/internal/nanovdb/upstream/README.md width
+allow oakland/DESIGN.md paragraph width
+allow oakland/EXCHANGE.md paragraph
+allow oakland/PACKAGE.md width

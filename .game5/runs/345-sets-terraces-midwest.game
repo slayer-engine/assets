@@ -1,0 +1,1 @@
+sets-terraces-midwest . :: sh tools/assess.sh sets/terraces-midwest.yaml

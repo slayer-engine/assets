@@ -1,0 +1,1 @@
+sets-condominium . :: sh tools/assess.sh sets/condominium.yaml

@@ -1,0 +1,162 @@
+# Mighty Fine Spirits, Vágar by Gásadalur: the distillery as one bundle.
+# slayer vaults pack distillery --out distillery/distillery.yaz makes it;
+# slayer draw distillery.yaz --camera VIEW draws a view.
+#
+# every view is a camera of distillery.yaml at a moment. the arbor's
+# dates are the four that tell its year: late spring, midsummer, the
+# autumn equinox, midwinter. each is drawn about half an hour before
+# sunset, picked from published sunset times for Tórshavn, not computed:
+# the Faroes keep UTC+1 in summer and UTC in winter.
+version: 1
+world: vagar
+scene: distillery.yaml
+cameras:
+  # the luminarias at dusk: the set's own day, 23 September, an hour after
+  # sunset. The set's sun (scene/daylight, from its place and clock) puts
+  # sunset, the sun's middle 0.833 degrees under the horizon, at 19:31 by
+  # its UTC+1 clock (slayer's set/luminarias_test.go finds it), so dusk is
+  # 20:30, the sun 7.75 degrees down; and full dark, the sun 18.61 degrees
+  # down, at 22:15. The meter sets each exposure.
+  luminarias-up-the-walk:
+    name: luminarias-up-the-walk
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 2030, utc-offset: {value: 1, unit: h}}
+  luminarias-down-the-stair:
+    name: luminarias-down-the-stair
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 2030, utc-offset: {value: 1, unit: h}}
+  luminarias-close:
+    name: luminarias-close
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 2030, utc-offset: {value: 1, unit: h}}
+  luminarias-plan:
+    name: luminarias-plan
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 2030, utc-offset: {value: 1, unit: h}}
+  luminarias-up-the-walk-dark:
+    name: luminarias-up-the-walk
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 2215, utc-offset: {value: 1, unit: h}}
+  # the site layout, at the set's own moment (23 September, 19:19)
+  up-the-walk:
+    name: up-the-walk
+    scene: distillery.yaml
+  down-the-walk:
+    name: down-the-walk
+    scene: distillery.yaml
+  across-the-terraces:
+    name: across-the-terraces
+    scene: distillery.yaml
+  plan-of-the-site:
+    name: plan-of-the-site
+    scene: distillery.yaml
+  plan-in-daylight:
+    name: plan-of-the-site
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1530, utc-offset: {value: 1, unit: h}}
+  valley-arrival:
+    name: valley-arrival
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1530, utc-offset: {value: 1, unit: h}}
+  spring-arbor:
+    name: spring-arbor-from-the-slope
+    scene: distillery.yaml
+    when: {date: "2026-05-20", timeofday: 1730, utc-offset: {value: 1, unit: h}}
+  midsummer-coast:
+    name: on-the-water
+    scene: distillery.yaml
+    when: {date: "2026-06-21", timeofday: 1905, utc-offset: {value: 1, unit: h}}
+  harvest-terraces:
+    name: across-the-terraces
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1545, utc-offset: {value: 1, unit: h}}
+  autumn-estate:
+    name: the-estate-from-the-valley
+    scene: distillery.yaml
+    when: {date: "2026-10-10", timeofday: 1510, utc-offset: {value: 1, unit: h}}
+  plan-of-the-entrance:
+    name: plan-of-the-entrance
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1530, utc-offset: {value: 1, unit: h}}
+  the-hillside-entrance:
+    name: the-hillside-entrance
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1530, utc-offset: {value: 1, unit: h}}
+  the-arrival-court:
+    name: the-arrival-court
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1530, utc-offset: {value: 1, unit: h}}
+  the-warehouse-yard:
+    name: the-warehouse-yard
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1530, utc-offset: {value: 1, unit: h}}
+  plan:
+    name: plan
+    scene: distillery.yaml
+  the-valley:
+    name: the-valley
+    scene: distillery.yaml
+  on-the-water:
+    name: on-the-water
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1900, utc-offset: {value: 1, unit: h}}
+  on-the-water-at-midwinter:
+    name: on-the-water
+    scene: distillery.yaml
+    when: {date: "2026-12-21", timeofday: 1430, utc-offset: {value: 0, unit: h}}
+  the-arbor-from-outside:
+    name: the-arbor-from-outside
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1900, utc-offset: {value: 1, unit: h}}
+  the-arbor-in-may:
+    name: the-arbor
+    scene: distillery.yaml
+    when: {date: "2026-05-20", timeofday: 2200, utc-offset: {value: 1, unit: h}}
+  the-arbor-at-midsummer:
+    name: the-arbor
+    scene: distillery.yaml
+    when: {date: "2026-06-21", timeofday: 2230, utc-offset: {value: 1, unit: h}}
+  the-arbor-at-the-equinox:
+    name: the-arbor
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1900, utc-offset: {value: 1, unit: h}}
+  the-arbor-at-midwinter:
+    name: the-arbor
+    scene: distillery.yaml
+    when: {date: "2026-12-21", timeofday: 1430, utc-offset: {value: 0, unit: h}}
+  # inside the stillhouse on the autumn equinox in the afternoon, the sun
+  # in the south-west, through the south gable's glass and along the west
+  # wall's
+  barrel-store:
+    name: barrel-store
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1730, utc-offset: {value: 1, unit: h}}
+  cask-head-detail:
+    name: cask-head-detail
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1730, utc-offset: {value: 1, unit: h}}
+  the-working-hall:
+    name: the-working-hall
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1730, utc-offset: {value: 1, unit: h}}
+  the-hall:
+    name: the-hall
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1530, utc-offset: {value: 1, unit: h}}
+  the-stills-close:
+    name: the-stills-close
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1530, utc-offset: {value: 1, unit: h}}
+  the-hall-from-the-door:
+    name: the-hall-from-the-door
+    scene: distillery.yaml
+    when: {date: "2026-09-23", timeofday: 1530, utc-offset: {value: 1, unit: h}}
+  plan-of-the-fields:
+    name: plan-of-the-fields
+    scene: distillery.yaml
+  over-the-fields:
+    name: over-the-fields
+    scene: distillery.yaml
+  the-field-edge:
+    name: the-field-edge
+    scene: distillery.yaml

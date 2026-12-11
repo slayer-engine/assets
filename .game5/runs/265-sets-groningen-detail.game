@@ -1,0 +1,1 @@
+sets-groningen-detail . :: sh tools/assess.sh sets/groningen-detail.yaml

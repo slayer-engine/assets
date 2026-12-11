@@ -1,0 +1,39 @@
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: "Europrop TP400-D6 (A400M)"
+  setting: space
+  light: none
+  seed: 1
+  film: {width: 920, height: 620, rays: 2, wide: 51, exposure: 1.23}
+  cameras:
+    assembled:
+      title: "Europrop TP400-D6 (A400M) assembled"
+      location: {at: [7.6166653, 6.9543466, 4.4706514]}
+      orientation: {look_at: [0, 0.2290726, -0.1374436]}
+    cutaway:
+      title: "Europrop TP400-D6 (A400M) cutaway"
+      location: {at: [76.338457, 6.9543466, 4.4706514]}
+      orientation: {look_at: [68.721792, 0.2290726, -0.1374436]}
+    exploded:
+      title: "Europrop TP400-D6 (A400M) exploded"
+      location: {at: [147.42142, 9.110194, 5.8565533]}
+      orientation: {look_at: [137.44358, 0.2290726, -0.1374436]}
+  recipes:
+    assembled: {gadget-assembly: {name: europrop-tp400-d6, component: assembled}}
+    cutaway: {gadget-assembly: {name: europrop-tp400-d6, component: cutaway}}
+    exploded: {gadget-assembly: {name: europrop-tp400-d6, component: exploded}}
+  set:
+    things:
+      assembled: {recipe: assembled, seed: 1, complexity: quick, east: 0, north: 0}
+      cutaway: {recipe: cutaway, seed: 1, complexity: quick, east: 68.721792, north: 0}
+      exploded: {recipe: exploded, seed: 1, complexity: quick, east: 137.44358, north: 0}
+  world:
+    unit: 1
+    suns:
+      key: {toward: [-1.3, 1.4, 2.0], colour: {srgb_linear: [1.65, 1.50, 1.32]}, source: eye}
+      fill: {toward: [1.5, -0.5, 1], colour: {srgb_linear: [0.70, 0.79, 0.96]}, source: eye}
+    sky:
+      horizon: {srgb_linear: [0.083, 0.095, 0.118]}
+      zenith: {srgb_linear: [0.083, 0.095, 0.118]}
+      ground: {srgb_linear: [0.083, 0.095, 0.118]}
+      source: eye

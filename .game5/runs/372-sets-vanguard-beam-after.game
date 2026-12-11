@@ -1,0 +1,1 @@
+sets-vanguard-beam-after . :: sh tools/assess.sh sets/vanguard/beam-after.yaml

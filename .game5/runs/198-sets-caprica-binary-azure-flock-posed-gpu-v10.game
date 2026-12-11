@@ -1,0 +1,1 @@
+sets-caprica-binary-azure-flock-posed-gpu-v10 . :: sh tools/assess.sh sets/caprica-binary/azure-flock-posed-gpu-v10.yaml

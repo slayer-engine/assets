@@ -1,0 +1,10 @@
+sources:
+  - key: dcgis-tidal-basin-dtm-2024
+    title: "DC 2024 hydro-enforced lidar terrain, Tidal Basin clip in UTM zone 18N (1820 x 1750, 1 m, F32)"
+    by: "District of Columbia Office of the Chief Technology Officer, DC GIS"
+    year: 2024
+    from: "https://imagery.dcgis.dc.gov/dcgis/rest/services/Lidar/Hydro_Enforced_DTM_2024/ImageServer/exportImage?bbox=322330,4304850,324150,4306600&bboxSR=32618&imageSR=32618&size=1820,1750&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&adjustAspectRatio=false&f=image"
+    licence: "public data published by DC GIS through Open Data DC"
+    sha256: cad390359054b737e646824a3bc8b6a4e3735a3a909e30bc69fd73cbd0744d5c
+    bytes: 13765360
+    fetched: 2026-11-30

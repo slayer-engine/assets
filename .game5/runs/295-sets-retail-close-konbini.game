@@ -1,0 +1,1 @@
+sets-retail-close-konbini . :: sh tools/assess.sh sets/retail-close-konbini.yaml

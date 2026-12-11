@@ -1,0 +1,1 @@
+sets-caprica-binary-working-system-cloud-deck . :: sh tools/assess.sh sets/caprica-binary/working-system-cloud-deck.yaml

@@ -1,0 +1,1 @@
+models-gadgets-planetary-gearbox . :: sh tools/assess.sh models/gadgets/planetary-gearbox.yaml

@@ -1,0 +1,124 @@
+# where on the valley floor the whole distillery could stand, as the
+# sketch draws it: one compact place, the arbor the walk to the buildings'
+# door, the fields either side of it. the fields study
+# (scratch/site-corn.md) found the only broad ground gentler than 1 in 4
+# is the valley floor west of east 1500, 60 to 100 m up; the village of
+# Gásadalur and its infields stand on it, near the cliff edge to the
+# west. this asks whether a walk there can see the sea over the cliffs:
+# four people on the floor, each with a camera at eye height a metre in
+# front of them toward the stack, drawn small, and a plan over the floor.
+# the ground, the sea and the rocks are distillery.yaml's, copied.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: valley floor study
+  seed: 1
+  light: sun
+  air: earth
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-09-23"
+  timeofday: 1919
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    sea: {value: 0.5, unit: m}
+    bed: {depth: {value: 30, unit: m}, slope: 0.05}
+    made:
+      seed: 62
+      steep: 0.5
+      beds: {spacing: 4, standout: 0.7}
+      flutes: {depth: 1.5, width: 14}
+    cover:
+      layers:
+        - name: deep
+          reflectance: [0.004, 0.008, 0.01]
+          source: "a stand-in for ground under the sea"
+        - name: rock
+          reflectance: [0.09, 0.085, 0.08]
+          source: "basalt by eye"
+          height: {from: 0.6, blend: 0.1}
+        - name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "scene/swatches Earth.Grass darkened by eye"
+          height: {from: 4, blend: 4}
+          slope: {until: 0.7, blend: 0.3}
+  world:
+    unit: 1
+    materials:
+      seawater:
+        colour: {srgb_linear: [0.01, 0.035, 0.045]}
+        clear:
+          through: 1
+          index: 1.333
+          gloss: 1
+          rank: 0
+          extinction-per-metre: [0.5, 0.1, 0.06]
+        source: "as distillery.yaml"
+      basalt:
+        colour: {srgb_linear: [0.07, 0.07, 0.065]}
+        source: eye
+    ocean:
+      material: seawater
+      middle: [800, 1200, 0.5]
+      sea:
+        wind: {value: 8, unit: m/s}
+        fetch: {value: 50000, unit: m}
+        depth: {value: 0, unit: m}
+        toward: {value: 0.35, unit: rad}
+      seed: 11
+      time: {value: 0, unit: s}
+      source: "as distillery.yaml"
+    voxels:
+      the arched stack:
+        file: assets/sea-stack-west.vox
+        at: [661, 655, 26]
+        size: {value: 0.4, unit: m}
+        turn: {value: 70, unit: deg}
+        material: basalt
+        source: "as distillery.yaml"
+      the spire:
+        file: assets/sea-spire-west.vox
+        at: [751, 615, 19.2]
+        size: {value: 0.4, unit: m}
+        turn: {value: 0, unit: deg}
+        material: basalt
+        source: "as distillery.yaml"
+  set:
+    things:
+      # four places on the floor, from its east edge toward the cliffs
+      floor east: {kind: human-scale-2m, seed: 1, east: 1350, north: 1250}
+      floor middle: {kind: human-scale-2m, seed: 1, east: 1250, north: 1150}
+      floor west: {kind: human-scale-2m, seed: 1, east: 1150, north: 1100}
+      floor at the cliffs: {kind: human-scale-2m, seed: 1, east: 1050, north: 1000}
+      the stack's heart: {kind: human-scale-2m, seed: 1, east: 661, north: 655}
+  film:
+    width: 540
+    height: 480
+    rays: 1
+    wide: 60
+  cameras:
+    from-floor-east:
+      title: "the valley floor's east edge, eye height, toward the stack"
+      location: {loc_relative: {object: floor east, standoff_x: -0.84, standoff_y: -0.55, standoff_z: 1.65, standoff_over: ground}}
+      orientation: {point_to: the stack's heart, alpha: -2}
+    from-floor-middle:
+      title: "the valley floor's middle, eye height, toward the stack"
+      location: {loc_relative: {object: floor middle, standoff_x: -0.84, standoff_y: -0.55, standoff_z: 1.65, standoff_over: ground}}
+      orientation: {point_to: the stack's heart, alpha: -2}
+    from-floor-west:
+      title: "the valley floor's west part, eye height, toward the stack"
+      location: {loc_relative: {object: floor west, standoff_x: -0.84, standoff_y: -0.55, standoff_z: 1.65, standoff_over: ground}}
+      orientation: {point_to: the stack's heart, alpha: -2}
+    from-floor-at-the-cliffs:
+      title: "the valley floor near the cliff edge, eye height, toward the stack"
+      location: {loc_relative: {object: floor at the cliffs, standoff_x: -0.84, standoff_y: -0.55, standoff_z: 1.65, standoff_over: ground}}
+      orientation: {point_to: the stack's heart, alpha: -2}
+    plan-of-the-floor:
+      title: "straight down from 800 m over the valley floor, north up, the four places and the cliffs"
+      wide: 50
+      location: {at: [1200, -1200, 800]}
+      orientation: {look_at: [1200, -1199, 0]}

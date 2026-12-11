@@ -1,0 +1,1 @@
+sets-caprica-binary-caprica-fisheye-down-review-job . :: sh tools/assess.sh sets/caprica-binary/caprica-fisheye-down-review-job.yaml

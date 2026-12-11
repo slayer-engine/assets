@@ -1,0 +1,1 @@
+sets-widow . :: sh tools/assess.sh sets/widow.yaml

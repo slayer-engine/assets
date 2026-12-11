@@ -1,0 +1,1 @@
+sets-vanguard-anchor-after . :: sh tools/assess.sh sets/vanguard/anchor-after.yaml

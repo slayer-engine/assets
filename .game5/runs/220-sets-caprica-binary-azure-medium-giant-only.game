@@ -1,0 +1,1 @@
+sets-caprica-binary-azure-medium-giant-only . :: sh tools/assess.sh sets/caprica-binary/azure-medium-giant-only.yaml

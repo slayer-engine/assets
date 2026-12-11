@@ -1,0 +1,39 @@
+--- working-system-city-epoch.yaml
++++ working-system-city-epoch-art.yaml
+@@ -76,6 +76,11 @@
+       location: {body: caprica, at: [-3319, -4531, 6553200]}
+       orientation: {look_at: [-7369, 69, 6550000]}
+       wide: 56
++    caprica-city-key-fill:
++      title: Close city blocks on the elevated test footing
++      location: {body: caprica, at: [-7514, -144, 6550195]}
++      orientation: {look_at: [-7359, 60, 6550018]}
++      wide: 52
+   set:
+     things:
+       caprica-city-01:
+@@ -255,6 +260,24 @@
+         radius: 15
+         source: eye
+     spots:
++      # Artistic, metre-scale cues authored in this variant's epoch world
++      # frame. All physical and system-scale sources remain as in baseline.
++      caprica-city-art-key:
++        at: [-0.00749024557829, -0.00004009178234, 6.55025]
++        aim: [0.121, 0.109, -0.24]
++        cone: 52
++        soft: 14
++        temperature: 5600
++        strength: 0.000006
++        source: "artistic key over the centre blocks, fixed epoch only"
++      caprica-city-art-fill:
++        at: [-0.00718524557829, 0.00006990821766, 6.55018]
++        aim: [-0.184, -0.001, -0.15]
++        cone: 48
++        soft: 16
++        temperature: 9000
++        strength: 0.000002
++        source: "artistic fill over the centre blocks, fixed epoch only"
+       # These aim into the polar wisps from outside the visible crown.
+       # The wisps scatter their light and have no self-emission.
+       polar-light:

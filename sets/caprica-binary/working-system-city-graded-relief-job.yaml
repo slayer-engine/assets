@@ -1,0 +1,9 @@
+$schema: https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {set: working-system-city-graded-relief.yaml}
+renderer: cpu
+camera: {name: site-trial-relief-view}
+film: {width: 180, height: 112, rays: 1}
+print: {knee: 0.72, top: 6, stops: -4.5}
+outputs:
+  picture: ../../out/caprica-city-graded-relief/proof.png
+  raw: ../../out/caprica-city-graded-relief/light.pfm

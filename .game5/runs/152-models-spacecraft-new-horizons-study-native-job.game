@@ -1,0 +1,1 @@
+models-spacecraft-new-horizons-study-native-job . :: sh tools/assess.sh models/spacecraft/new-horizons-study/native-job.yaml

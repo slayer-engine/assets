@@ -1,0 +1,1 @@
+models-spacecraft-roman-observatory-job . :: sh tools/assess.sh models/spacecraft/roman-observatory-job.yaml

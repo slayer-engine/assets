@@ -1,0 +1,1573 @@
+# Mighty Fine Spirits, on real Vágar ground near Gásadalur.
+# The original stillhouse and warehouse stay on their terraces above the
+# scarp. The wisteria arbor opens onto a stair up to the arrival court.
+# The site is laid out as the sketch of 2 December, read flipped so the
+# sea is west: the walk is its spine, from the court down the stair, along
+# the arbor and down the lower walk to the valley floor, covered the whole
+# way and lined with trees; corn in terraces either side of it, the long
+# field north and the big field south, up to the buildings.
+# This map measures east from the terrain window's west edge and north
+# from its south edge. For absolute cameras subtract 2400 m from north.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: mighty fine spirits
+  seed: 1
+  light: sun
+  air: earth
+  location: {lat: 62.1110, lon: -7.4271}
+  date: "2026-09-23"
+  timeofday: 1919
+  utc-offset: {value: 1, unit: h}
+  terrain:
+    from: copernicus-glo30-n62-w008
+    lat: 62.1110
+    lon: -7.4271
+    across: 3000
+    down: 2400
+    step: 5
+    sea: {value: 0.5, unit: m}
+    bed: {depth: {value: 30, unit: m}, slope: 0.05}
+    # the hills of the Faroes are flood basalt, flow on flow, so every
+    # face steeper than 1 in 2 is stepped in ledges a few metres apart
+    # (beds) and cut by gullies (flutes): picked by eye, to read as the
+    # stepped green hillsides of Vágar under the 30 m posts.
+    made:
+      seed: 62
+      steep: 0.5
+      beds: {spacing: 4, standout: 0.7}
+      flutes: {depth: 1.5, width: 14}
+    cover:
+      layers:
+        - name: deep
+          reflectance: [0.004, 0.008, 0.01]
+          source: "a stand-in for ground under the sea, which the bed lays down out of sight"
+        # the bare rock of the faces: its mottle is the joints of a flow's
+        # face, picked a metre and more apart, darker in them, shaded at
+        # the most relief a cover takes (20 cm) so a face near the camera
+        # reads as broken rock, not paint; the ledges are the made beds'
+        - name: rock
+          reflectance: [0.09, 0.085, 0.08]
+          source: "basalt by eye, darker than the earth swatch's rock"
+          height: {from: 0.6, blend: 0.1}
+          mottle: {span: 1.2, alternate: [0.055, 0.055, 0.05], relief: 0.2}
+        # the infield on 23 September: grazed and mown turf, 5 to 12 cm,
+        # going over. its sward and mottle are the sward proof's
+        # (slayer's testdata/sward/after.yaml, this ground on this day):
+        # colours fitted there to this cover, not measured of grass; the
+        # straw share raised from 0.08 to 0.15 for late September, picked;
+        # its reach 25 m, picked, so it holds under the cap of 600,000
+        # tufts (pi 25 squared 6000 / 24 is 490,874)
+        - name: grass
+          reflectance: [0.12, 0.2, 0.05]
+          source: "scene/swatches Earth.Grass darkened by eye for an autumn infield"
+          height: {from: 4, blend: 4}
+          slope: {until: 0.7, blend: 0.3}
+          mottle: {span: 0.4, alternate: [0.15, 0.19, 0.07], relief: 0.02}
+          sward:
+            height: {value: 0.085, unit: m}
+            spread: 0.4
+            width: {value: 0.003, unit: m}
+            density: 6000
+            bend: 0.45
+            colours: [[0.24, 0.437, 0.078], [0.304, 0.51, 0.102], [0.208, 0.382, 0.072]]
+            dry: {share: 0.15, reflectance: [0.51, 0.53, 0.2]}
+            tussocks: {share: 0.002, height: {value: 0.25, unit: m}}
+            near: {value: 25, unit: m}
+            seed: 3
+    # stones lying on the ground. Vágar's slopes are flood basalt: ledges
+    # of bare rock with scree under them and stones loose in the grass.
+    # sizes from 3 cm (picked: smaller hide in the 8.5 cm sward) to 2 m
+    # (the brief), as many longer than a length as that length to the
+    # minus 2.5: the fractal dimension of broken rock (Turcotte, 1986,
+    # "Fractals and fragmentation", J. Geophys. Res. 91(B2), about 2.5 for
+    # most rock; cited from memory, not reread). density, 100 stones of
+    # 3 cm and more a square metre on scree, picked to hold under the cap
+    # (it lays at most about 330,000): a boulder of a metre every 64 m2
+    # of scree. a twentieth of that on level grass, picked; whole from a
+    # slope of 0.9, eased in from 0.45, read where a stone lies and 8 m
+    # uphill (picked: two of the made beds' 4 m), so stones lie under a
+    # face too. a stone is laid out to 250 times its length (picked: at
+    # 55 degrees across 1080 a stone there is about 4.5 pixels long),
+    # sunk from 15% of its height for the smallest to 45% for the
+    # largest (picked: boulders bed in). colours: the set's basalt twice,
+    # the rock cover's, and one in four crusted pale with lichen, picked.
+    # reach 250, not the first 300: the terraces' walls are stacked of
+    # this strew's stones and count under the same cap of 400,000
+    # (slayer's strew.MostStones). at 300 slayer said "it may lay 486495
+    # stones, 161921 of them in walls"; loose stones go as the reach
+    # squared, so at 250 about 225,000 loose and 387,000 in all.
+    strew:
+      density: 100
+      sizes:
+        smallest: {value: 0.03, unit: m}
+        largest: {value: 2, unit: m}
+        power: 2.5
+      # flat 0.25, not the first draw's 0.05: the brief wants "a lot of surface
+      # rubble", and at 0.05 the arbor's grass slope read nearly bare
+      steep: {flat: 0.25, from: 0.45, until: 0.9, uphill: {value: 8, unit: m}}
+      reach: 250
+      sink: {least: 0.15, most: 0.45}
+      colours: [[0.07, 0.07, 0.065], [0.07, 0.07, 0.065], [0.09, 0.085, 0.08], [0.15, 0.155, 0.125]]
+      source: "sizes: Turcotte 1986's fragmentation power, 2.5; colours: the set's basalt and rock cover, and a lichen crust by eye"
+      # no stone on the terraces, the walk, the yard or under the houses:
+      # each terrace's footprint, turned with it, and 1.5 to 2 m round
+      # (picked), worked from its place, heading and size above and in
+      # its .yaml; the yard joins the two houses' terraces
+      clear:
+        the arbor's terrace: [[1668.81, 1327.43], [1659.50, 1292.66], [1667.22, 1290.59], [1676.54, 1325.36]]
+        the stillhouse's terrace: [[1781.33, 1325.20], [1787.18, 1350.53], [1768.67, 1354.80], [1762.82, 1329.47]]
+        the warehouse's terrace: [[1785.12, 1366.94], [1792.32, 1398.12], [1770.88, 1403.07], [1763.68, 1371.89]]
+        the yard: [[1784.44, 1350.96], [1788.04, 1366.55], [1768.56, 1371.05], [1764.96, 1355.46]]
+        stair flight 1: [[1669.638, 1324.2343], [1682.3757, 1351.8504], [1686.462, 1349.9657], [1673.7243, 1322.3496]]
+        stair flight 2: [[1685.3384, 1352.0667], [1701.4309, 1327.3915], [1697.6616, 1324.9333], [1681.5691, 1349.6085]]
+        stair flight 3: [[1696.5391, 1327.0799], [1712.4102, 1359.8802], [1716.4609, 1357.9201], [1700.5898, 1325.1198]]
+        stair flight 4: [[1715.5652, 1359.9007], [1731.4597, 1328.1118], [1727.4348, 1326.0993], [1711.5403, 1357.8882]]
+        stair flight 5: [[1726.5391, 1328.0818], [1743.4117, 1362.8814], [1747.4609, 1360.9182], [1730.5883, 1326.1186]]
+        stair flight 6: [[1746.3415, 1363.0647], [1760.4315, 1341.3878], [1756.6585, 1338.9353], [1742.5685, 1360.6122]]
+        stair flight 7: [[1755.6409, 1341.705], [1768.9425, 1357.2235], [1772.3591, 1354.295], [1759.0575, 1338.7765]]
+        stair flight 8: [[1769.3835, 1357.3838], [1777.3563, 1356.055], [1776.6165, 1351.6162], [1768.6437, 1352.945]]
+        upper arrival court: [[1770.5, 1350], [1785.3, 1350], [1785.3, 1363], [1770.5, 1363]]
+        warehouse approach: [[1769, 1360], [1776.9, 1360], [1776.9, 1396], [1769, 1396]]
+        tasting room: [[1782, 1350], [1803, 1350], [1803, 1368], [1782, 1368]]
+        cooperage: [[1773, 1394], [1793, 1394], [1793, 1421], [1773, 1421]]
+        # the lower walk, 2.25 m each side of its middle (walk-arbor.yaml's
+        # posts at 1.6 and some room), and every flight of terraces whole,
+        # so no stone lies on a tread among the corn
+        lower walk 1: [[1663.70, 1290.75], [1639.70, 1290.75], [1639.70, 1295.25], [1663.70, 1295.25]]
+        lower walk 2: [[1639.70, 1290.75], [1579.70, 1290.75], [1579.70, 1295.25], [1639.70, 1295.25]]
+        lower walk 3: [[1579.70, 1290.75], [1499.70, 1290.75], [1499.70, 1295.25], [1579.70, 1295.25]]
+        lower walk 4: [[1499.70, 1290.75], [1456.50, 1290.75], [1456.50, 1295.25], [1499.70, 1295.25]]
+        # the walk to the sea, 2.25 m each side of its middle, from the
+        # lower walk's foot 643.2 m toward 237.4 degrees, past its landing
+        the walk to the sea: [[1457.71, 1291.10], [915.82, 944.55], [913.39, 948.34], [1455.29, 1294.90]]
+        north terraces on the floor: [[1492, 1302], [1578, 1302], [1578, 1430], [1492, 1430]]
+        north terraces over the arbor: [[1584, 1302], [1656, 1302], [1656, 1430], [1584, 1430]]
+        north terraces over the stair: [[1664, 1372], [1755, 1372], [1755, 1440], [1664, 1440]]
+        south terraces on the floor: [[1472, 1180], [1578, 1180], [1578, 1284], [1472, 1284]]
+        south terraces under the arbor: [[1584, 1180], [1660, 1180], [1660, 1284], [1584, 1284]]
+        south terraces under the stair: [[1690, 1180], [1755, 1180], [1755, 1314], [1690, 1314]]
+      # the old field walls are gone: the terraces are the fields now. the
+      # buildings' shelves, cut into the slope and filled, show a face on
+      # their downhill sides; each face is a dry-stone wall now, stacked of
+      # these stones as the terraces' walls are, standing 0.25 m out from
+      # the shelf (picked, so the stones cover its face) and as high as
+      # the shelf's top over the ground at its foot. the ground was
+      # measured at each end and the middle of each face (a person stood
+      # there, `slayer assess --places`): the stillhouse's 212.0, 212.6 and
+      # 213.2 m under its 218.3 m; the warehouse's 210.3, 209.8 and 208.9
+      # under 216.5; the cooperage's 209.7, 208.6 and 207.5 under 216.8.
+      # each face is two walls, each as high as its half's mean drop.
+      # stones 0.4 m, the terraces' own (picked there).
+      walls:
+        the stillhouse's face, south: {line: [[1764.98, 1331.03], [1767.45, 1341.74]], height: {value: 6.0, unit: m}, stone: {value: 0.4, unit: m}}
+        the stillhouse's face, north: {line: [[1767.45, 1341.74], [1769.93, 1352.45]], height: {value: 5.4, unit: m}, stone: {value: 0.4, unit: m}}
+        the warehouse's face, south: {line: [[1765.84, 1373.44], [1768.99, 1387.08]], height: {value: 6.45, unit: m}, stone: {value: 0.4, unit: m}}
+        the warehouse's face, north: {line: [[1768.99, 1387.08], [1772.14, 1400.72]], height: {value: 7.15, unit: m}, stone: {value: 0.4, unit: m}}
+        the cooperage's face, south: {line: [[1777.51, 1405.14], [1779.24, 1412.64]], height: {value: 7.65, unit: m}, stone: {value: 0.4, unit: m}}
+        the cooperage's face, north: {line: [[1779.24, 1412.64], [1780.97, 1420.14]], height: {value: 8.75, unit: m}, stone: {value: 0.4, unit: m}}
+      seed: 5
+    # corn in terraces up the valley on both sides of the walk, as the
+    # brief asked ("make corn in terraces all the way up the valley"): the
+    # sketch's long field north of the walk and its big field south of it,
+    # each three flights from the edge of the valley floor (east 1472) up
+    # to the buildings' shelves (east 1755), the ground as far as it goes
+    # before the houses. each flight keeps 9 m from the walk's middle (its
+    # trees stand at 4.5) and the arbor's and the stair's trees; a gap of
+    # 6 m between flights for their water. the long field on the valley
+    # floor starts at east 1492, not 1472: laid from 1472 one taper's wall
+    # stood 0 m high and the strew refused it, and the set with it. slayer
+    # lays that flight now; it stays at 1492 until the layout is redone,
+    # and the walk's last 30 m run between willows and the big field.
+    # built as the terraces study
+    # (slayer testdata/terraces/study.yaml) builds them, its walls, stones,
+    # batter, cope, grade, covers and water picked there: in-fill topsoil
+    # behind dry-stone walls, as asked. the treads 4 m deep on the
+    # valley floor's 1 in 4 and 3 m on the hillside's 1 in 2 (picked, so
+    # no wall stands much over 2 m). the water as the Inca andenes lead it
+    # ("the way they do it in south america"): in at the head, a few
+    # metres past each flight's top corner, out at its low west corner
+    # toward the valley floor. no stream is drawn: slayer lays none on a
+    # hillside, so each head and outfall is a place only.
+    terraces:
+      north terraces on the floor:
+        outline: [[1492, 1302], [1578, 1302], [1578, 1430], [1492, 1430]]
+        tread: {value: 4, unit: m}
+        batter: 0.2
+        stone: {value: 0.6, unit: m}
+        cope: {value: 0.9, unit: m}
+        grade: 0.4
+        soil: {name: grass, reflectance: [0.12, 0.2, 0.05], source: "the distillery's grass: scene/swatches Earth.Grass darkened by eye"}
+        tilled: {name: tilled earth, reflectance: [0.07, 0.05, 0.035], source: "picked: a dark moist loam turned for a crop, by eye darker than the basalt rock and browner", mottle: {span: 0.5, alternate: [0.09, 0.065, 0.045]}}
+        water: {head: [1583, 1428], outfall: [1487, 1304], width: {value: 0.3, unit: m}, depth: {value: 0.15, unit: m}, flow: {value: 0.08, unit: m}, fall: 0.005, spout: {value: 0.2, unit: m}, lining: {name: dressed basalt, reflectance: [0.09, 0.085, 0.08], source: "picked: the strew's basalt colour, the walls' stone, dressed for a channel's lining"}}
+      north terraces over the arbor:
+        outline: [[1584, 1302], [1656, 1302], [1656, 1430], [1584, 1430]]
+        tread: {value: 3, unit: m}
+        batter: 0.2
+        stone: {value: 0.6, unit: m}
+        cope: {value: 0.9, unit: m}
+        grade: 0.4
+        soil: {name: grass, reflectance: [0.12, 0.2, 0.05], source: "the distillery's grass: scene/swatches Earth.Grass darkened by eye"}
+        tilled: {name: tilled earth, reflectance: [0.07, 0.05, 0.035], source: "picked: a dark moist loam turned for a crop, by eye darker than the basalt rock and browner", mottle: {span: 0.5, alternate: [0.09, 0.065, 0.045]}}
+        water: {head: [1661, 1428], outfall: [1579, 1304], width: {value: 0.3, unit: m}, depth: {value: 0.15, unit: m}, flow: {value: 0.08, unit: m}, fall: 0.005, spout: {value: 0.2, unit: m}, lining: {name: dressed basalt, reflectance: [0.09, 0.085, 0.08], source: "picked: the strew's basalt colour, the walls' stone, dressed for a channel's lining"}}
+      north terraces over the stair:
+        outline: [[1664, 1372], [1755, 1372], [1755, 1440], [1664, 1440]]
+        tread: {value: 3, unit: m}
+        batter: 0.2
+        stone: {value: 0.6, unit: m}
+        cope: {value: 0.9, unit: m}
+        grade: 0.4
+        soil: {name: grass, reflectance: [0.12, 0.2, 0.05], source: "the distillery's grass: scene/swatches Earth.Grass darkened by eye"}
+        tilled: {name: tilled earth, reflectance: [0.07, 0.05, 0.035], source: "picked: a dark moist loam turned for a crop, by eye darker than the basalt rock and browner", mottle: {span: 0.5, alternate: [0.09, 0.065, 0.045]}}
+        water: {head: [1760, 1438], outfall: [1659, 1374], width: {value: 0.3, unit: m}, depth: {value: 0.15, unit: m}, flow: {value: 0.08, unit: m}, fall: 0.005, spout: {value: 0.2, unit: m}, lining: {name: dressed basalt, reflectance: [0.09, 0.085, 0.08], source: "picked: the strew's basalt colour, the walls' stone, dressed for a channel's lining"}}
+      south terraces on the floor:
+        outline: [[1472, 1180], [1578, 1180], [1578, 1284], [1472, 1284]]
+        tread: {value: 4, unit: m}
+        batter: 0.2
+        stone: {value: 0.6, unit: m}
+        cope: {value: 0.9, unit: m}
+        grade: 0.4
+        soil: {name: grass, reflectance: [0.12, 0.2, 0.05], source: "the distillery's grass: scene/swatches Earth.Grass darkened by eye"}
+        tilled: {name: tilled earth, reflectance: [0.07, 0.05, 0.035], source: "picked: a dark moist loam turned for a crop, by eye darker than the basalt rock and browner", mottle: {span: 0.5, alternate: [0.09, 0.065, 0.045]}}
+        water: {head: [1583, 1182], outfall: [1467, 1282], width: {value: 0.3, unit: m}, depth: {value: 0.15, unit: m}, flow: {value: 0.08, unit: m}, fall: 0.005, spout: {value: 0.2, unit: m}, lining: {name: dressed basalt, reflectance: [0.09, 0.085, 0.08], source: "picked: the strew's basalt colour, the walls' stone, dressed for a channel's lining"}}
+      south terraces under the arbor:
+        outline: [[1584, 1180], [1660, 1180], [1660, 1284], [1584, 1284]]
+        tread: {value: 3, unit: m}
+        batter: 0.2
+        stone: {value: 0.6, unit: m}
+        cope: {value: 0.9, unit: m}
+        grade: 0.4
+        soil: {name: grass, reflectance: [0.12, 0.2, 0.05], source: "the distillery's grass: scene/swatches Earth.Grass darkened by eye"}
+        tilled: {name: tilled earth, reflectance: [0.07, 0.05, 0.035], source: "picked: a dark moist loam turned for a crop, by eye darker than the basalt rock and browner", mottle: {span: 0.5, alternate: [0.09, 0.065, 0.045]}}
+        water: {head: [1665, 1182], outfall: [1579, 1282], width: {value: 0.3, unit: m}, depth: {value: 0.15, unit: m}, flow: {value: 0.08, unit: m}, fall: 0.005, spout: {value: 0.2, unit: m}, lining: {name: dressed basalt, reflectance: [0.09, 0.085, 0.08], source: "picked: the strew's basalt colour, the walls' stone, dressed for a channel's lining"}}
+      south terraces under the stair:
+        outline: [[1690, 1180], [1755, 1180], [1755, 1314], [1690, 1314]]
+        tread: {value: 3, unit: m}
+        batter: 0.2
+        stone: {value: 0.6, unit: m}
+        cope: {value: 0.9, unit: m}
+        grade: 0.4
+        soil: {name: grass, reflectance: [0.12, 0.2, 0.05], source: "the distillery's grass: scene/swatches Earth.Grass darkened by eye"}
+        tilled: {name: tilled earth, reflectance: [0.07, 0.05, 0.035], source: "picked: a dark moist loam turned for a crop, by eye darker than the basalt rock and browner", mottle: {span: 0.5, alternate: [0.09, 0.065, 0.045]}}
+        water: {head: [1760, 1182], outfall: [1685, 1312], width: {value: 0.3, unit: m}, depth: {value: 0.15, unit: m}, flow: {value: 0.08, unit: m}, fall: 0.005, spout: {value: 0.2, unit: m}, lining: {name: dressed basalt, reflectance: [0.09, 0.085, 0.08], source: "picked: the strew's basalt colour, the walls' stone, dressed for a channel's lining"}}
+    # the hill under tall grasses and heath, as asked on 3 December
+    # ("let's add tall grasses and shrubs all over the hill going down to
+    # the cliff so the site doesn't look so bare"). Vágar has wind, salt
+    # and sheep and no native trees; what grows on its hillsides is
+    # recalled, not read this session: tufted hair-grass and purple
+    # moor-grass in tussocks, soft rush where the ground is wet, heather
+    # and crowberry in patches on the drier and steeper ground, all of
+    # them in the Faroese flora. colours are picked by eye for 23
+    # September: straw and russet in the grasses, heather past flower.
+    # they grow on the grass surface only (not on rock or under the sea),
+    # in a cell of two thirds of a square metre (picked: at one a square
+    # metre, the first plan of 3 December read bare, the clumps blocking
+    # a few hundredths of the ground from above; this holds about 670,000
+    # cells, under slayer's cap of 1,000,000). the shares, blades and
+    # widths below were raised for the same reason. clear of the strew's
+    # clearings and the terraces (slayer adds both) and of the channels'
+    # leads to their heads and outfalls (below). within: the plan's frame
+    # and a tongue south-west down the valley floor to the cliffs, the
+    # valley floor study's "floor at the cliffs" (east 1050, north 1000)
+    # inside it; picked.
+    plants:
+      on: grass
+      within: [[1900, 1580], [1900, 1040], [1330, 1040], [1060, 920], [940, 960], [1000, 1180], [1330, 1580]]
+      density: 1.5
+      # whole clumps within 40 m of the camera, thinned to a quarter of
+      # their blades, each four times as wide, past it (picked)
+      near: {value: 40, unit: m}
+      # low ground lying 0.75 m under the ground 15 m about it is wholly
+      # wet (picked: a hollow or a stream's bed at the 5 m survey), and the
+      # ground about each flight's outfall (15 m, picked) and the walk's
+      # low end, where "the low, wet valley floor the side valley's water
+      # runs through" (this set's own words for the walk's willows)
+      wet:
+        around: {value: 15, unit: m}
+        depth: {value: 0.75, unit: m}
+        lines:
+          north floor outfall: {line: [[1487, 1304]], reach: {value: 15, unit: m}}
+          north arbor outfall: {line: [[1579, 1304]], reach: {value: 15, unit: m}}
+          north stair outfall: {line: [[1659, 1374]], reach: {value: 15, unit: m}}
+          south floor outfall: {line: [[1467, 1282]], reach: {value: 15, unit: m}}
+          south arbor outfall: {line: [[1579, 1282]], reach: {value: 15, unit: m}}
+          south stair outfall: {line: [[1685, 1312]], reach: {value: 15, unit: m}}
+          the valley floor's water: {line: [[1580, 1293], [1456, 1293]], reach: {value: 20, unit: m}}
+      # a cliff's edge is ground steeper than 1.2 (50 degrees) within 40 m
+      # down the fall line (picked: the sea cliffs at the 5 m survey); the
+      # tall kinds thin toward it, wind-cut, the crowberry does not
+      edge: {downhill: {value: 40, unit: m}, steep: 1.2}
+      kinds:
+        # Deschampsia cespitosa: tussocks of leaves to about 0.5 m, its
+        # panicles higher and bleached by autumn; on damp grassland.
+        # recalled. sizes within that; colours picked
+        tufted hair-grass:
+          share: 0.5
+          height: {least: {value: 0.35, unit: m}, most: {value: 0.7, unit: m}}
+          steep: {until: 0.8, none: 1.4}
+          wet: {dry: 0.5, wet: 1}
+          edge: 0.3
+          tuft: {blades: 1500, width: {value: 0.009, unit: m}, foot: 0.18, lean: 0.45, bend: 0.45, colours: [[0.1, 0.14, 0.05], [0.13, 0.16, 0.06]], dry: {share: 0.5, reflectance: [0.42, 0.36, 0.2]}}
+          source: "Deschampsia cespitosa, recalled; colours picked by eye for late September"
+        # Molinia caerulea: tussocks to about 0.8 m on wet acid ground,
+        # turning straw and orange-brown in autumn. recalled
+        purple moor-grass:
+          share: 0.5
+          height: {least: {value: 0.4, unit: m}, most: {value: 0.8, unit: m}}
+          steep: {until: 0.8, none: 1.4}
+          wet: {dry: 0.4, wet: 1}
+          edge: 0.3
+          patches: {span: {value: 30, unit: m}, share: 0.5}
+          tuft: {blades: 1300, width: {value: 0.01, unit: m}, foot: 0.2, lean: 0.4, bend: 0.45, colours: [[0.3, 0.17, 0.07], [0.24, 0.16, 0.07]], dry: {share: 0.45, reflectance: [0.5, 0.4, 0.22]}}
+          source: "Molinia caerulea, recalled; russet and straw picked by eye for late September"
+        # Juncus effusus: dense clumps of dark green stems, 0.5 to 1 m,
+        # only where the ground is wet. recalled
+        soft rush:
+          share: 0.8
+          height: {least: {value: 0.5, unit: m}, most: {value: 1.0, unit: m}}
+          steep: {until: 0.3, none: 0.7}
+          wet: {dry: 0, wet: 1}
+          edge: 0.5
+          tuft: {blades: 500, width: {value: 0.005, unit: m}, foot: 0.1, lean: 0.05, bend: 0.2, colours: [[0.05, 0.09, 0.03], [0.07, 0.11, 0.04]], dry: {share: 0.15, reflectance: [0.3, 0.24, 0.12]}}
+          source: "Juncus effusus, recalled; colours picked by eye"
+        # Calluna vulgaris: a low shrub of fine shoots, 0.2 to 0.5 m, in
+        # patches on the drier and steeper ground; past flower by late
+        # September, its spikes rust. recalled. drawn as a mound of shoots
+        heather:
+          share: 0.8
+          height: {least: {value: 0.2, unit: m}, most: {value: 0.5, unit: m}}
+          steep: {until: 1.0, none: 1.8}
+          wet: {dry: 1, wet: 0.2}
+          edge: 0.7
+          patches: {span: {value: 20, unit: m}, share: 0.4}
+          tuft: {blades: 1500, width: {value: 0.012, unit: m}, foot: 0.45, lean: 0.35, bend: 0.35, colours: [[0.05, 0.06, 0.03], [0.08, 0.07, 0.04]], dry: {share: 0.35, reflectance: [0.17, 0.09, 0.06]}}
+          source: "Calluna vulgaris, recalled; dark olive and the rust of spent flowers picked by eye"
+        # Empetrum nigrum: a creeping dwarf shrub, 0.1 to 0.25 m, in mats
+        # on dry and exposed ground, to the cliffs' edges. recalled
+        crowberry:
+          share: 0.6
+          height: {least: {value: 0.1, unit: m}, most: {value: 0.25, unit: m}}
+          steep: {until: 1.0, none: 1.8}
+          wet: {dry: 1, wet: 0.1}
+          edge: 1
+          patches: {span: {value: 12, unit: m}, share: 0.3}
+          tuft: {blades: 1000, width: {value: 0.012, unit: m}, foot: 0.7, lean: 0.6, bend: 0.35, colours: [[0.025, 0.05, 0.02]], dry: {share: 0.05, reflectance: [0.12, 0.08, 0.05]}}
+          source: "Empetrum nigrum, recalled; colour picked by eye"
+      # each channel's lead from its head to its flight's top corner, and
+      # from its low corner to its outfall, 1.5 m round (picked)
+      clear:
+        north floor head: [[1576.5, 1426.5], [1584.5, 1426.5], [1584.5, 1431.5], [1576.5, 1431.5]]
+        north floor outfall: [[1485.5, 1300.5], [1493.5, 1300.5], [1493.5, 1305.5], [1485.5, 1305.5]]
+        north arbor head: [[1654.5, 1426.5], [1662.5, 1426.5], [1662.5, 1431.5], [1654.5, 1431.5]]
+        north arbor outfall: [[1577.5, 1300.5], [1585.5, 1300.5], [1585.5, 1305.5], [1577.5, 1305.5]]
+        north stair head: [[1753.5, 1436.5], [1761.5, 1436.5], [1761.5, 1441.5], [1753.5, 1441.5]]
+        north stair outfall: [[1657.5, 1370.5], [1665.5, 1370.5], [1665.5, 1375.5], [1657.5, 1375.5]]
+        south floor head: [[1576.5, 1178.5], [1584.5, 1178.5], [1584.5, 1183.5], [1576.5, 1183.5]]
+        south floor outfall: [[1465.5, 1280.5], [1473.5, 1280.5], [1473.5, 1285.5], [1465.5, 1285.5]]
+        south arbor head: [[1658.5, 1178.5], [1666.5, 1178.5], [1666.5, 1183.5], [1658.5, 1183.5]]
+        south arbor outfall: [[1577.5, 1280.5], [1585.5, 1280.5], [1585.5, 1285.5], [1577.5, 1285.5]]
+        south stair head: [[1753.5, 1178.5], [1761.5, 1178.5], [1761.5, 1183.5], [1753.5, 1183.5]]
+        south stair outfall: [[1683.5, 1310.5], [1691.5, 1310.5], [1691.5, 1315.5], [1683.5, 1315.5]]
+      # the sheltered shrubs, planted: fuchsia hedges as a gardener in the
+      # Faroes hedges a house or a field (recalled), one 3 m out from the
+      # foot of each house's downhill face (the faces' lines above, moved
+      # 3 m toward 283 degrees, clear of the terraces' 1.5 to 2 m), and a
+      # windbreak 3 m off the west edge of each field on the valley floor,
+      # into the sea wind; plants half a metre apart, as hedging is set
+      # close so the line grows continuous (picked; the first draw's 0.9
+      # and 1 m stood as single bushes)
+      hedges:
+        fuchsia under the stillhouse: {recipe: fuchsia, line: [[1762.06, 1331.70], [1767.01, 1353.12]], spacing: {value: 0.5, unit: m}}
+        fuchsia under the warehouse: {recipe: fuchsia, line: [[1762.92, 1374.12], [1769.22, 1401.40]], spacing: {value: 0.5, unit: m}}
+        fuchsia windbreak, north field: {recipe: fuchsia, line: [[1489, 1308], [1489, 1428]], spacing: {value: 0.5, unit: m}}
+        fuchsia windbreak, south field: {recipe: fuchsia, line: [[1469, 1183], [1469, 1278]], spacing: {value: 0.5, unit: m}}
+      # rugosa roses in clumps where the walk meets the valley floor and
+      # under the cooperage: a salt-hardy shrub of coasts and gardens
+      # round the North Atlantic (recalled); counts and reaches picked
+      clumps:
+        roses at the walk's mouth, south: {recipe: rugosa rose, at: [1452, 1285], across: {value: 3, unit: m}, count: 8}
+        roses at the walk's mouth, north: {recipe: rugosa rose, at: [1452, 1301], across: {value: 3, unit: m}, count: 8}
+        roses under the cooperage: {recipe: rugosa rose, at: [1770, 1416], across: {value: 2.5, unit: m}, count: 6}
+      seed: 9
+  recipes:
+    bank fern: {plant: {family: fern, species: fern}}
+    hillside stair: {gadget-assembly: {file: hillside-stair.yaml, component: assembled}}
+    upper yard: {gadget-assembly: {file: upper-yard.yaml, component: assembled}}
+    arbor: {gadget-assembly: {file: arbor.yaml, component: assembled}}
+    walk arbor: {gadget-assembly: {file: walk-arbor.yaml, component: assembled}}
+    lower walk: {gadget-assembly: {file: lower-walk.yaml, component: assembled}}
+    # the walk on from the valley floor to the edge over the sea, 640 m
+    # toward the valley mouth (sea-walk.yaml)
+    sea walk: {gadget-assembly: {file: sea-walk.yaml, component: assembled}}
+    # the wisteria over the walk's arbor, one canopy a stretch of a flight:
+    # 3.2 m wide (the arbor's), two trunks a side (the stretch's ends),
+    # hung; each stretch as long as keeps its roof's rise along it to 0.75
+    # m (and no shorter than 1 m, the least a canopy grows), and as tall as
+    # that rise, the 1 m its foot stands under the flight's line and the
+    # purlins' top, 2.94 m (walk-arbor.yaml)
+    stair 1 wisteria: {kind: japanese-wisteria, canopy: {length: {value: 2.368, unit: m}, width: {value: 3.2, unit: m}, height: {value: 4.651, unit: m}, trunks: 2, hung: true}}
+    stair 2 wisteria: {kind: japanese-wisteria, canopy: {length: {value: 2.496, unit: m}, width: {value: 3.2, unit: m}, height: {value: 4.589, unit: m}, trunks: 2, hung: true}}
+    stair 3 wisteria: {kind: japanese-wisteria, canopy: {length: {value: 1.565, unit: m}, width: {value: 3.2, unit: m}, height: {value: 4.689, unit: m}, trunks: 2, hung: true}}
+    stair 4 wisteria: {kind: japanese-wisteria, canopy: {length: {value: 2.096, unit: m}, width: {value: 3.2, unit: m}, height: {value: 4.656, unit: m}, trunks: 2, hung: true}}
+    stair 5 wisteria: {kind: japanese-wisteria, canopy: {length: {value: 2.157, unit: m}, width: {value: 3.2, unit: m}, height: {value: 4.686, unit: m}, trunks: 2, hung: true}}
+    stair 6 wisteria: {kind: japanese-wisteria, canopy: {length: {value: 1.988, unit: m}, width: {value: 3.2, unit: m}, height: {value: 4.646, unit: m}, trunks: 2, hung: true}}
+    stair 7 wisteria: {kind: japanese-wisteria, canopy: {length: {value: 2.305, unit: m}, width: {value: 3.2, unit: m}, height: {value: 4.543, unit: m}, trunks: 2, hung: true}}
+    stair 8 wisteria: {kind: japanese-wisteria, canopy: {length: {value: 1.039, unit: m}, width: {value: 3.2, unit: m}, height: {value: 4.861, unit: m}, trunks: 2, hung: true}}
+    lower 1 wisteria: {kind: japanese-wisteria, canopy: {length: {value: 1.600, unit: m}, width: {value: 3.2, unit: m}, height: {value: 4.669, unit: m}, trunks: 2, hung: true}}
+    lower 2 wisteria: {kind: japanese-wisteria, canopy: {length: {value: 1.224, unit: m}, width: {value: 3.2, unit: m}, height: {value: 4.678, unit: m}, trunks: 2, hung: true}}
+    lower 3 wisteria: {kind: japanese-wisteria, canopy: {length: {value: 2.500, unit: m}, width: {value: 3.2, unit: m}, height: {value: 4.577, unit: m}, trunks: 2, hung: true}}
+    lower 4 wisteria: {kind: japanese-wisteria, canopy: {length: {value: 2.500, unit: m}, width: {value: 3.2, unit: m}, height: {value: 4.446, unit: m}, trunks: 2, hung: true}}
+    # the wisteria over the arbor: the arbor's own span, 30 m along its
+    # x from its north end, 3.2 m between its post rows, its top the
+    # purlins' top at 2.94 m (purlins at 2.92, 0.04 deep). a trunk at each
+    # of its 13 posts a side, 2.5 m apart, twining up it; hung from the
+    # arbor, so it brings no posts of its own.
+    arbor wisteria:
+      kind: japanese-wisteria
+      canopy:
+        length: {value: 30, unit: m}
+        width: {value: 3.2, unit: m}
+        height: {value: 2.94, unit: m}
+        trunks: 13
+        hung: true
+    # the weeping willow of the seasonal book, Salix x sepulcralis (white
+    # willow is upright; the weeping one is this hybrid). in full leaf on
+    # 23 September; it yellows in October.
+    willow:
+      plant: {family: seasonal, species: salix-sepulcralis}
+      season: summer
+    valley birch:
+      plant: {family: seasonal, species: betula-pubescens}
+      season: summer
+    valley alder:
+      plant: {family: seasonal, species: alnus-glutinosa}
+      season: summer
+    # the hedges' fuchsia and the clumps' roses, of the seasonal book, in
+    # leaf on 23 September (the book draws neither flowers nor hips)
+    fuchsia:
+      plant: {family: seasonal, species: fuchsia-magellanica}
+      season: summer
+    rugosa rose:
+      plant: {family: seasonal, species: rosa-rugosa}
+      season: summer
+    stillhouse terrace: {gadget-assembly: {file: stillhouse-terrace.yaml, component: assembled}}
+    warehouse terrace: {gadget-assembly: {file: warehouse-terrace.yaml, component: assembled}}
+    # the copper pot stills, two of each kind, about 5,000 litres a pot,
+    # in measured copper (wash-still.yaml and spirit-still.yaml say every
+    # size and where it came from)
+    wash still: {gadget-assembly: {file: wash-still.yaml, component: assembled}}
+    spirit still: {gadget-assembly: {file: spirit-still.yaml, component: assembled}}
+    # the oak inside the stillhouse: floor, cladding, beams, catwalk and
+    # stair (stillhouse-hall.yaml); and the panes of its windows
+    stillhouse hall: {gadget-assembly: {file: stillhouse-hall.yaml, component: assembled}}
+    stillhouse casks: {gadget-assembly: {file: stillhouse-casks.yaml, component: assembled}}
+    stillhouse glass: {gadget-assembly: {file: stillhouse-glass.yaml, component: assembled}}
+  world:
+    unit: 1
+    materials:
+      seawater:
+        colour: {srgb_linear: [0.01, 0.035, 0.045]}
+        clear:
+          through: 1
+          index: 1.333
+          gloss: 1
+          rank: 0
+          extinction-per-metre: [0.5, 0.1, 0.06]
+        source: "synthetic extinction, not measured water (san onofre's); refractive index of water; colour by eye"
+      basalt:
+        colour: {srgb_linear: [0.07, 0.07, 0.065]}
+        source: eye
+      # what the two houses are made of; each cube wears its paint, from
+      # the house's own .yaml, as its colour
+      building:
+        colour: {srgb_linear: [0.2, 0.2, 0.2]}
+        source: "a stand-in: every cube's colour is its paint"
+    ocean:
+      material: seawater
+      middle: [800, 1200, 0.5]
+      sea:
+        wind: {value: 8, unit: m/s}
+        fetch: {value: 50000, unit: m}
+        depth: {value: 0, unit: m}
+        toward: {value: 0.35, unit: rad}
+      seed: 11
+      time: {value: 0, unit: s}
+      source: "chosen: an 8 m/s wind from the south-west over open water, until ERA5 gives the day's; deep water"
+    voxels:
+      # both rocks stand on the line from the arbor through the valley
+      # mouth, the one notch in the coastal rim, so the arbor sees them
+      the arched stack:
+        file: assets/sea-stack-west.vox
+        at: [661, 655, 26]
+        size: {value: 0.4, unit: m}
+        turn: {value: 70, unit: deg}
+        material: basalt
+        source: "carved from assets/sea-stack-west.yaml; placed by eye in the sea off the cliffs, its foot about 12 m under the water"
+      the spire:
+        file: assets/sea-spire-west.vox
+        at: [751, 615, 19.2]
+        size: {value: 0.4, unit: m}
+        turn: {value: 0, unit: deg}
+        material: basalt
+        source: "carved from assets/sea-spire-west.yaml; placed by eye beside the stack, its foot about 12 m under the water"
+      # the two houses, inland east of the arbor and 65 m above it: within
+      # 150 m of the arbor's north end the gentlest ground is east of 1760,
+      # above the scarp the arbor's slope climbs (1 in 1.3 from east 1700 to
+      # 1750), falling about 1 in 2.5 toward 283 degrees. buildings-study.yaml
+      # measured it every 10 m, then over each footprint. each house turns
+      # 13 degrees so its long walls lie along the contour, and its floor
+      # stands 0.5 m over the highest ground under its walls, on its terrace
+      # (below). a grid's at is the middle of its box, the floor 1.5 m up it.
+      the stillhouse:
+        file: assets/stillhouse.vox
+        at: [1775, 1340, 225.0]
+        size: {value: 0.1, unit: m}
+        turn: {value: 13, unit: deg}
+        material: building
+        smooth: [2]
+        source: "carved from assets/stillhouse.yaml; ground under its walls 213.5 to 218.0 m (measured), floor at 218.5 m, box 16 m tall"
+      the warehouse:
+        file: assets/warehouse.vox
+        at: [1778, 1385, 221.2]
+        size: {value: 0.1, unit: m}
+        turn: {value: 13, unit: deg}
+        material: building
+        smooth: [2]
+        source: "carved from assets/warehouse.yaml; ground under its walls 210.3 to 216.2 m (measured), floor at 216.7 m, box 12 m tall"
+      the tasting room:
+        file: assets/tasting-room.vox
+        at: [1794, 1359, 225.9]
+        size: {value: 0.1, unit: m}
+        turn: {value: 13, unit: deg}
+        material: building
+        source: "extant hillside layout; red timber and zinc-coloured roof"
+      the cooperage:
+        file: assets/cooperage.vox
+        at: [1784.6, 1411.4, 218.9]
+        size: {value: 0.1, unit: m}
+        turn: {value: 13, unit: deg}
+        material: building
+        source: "extant hillside layout; black timber above a stone base"
+  set:
+    things:
+      the hillside stair:
+        recipe: hillside stair
+        seed: 1
+        heading: {value: 0, unit: deg}
+        position: {east: {value: 1672, unit: m}, north: {value: 1324, unit: m}, up: {value: 150, unit: m}}
+      the arrival court:
+        recipe: upper yard
+        seed: 1
+        heading: {value: 0, unit: deg}
+        position: {east: {value: 1672, unit: m}, north: {value: 1324, unit: m}, up: {value: 150, unit: m}}
+      # A loose group below the planted walk. Keep the landing and the
+      # sightline through the valley mouth clear.
+      lower bank birch 1: {recipe: valley birch, seed: 621, complexity: quick, east: 1435, north: 1300}
+      lower bank birch 2: {recipe: valley birch, seed: 622, complexity: quick, east: 1442, north: 1309}
+      lower bank alder: {recipe: valley alder, seed: 623, complexity: quick, east: 1425, north: 1314}
+      lower bank lookout: {kind: human-scale-2m, seed: 624, east: 1415, north: 1275}
+      # Ferns on the stair banks and in the court's two raised beds.
+      court fern 1: {recipe: bank fern, seed: 80, position: {east: {value: 1776.3, unit: m}, north: {value: 1353.9, unit: m}, up: {value: 218.8, unit: m}}}
+      court fern 2: {recipe: bank fern, seed: 81, position: {east: {value: 1777.6, unit: m}, north: {value: 1353.9, unit: m}, up: {value: 218.8, unit: m}}}
+      court fern 3: {recipe: bank fern, seed: 82, position: {east: {value: 1778.9, unit: m}, north: {value: 1353.9, unit: m}, up: {value: 218.8, unit: m}}}
+      court fern 4: {recipe: bank fern, seed: 83, position: {east: {value: 1776.3, unit: m}, north: {value: 1360.7, unit: m}, up: {value: 218.8, unit: m}}}
+      court fern 5: {recipe: bank fern, seed: 84, position: {east: {value: 1777.6, unit: m}, north: {value: 1360.7, unit: m}, up: {value: 218.8, unit: m}}}
+      court fern 6: {recipe: bank fern, seed: 85, position: {east: {value: 1778.9, unit: m}, north: {value: 1360.7, unit: m}, up: {value: 218.8, unit: m}}}
+      stair fern 1: {recipe: bank fern, seed: 110, east: 1681.5, north: 1348.7}
+      stair fern 2: {recipe: bank fern, seed: 111, east: 1683.2, north: 1351.3}
+      stair fern 3: {recipe: bank fern, seed: 112, east: 1698.9, north: 1323.2}
+      stair fern 4: {recipe: bank fern, seed: 113, east: 1702, north: 1325.5}
+      stair fern 5: {recipe: bank fern, seed: 114, east: 1710.4, north: 1358.6}
+      stair fern 6: {recipe: bank fern, seed: 115, east: 1713.8, north: 1362}
+      stair fern 7: {recipe: bank fern, seed: 116, east: 1726.9, north: 1325.4}
+      stair fern 8: {recipe: bank fern, seed: 117, east: 1730.1, north: 1324.5}
+      stair fern 9: {recipe: bank fern, seed: 118, east: 1742.4, north: 1361.9}
+      stair fern 10: {recipe: bank fern, seed: 119, east: 1746.3, north: 1364}
+      stair fern 11: {recipe: bank fern, seed: 120, east: 1757.4, north: 1337.6}
+      stair fern 12: {recipe: bank fern, seed: 121, east: 1761.2, north: 1340.6}
+      stair fern 13: {recipe: bank fern, seed: 122, east: 1769.5, north: 1358.2}
+      # Willow and magnolia mark three of the path turns. The banks
+      # between them remain open, with low ferns close to the handrails.
+      lower landing willow: {recipe: willow, seed: 251, complexity: quick, east: 1683, north: 1342}
+      lower corner magnolia: {kind: star-magnolia, seed: 252, east: 1693.5, north: 1325}
+      middle landing willow: {recipe: willow, seed: 253, complexity: quick, east: 1710, north: 1365}
+      middle corner magnolia: {kind: star-magnolia, seed: 254, east: 1726, north: 1320}
+      upper landing willow: {recipe: willow, seed: 255, complexity: quick, east: 1743, north: 1369}
+      last turn magnolia: {kind: star-magnolia, seed: 256, east: 1754, north: 1334}
+      court magnolia: {kind: star-magnolia, seed: 257, east: 1786, north: 1365.6}
+      cooperage willow: {recipe: willow, seed: 258, complexity: quick, east: 1774, north: 1408}
+      the arbor:
+        recipe: arbor
+        seed: 1
+        complexity: quick
+        # from the place the valley floor hides the sea; sightline-study.yaml
+        # drew eye-height views up the slope, and 200 m up, toward the valley
+        # mouth (237 degrees), the rocks stand on open sea in a v of hills.
+        # the ground there falls about 1 in 2.3 toward 285 degrees (measured
+        # every 5 m along the line and 20 m either side of it), so the arbor
+        # runs along the slope, toward 195 degrees, on its terrace (see
+        # arbor.yaml), centred on that spot and raised 0.8 m so the terrace
+        # clears the grass on its uphill side; it looks out over the valley
+        # to the sea, the rocks off its right hand.
+        heading: {value: 105, unit: deg}
+        east: 1671.9
+        north: 1323.5
+        height: {value: 0.8, unit: m}
+      # a mark for cameras to stand off: a person 1.5 m behind the
+      # arbor's north end, on the ground, who also gives the picture scale
+      the arbor's foot: {kind: human-scale-2m, seed: 1, east: 1672.3, north: 1325.0}
+      # a second person, on the slope at the middle of the walk
+      the arbor's middle: {kind: human-scale-2m, seed: 2, east: 1668.0, north: 1309.0}
+      # the wisteria stands where the arbor stands, turned as it is, so
+      # the canopy's span is the arbor's walk
+      the wisteria:
+        recipe: arbor wisteria
+        seed: 11
+        heading: {value: 105, unit: deg}
+        east: 1671.9
+        north: 1323.5
+        height: {value: 0.8, unit: m}
+      # the corridor of jacaranda and willow from the sketch: alternating
+      # every 7.5 m along the uphill side, 7 m off the walk's middle line;
+      # on the downhill side only a willow at each end, 8 m off, so the
+      # walk keeps its view over the valley to the sea. (fiction for the
+      # latitude, as the plan says: jacaranda would not survive a frost.)
+      # a step along the walk is
+      # (-0.2588, -0.9659) a metre, toward 195 degrees; uphill is
+      # (0.9659, -0.2588), toward 105.
+      # the first row: uphill at 0, 15 and 30 m along the walk, 7 m off.
+      jacaranda 1: {kind: jacaranda, seed: 21, east: 1678.66, north: 1321.69}
+      jacaranda 2: {kind: jacaranda, seed: 23, east: 1674.78, north: 1307.20}
+      jacaranda 3: {kind: jacaranda, seed: 25, east: 1670.90, north: 1292.72}
+      # a second row behind it, 14 m off, at 7.5 and 22.5 m, so from the
+      # walk the crowns stand two deep between the willows.
+      jacaranda 4: {kind: jacaranda, seed: 27, east: 1683.48, north: 1312.64}
+      jacaranda 5: {kind: jacaranda, seed: 29, east: 1679.60, north: 1298.15}
+      # a pair at the entrance, 6 m before the arbor's north end, 7 m
+      # either side of its line: the gate to the distillery.
+      jacaranda 6: {kind: jacaranda, seed: 31, east: 1680.21, north: 1327.49}
+      jacaranda 7: {kind: jacaranda, seed: 33, east: 1666.69, north: 1331.11}
+      # the willows: uphill between the jacarandas at 7.5 and 22.5 m, 7 m
+      # off; downhill only at the two ends, 8 m off, so the walk keeps its
+      # view to the sea.
+      willow 1: {recipe: willow, seed: 41, complexity: quick, east: 1676.72, north: 1314.44}
+      willow 2: {recipe: willow, seed: 43, complexity: quick, east: 1672.84, north: 1299.96}
+      willow 3: {recipe: willow, seed: 45, complexity: quick, east: 1664.17, north: 1325.57}
+      willow 4: {recipe: willow, seed: 47, complexity: quick, east: 1656.41, north: 1296.59}
+      # a mark for cameras to point at, founded on the bed under the
+      # arched stack and hidden inside its rock
+      the stack's heart: {kind: human-scale-2m, seed: 1, east: 661, north: 655}
+      # the houses' terraces, each under its house and turned with it (its
+      # length toward 193 degrees), placed at the same absolute height as
+      # the house's grid, not stood on the drawn ground, so the two meet
+      # whatever ground a camera lays: each top 0.2 m under its floor
+      # the oak inside the stillhouse, stood at the middle of its floor
+      # (218.5 m) and turned with it: in the house's own frame (x across
+      # it from the grid's west edge toward 103 degrees, y along it from
+      # the grid's south edge toward 13 degrees, its middle at x 4.8, y 9.3
+      # on east 1775, north 1340)
+      the stillhouse's oak:
+        recipe: stillhouse hall
+        seed: 1
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1775, unit: m}
+          north: {value: 1340, unit: m}
+          up: {value: 218.5, unit: m}
+      # the stillhouse's windows glazed: panes of float glass in the
+      # openings of its west wall and south gable (stillhouse-glass.yaml),
+      # stood at its grid's middle and turned with it
+      the stillhouse's casks:
+        recipe: stillhouse casks
+        seed: 17
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1775, unit: m}
+          north: {value: 1340, unit: m}
+          up: {value: 218.5, unit: m}
+      the stillhouse's glass:
+        recipe: stillhouse glass
+        seed: 1
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1775, unit: m}
+          north: {value: 1340, unit: m}
+          up: {value: 225.0, unit: m}
+      # the four stills stand on the oak floor (its top 218.523 m) in one
+      # row along the glazed west wall, at the hall's mounts: in the
+      # house's frame each pot's axis at x 2.1, the pairs at y 3.0 and 7.2,
+      # and 11.4 and 15.6, the wash still of each to the south, their lyne
+      # arms running east to condensers 2.7 and 3.04 m further in, clear
+      # of the catwalk. turned to the world: east 1775 + (x - 4.8) cos 13 +
+      # (y - 9.3) sin 13, north 1340 - (x - 4.8) sin 13 + (y - 9.3) cos 13.
+      # heading 13 turns each still's x, its lyne arm's way, toward 103
+      # degrees.
+      wash still 1:
+        recipe: wash still
+        seed: 1
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1770.952, unit: m}
+          north: {value: 1334.469, unit: m}
+          up: {value: 218.523, unit: m}
+      spirit still 1:
+        recipe: spirit still
+        seed: 1
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1771.897, unit: m}
+          north: {value: 1338.561, unit: m}
+          up: {value: 218.523, unit: m}
+      wash still 2:
+        recipe: wash still
+        seed: 2
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1772.842, unit: m}
+          north: {value: 1342.654, unit: m}
+          up: {value: 218.523, unit: m}
+      spirit still 2:
+        recipe: spirit still
+        seed: 2
+        complexity: quick
+        heading: {value: 13, unit: deg}
+        position:
+          east: {value: 1773.786, unit: m}
+          north: {value: 1346.746, unit: m}
+          up: {value: 218.523, unit: m}
+      the stillhouse's terrace:
+        recipe: stillhouse terrace
+        seed: 1
+        heading: {value: 103, unit: deg}
+        position:
+          east: {value: 1775, unit: m}
+          north: {value: 1340, unit: m}
+          up: {value: 218.3, unit: m}
+      the warehouse's terrace:
+        recipe: warehouse terrace
+        seed: 1
+        heading: {value: 103, unit: deg}
+        position:
+          east: {value: 1778, unit: m}
+          north: {value: 1385, unit: m}
+          up: {value: 216.5, unit: m}
+      # a person in the yard between the houses, on the ground: a mark for
+      # the camera from the arbor, and their scale
+      between the houses: {kind: human-scale-2m, seed: 3, east: 1776.4, north: 1361.5}
+      # a person on the valley floor 95 m west of the south field, on the
+      # way to the shore: a mark for the camera from the rise to face, and
+      # its scale
+      the valley floor: {kind: human-scale-2m, seed: 4, east: 1300, north: 1200}
+      # a person at the south field's north end, 1.6 m outside it, looking
+      # down its rows: a mark for the camera at the field's edge, and the
+      # corn's scale
+      the south field's foot: {kind: human-scale-2m, seed: 5, east: 1391.0, north: 1355.0}
+      # the walk is the spine, as the sketch draws it: from the arrival
+      # court down the hillside stair, along the arbor, and on down the lower
+      # walk (lower-walk.yaml) west to the edge of the valley floor. the
+      # whole of it is covered (walk-arbor.yaml), both stood in the stair's
+      # frame so they share its numbers.
+      the lower walk:
+        recipe: lower walk
+        seed: 1
+        heading: {value: 0, unit: deg}
+        position: {east: {value: 1672, unit: m}, north: {value: 1324, unit: m}, up: {value: 150, unit: m}}
+      the walk's arbor:
+        recipe: walk arbor
+        seed: 1
+        heading: {value: 0, unit: deg}
+        position: {east: {value: 1672, unit: m}, north: {value: 1324, unit: m}, up: {value: 150, unit: m}}
+      # the walk does not stop at the valley floor: it runs on from the
+      # lower walk's foot to the edge over the sea (sea-walk.yaml), in the
+      # same frame, so a line of luminarias goes from the water to the court
+      the walk to the sea:
+        recipe: sea walk
+        seed: 1
+        heading: {value: 0, unit: deg}
+        position: {east: {value: 1672, unit: m}, north: {value: 1324, unit: m}, up: {value: 150, unit: m}}
+      # the wisteria over the walk's arbor: one canopy to each stretch of a
+      # flight short enough that its roof rises no more than 0.75 m along
+      # it (picked, so the leaves step up the pitch in small steps), each
+      # hung from the arbor, its foot 1 m under the flight's line (into the
+      # treads and the ground) and its top the purlins' top at the stretch's
+      # high end; worked from walk-arbor.yaml's lines, turned with its flight
+      stair 1 wisteria 1: {recipe: stair 1 wisteria, seed: 1100, heading: {value: 294.7611, unit: deg}, position: {east: {value: 1672.100, unit: m}, north: {value: 1324.200, unit: m}, up: {value: 149.904, unit: m}}}
+      stair 1 wisteria 2: {recipe: stair 1 wisteria, seed: 1101, heading: {value: 294.7611, unit: deg}, position: {east: {value: 1673.092, unit: m}, north: {value: 1326.350, unit: m}, up: {value: 150.615, unit: m}}}
+      stair 1 wisteria 3: {recipe: stair 1 wisteria, seed: 1102, heading: {value: 294.7611, unit: deg}, position: {east: {value: 1674.083, unit: m}, north: {value: 1328.500, unit: m}, up: {value: 151.326, unit: m}}}
+      stair 1 wisteria 4: {recipe: stair 1 wisteria, seed: 1103, heading: {value: 294.7611, unit: deg}, position: {east: {value: 1675.075, unit: m}, north: {value: 1330.650, unit: m}, up: {value: 152.037, unit: m}}}
+      stair 1 wisteria 5: {recipe: stair 1 wisteria, seed: 1104, heading: {value: 294.7611, unit: deg}, position: {east: {value: 1676.067, unit: m}, north: {value: 1332.800, unit: m}, up: {value: 152.747, unit: m}}}
+      stair 1 wisteria 6: {recipe: stair 1 wisteria, seed: 1105, heading: {value: 294.7611, unit: deg}, position: {east: {value: 1677.058, unit: m}, north: {value: 1334.950, unit: m}, up: {value: 153.458, unit: m}}}
+      stair 1 wisteria 7: {recipe: stair 1 wisteria, seed: 1106, heading: {value: 294.7611, unit: deg}, position: {east: {value: 1678.050, unit: m}, north: {value: 1337.100, unit: m}, up: {value: 154.169, unit: m}}}
+      stair 1 wisteria 8: {recipe: stair 1 wisteria, seed: 1107, heading: {value: 294.7611, unit: deg}, position: {east: {value: 1679.042, unit: m}, north: {value: 1339.250, unit: m}, up: {value: 154.880, unit: m}}}
+      stair 1 wisteria 9: {recipe: stair 1 wisteria, seed: 1108, heading: {value: 294.7611, unit: deg}, position: {east: {value: 1680.033, unit: m}, north: {value: 1341.400, unit: m}, up: {value: 155.590, unit: m}}}
+      stair 1 wisteria 10: {recipe: stair 1 wisteria, seed: 1109, heading: {value: 294.7611, unit: deg}, position: {east: {value: 1681.025, unit: m}, north: {value: 1343.550, unit: m}, up: {value: 156.301, unit: m}}}
+      stair 1 wisteria 11: {recipe: stair 1 wisteria, seed: 1110, heading: {value: 294.7611, unit: deg}, position: {east: {value: 1682.017, unit: m}, north: {value: 1345.700, unit: m}, up: {value: 157.012, unit: m}}}
+      stair 1 wisteria 12: {recipe: stair 1 wisteria, seed: 1111, heading: {value: 294.7611, unit: deg}, position: {east: {value: 1683.008, unit: m}, north: {value: 1347.850, unit: m}, up: {value: 157.723, unit: m}}}
+      stair 2 wisteria 1: {recipe: stair 2 wisteria, seed: 1200, heading: {value: 56.8887, unit: deg}, position: {east: {value: 1684.000, unit: m}, north: {value: 1350.000, unit: m}, up: {value: 157.389, unit: m}}}
+      stair 2 wisteria 2: {recipe: stair 2 wisteria, seed: 1201, heading: {value: 56.8887, unit: deg}, position: {east: {value: 1685.364, unit: m}, north: {value: 1347.909, unit: m}, up: {value: 158.038, unit: m}}}
+      stair 2 wisteria 3: {recipe: stair 2 wisteria, seed: 1202, heading: {value: 56.8887, unit: deg}, position: {east: {value: 1686.727, unit: m}, north: {value: 1345.818, unit: m}, up: {value: 158.688, unit: m}}}
+      stair 2 wisteria 4: {recipe: stair 2 wisteria, seed: 1203, heading: {value: 56.8887, unit: deg}, position: {east: {value: 1688.091, unit: m}, north: {value: 1343.727, unit: m}, up: {value: 159.337, unit: m}}}
+      stair 2 wisteria 5: {recipe: stair 2 wisteria, seed: 1204, heading: {value: 56.8887, unit: deg}, position: {east: {value: 1689.455, unit: m}, north: {value: 1341.636, unit: m}, up: {value: 159.987, unit: m}}}
+      stair 2 wisteria 6: {recipe: stair 2 wisteria, seed: 1205, heading: {value: 56.8887, unit: deg}, position: {east: {value: 1690.818, unit: m}, north: {value: 1339.545, unit: m}, up: {value: 160.636, unit: m}}}
+      stair 2 wisteria 7: {recipe: stair 2 wisteria, seed: 1206, heading: {value: 56.8887, unit: deg}, position: {east: {value: 1692.182, unit: m}, north: {value: 1337.455, unit: m}, up: {value: 161.285, unit: m}}}
+      stair 2 wisteria 8: {recipe: stair 2 wisteria, seed: 1207, heading: {value: 56.8887, unit: deg}, position: {east: {value: 1693.545, unit: m}, north: {value: 1335.364, unit: m}, up: {value: 161.935, unit: m}}}
+      stair 2 wisteria 9: {recipe: stair 2 wisteria, seed: 1208, heading: {value: 56.8887, unit: deg}, position: {east: {value: 1694.909, unit: m}, north: {value: 1333.273, unit: m}, up: {value: 162.584, unit: m}}}
+      stair 2 wisteria 10: {recipe: stair 2 wisteria, seed: 1209, heading: {value: 56.8887, unit: deg}, position: {east: {value: 1696.273, unit: m}, north: {value: 1331.182, unit: m}, up: {value: 163.234, unit: m}}}
+      stair 2 wisteria 11: {recipe: stair 2 wisteria, seed: 1210, heading: {value: 56.8887, unit: deg}, position: {east: {value: 1697.636, unit: m}, north: {value: 1329.091, unit: m}, up: {value: 163.883, unit: m}}}
+      stair 3 wisteria 1: {recipe: stair 3 wisteria, seed: 1300, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1699.000, unit: m}, north: {value: 1327.000, unit: m}, up: {value: 164.277, unit: m}}}
+      stair 3 wisteria 2: {recipe: stair 3 wisteria, seed: 1301, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1699.682, unit: m}, north: {value: 1328.409, unit: m}, up: {value: 165.025, unit: m}}}
+      stair 3 wisteria 3: {recipe: stair 3 wisteria, seed: 1302, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1700.364, unit: m}, north: {value: 1329.818, unit: m}, up: {value: 165.774, unit: m}}}
+      stair 3 wisteria 4: {recipe: stair 3 wisteria, seed: 1303, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1701.045, unit: m}, north: {value: 1331.227, unit: m}, up: {value: 166.523, unit: m}}}
+      stair 3 wisteria 5: {recipe: stair 3 wisteria, seed: 1304, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1701.727, unit: m}, north: {value: 1332.636, unit: m}, up: {value: 167.271, unit: m}}}
+      stair 3 wisteria 6: {recipe: stair 3 wisteria, seed: 1305, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1702.409, unit: m}, north: {value: 1334.045, unit: m}, up: {value: 168.020, unit: m}}}
+      stair 3 wisteria 7: {recipe: stair 3 wisteria, seed: 1306, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1703.091, unit: m}, north: {value: 1335.455, unit: m}, up: {value: 168.768, unit: m}}}
+      stair 3 wisteria 8: {recipe: stair 3 wisteria, seed: 1307, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1703.773, unit: m}, north: {value: 1336.864, unit: m}, up: {value: 169.517, unit: m}}}
+      stair 3 wisteria 9: {recipe: stair 3 wisteria, seed: 1308, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1704.455, unit: m}, north: {value: 1338.273, unit: m}, up: {value: 170.266, unit: m}}}
+      stair 3 wisteria 10: {recipe: stair 3 wisteria, seed: 1309, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1705.136, unit: m}, north: {value: 1339.682, unit: m}, up: {value: 171.014, unit: m}}}
+      stair 3 wisteria 11: {recipe: stair 3 wisteria, seed: 1310, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1705.818, unit: m}, north: {value: 1341.091, unit: m}, up: {value: 171.763, unit: m}}}
+      stair 3 wisteria 12: {recipe: stair 3 wisteria, seed: 1311, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1706.500, unit: m}, north: {value: 1342.500, unit: m}, up: {value: 172.512, unit: m}}}
+      stair 3 wisteria 13: {recipe: stair 3 wisteria, seed: 1312, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1707.182, unit: m}, north: {value: 1343.909, unit: m}, up: {value: 173.260, unit: m}}}
+      stair 3 wisteria 14: {recipe: stair 3 wisteria, seed: 1313, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1707.864, unit: m}, north: {value: 1345.318, unit: m}, up: {value: 174.009, unit: m}}}
+      stair 3 wisteria 15: {recipe: stair 3 wisteria, seed: 1314, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1708.545, unit: m}, north: {value: 1346.727, unit: m}, up: {value: 174.757, unit: m}}}
+      stair 3 wisteria 16: {recipe: stair 3 wisteria, seed: 1315, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1709.227, unit: m}, north: {value: 1348.136, unit: m}, up: {value: 175.506, unit: m}}}
+      stair 3 wisteria 17: {recipe: stair 3 wisteria, seed: 1316, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1709.909, unit: m}, north: {value: 1349.545, unit: m}, up: {value: 176.255, unit: m}}}
+      stair 3 wisteria 18: {recipe: stair 3 wisteria, seed: 1317, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1710.591, unit: m}, north: {value: 1350.955, unit: m}, up: {value: 177.003, unit: m}}}
+      stair 3 wisteria 19: {recipe: stair 3 wisteria, seed: 1318, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1711.273, unit: m}, north: {value: 1352.364, unit: m}, up: {value: 177.752, unit: m}}}
+      stair 3 wisteria 20: {recipe: stair 3 wisteria, seed: 1319, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1711.955, unit: m}, north: {value: 1353.773, unit: m}, up: {value: 178.501, unit: m}}}
+      stair 3 wisteria 21: {recipe: stair 3 wisteria, seed: 1320, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1712.636, unit: m}, north: {value: 1355.182, unit: m}, up: {value: 179.249, unit: m}}}
+      stair 3 wisteria 22: {recipe: stair 3 wisteria, seed: 1321, heading: {value: 295.8210, unit: deg}, position: {east: {value: 1713.318, unit: m}, north: {value: 1356.591, unit: m}, up: {value: 179.998, unit: m}}}
+      stair 4 wisteria 1: {recipe: stair 4 wisteria, seed: 1400, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1714.000, unit: m}, north: {value: 1358.000, unit: m}, up: {value: 179.211, unit: m}}}
+      stair 4 wisteria 2: {recipe: stair 4 wisteria, seed: 1401, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1714.938, unit: m}, north: {value: 1356.125, unit: m}, up: {value: 179.927, unit: m}}}
+      stair 4 wisteria 3: {recipe: stair 4 wisteria, seed: 1402, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1715.875, unit: m}, north: {value: 1354.250, unit: m}, up: {value: 180.643, unit: m}}}
+      stair 4 wisteria 4: {recipe: stair 4 wisteria, seed: 1403, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1716.813, unit: m}, north: {value: 1352.375, unit: m}, up: {value: 181.359, unit: m}}}
+      stair 4 wisteria 5: {recipe: stair 4 wisteria, seed: 1404, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1717.750, unit: m}, north: {value: 1350.500, unit: m}, up: {value: 182.074, unit: m}}}
+      stair 4 wisteria 6: {recipe: stair 4 wisteria, seed: 1405, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1718.688, unit: m}, north: {value: 1348.625, unit: m}, up: {value: 182.790, unit: m}}}
+      stair 4 wisteria 7: {recipe: stair 4 wisteria, seed: 1406, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1719.625, unit: m}, north: {value: 1346.750, unit: m}, up: {value: 183.506, unit: m}}}
+      stair 4 wisteria 8: {recipe: stair 4 wisteria, seed: 1407, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1720.563, unit: m}, north: {value: 1344.875, unit: m}, up: {value: 184.222, unit: m}}}
+      stair 4 wisteria 9: {recipe: stair 4 wisteria, seed: 1408, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1721.500, unit: m}, north: {value: 1343.000, unit: m}, up: {value: 184.938, unit: m}}}
+      stair 4 wisteria 10: {recipe: stair 4 wisteria, seed: 1409, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1722.438, unit: m}, north: {value: 1341.125, unit: m}, up: {value: 185.654, unit: m}}}
+      stair 4 wisteria 11: {recipe: stair 4 wisteria, seed: 1410, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1723.375, unit: m}, north: {value: 1339.250, unit: m}, up: {value: 186.370, unit: m}}}
+      stair 4 wisteria 12: {recipe: stair 4 wisteria, seed: 1411, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1724.313, unit: m}, north: {value: 1337.375, unit: m}, up: {value: 187.086, unit: m}}}
+      stair 4 wisteria 13: {recipe: stair 4 wisteria, seed: 1412, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1725.250, unit: m}, north: {value: 1335.500, unit: m}, up: {value: 187.802, unit: m}}}
+      stair 4 wisteria 14: {recipe: stair 4 wisteria, seed: 1413, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1726.188, unit: m}, north: {value: 1333.625, unit: m}, up: {value: 188.518, unit: m}}}
+      stair 4 wisteria 15: {recipe: stair 4 wisteria, seed: 1414, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1727.125, unit: m}, north: {value: 1331.750, unit: m}, up: {value: 189.234, unit: m}}}
+      stair 4 wisteria 16: {recipe: stair 4 wisteria, seed: 1415, heading: {value: 63.4349, unit: deg}, position: {east: {value: 1728.063, unit: m}, north: {value: 1329.875, unit: m}, up: {value: 189.950, unit: m}}}
+      stair 5 wisteria 1: {recipe: stair 5 wisteria, seed: 1500, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1729.000, unit: m}, north: {value: 1328.000, unit: m}, up: {value: 189.500, unit: m}}}
+      stair 5 wisteria 2: {recipe: stair 5 wisteria, seed: 1501, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1729.941, unit: m}, north: {value: 1329.941, unit: m}, up: {value: 190.245, unit: m}}}
+      stair 5 wisteria 3: {recipe: stair 5 wisteria, seed: 1502, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1730.882, unit: m}, north: {value: 1331.882, unit: m}, up: {value: 190.991, unit: m}}}
+      stair 5 wisteria 4: {recipe: stair 5 wisteria, seed: 1503, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1731.824, unit: m}, north: {value: 1333.824, unit: m}, up: {value: 191.736, unit: m}}}
+      stair 5 wisteria 5: {recipe: stair 5 wisteria, seed: 1504, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1732.765, unit: m}, north: {value: 1335.765, unit: m}, up: {value: 192.482, unit: m}}}
+      stair 5 wisteria 6: {recipe: stair 5 wisteria, seed: 1505, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1733.706, unit: m}, north: {value: 1337.706, unit: m}, up: {value: 193.227, unit: m}}}
+      stair 5 wisteria 7: {recipe: stair 5 wisteria, seed: 1506, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1734.647, unit: m}, north: {value: 1339.647, unit: m}, up: {value: 193.973, unit: m}}}
+      stair 5 wisteria 8: {recipe: stair 5 wisteria, seed: 1507, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1735.588, unit: m}, north: {value: 1341.588, unit: m}, up: {value: 194.718, unit: m}}}
+      stair 5 wisteria 9: {recipe: stair 5 wisteria, seed: 1508, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1736.529, unit: m}, north: {value: 1343.529, unit: m}, up: {value: 195.464, unit: m}}}
+      stair 5 wisteria 10: {recipe: stair 5 wisteria, seed: 1509, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1737.471, unit: m}, north: {value: 1345.471, unit: m}, up: {value: 196.209, unit: m}}}
+      stair 5 wisteria 11: {recipe: stair 5 wisteria, seed: 1510, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1738.412, unit: m}, north: {value: 1347.412, unit: m}, up: {value: 196.955, unit: m}}}
+      stair 5 wisteria 12: {recipe: stair 5 wisteria, seed: 1511, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1739.353, unit: m}, north: {value: 1349.353, unit: m}, up: {value: 197.700, unit: m}}}
+      stair 5 wisteria 13: {recipe: stair 5 wisteria, seed: 1512, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1740.294, unit: m}, north: {value: 1351.294, unit: m}, up: {value: 198.446, unit: m}}}
+      stair 5 wisteria 14: {recipe: stair 5 wisteria, seed: 1513, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1741.235, unit: m}, north: {value: 1353.235, unit: m}, up: {value: 199.191, unit: m}}}
+      stair 5 wisteria 15: {recipe: stair 5 wisteria, seed: 1514, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1742.176, unit: m}, north: {value: 1355.176, unit: m}, up: {value: 199.937, unit: m}}}
+      stair 5 wisteria 16: {recipe: stair 5 wisteria, seed: 1515, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1743.118, unit: m}, north: {value: 1357.118, unit: m}, up: {value: 200.682, unit: m}}}
+      stair 5 wisteria 17: {recipe: stair 5 wisteria, seed: 1516, heading: {value: 295.8664, unit: deg}, position: {east: {value: 1744.059, unit: m}, north: {value: 1359.059, unit: m}, up: {value: 201.428, unit: m}}}
+      stair 6 wisteria 1: {recipe: stair 6 wisteria, seed: 1600, heading: {value: 56.9761, unit: deg}, position: {east: {value: 1745.000, unit: m}, north: {value: 1361.000, unit: m}, up: {value: 202.197, unit: m}}}
+      stair 6 wisteria 2: {recipe: stair 6 wisteria, seed: 1601, heading: {value: 56.9761, unit: deg}, position: {east: {value: 1746.083, unit: m}, north: {value: 1359.333, unit: m}, up: {value: 202.903, unit: m}}}
+      stair 6 wisteria 3: {recipe: stair 6 wisteria, seed: 1602, heading: {value: 56.9761, unit: deg}, position: {east: {value: 1747.167, unit: m}, north: {value: 1357.667, unit: m}, up: {value: 203.609, unit: m}}}
+      stair 6 wisteria 4: {recipe: stair 6 wisteria, seed: 1603, heading: {value: 56.9761, unit: deg}, position: {east: {value: 1748.250, unit: m}, north: {value: 1356.000, unit: m}, up: {value: 204.315, unit: m}}}
+      stair 6 wisteria 5: {recipe: stair 6 wisteria, seed: 1604, heading: {value: 56.9761, unit: deg}, position: {east: {value: 1749.333, unit: m}, north: {value: 1354.333, unit: m}, up: {value: 205.021, unit: m}}}
+      stair 6 wisteria 6: {recipe: stair 6 wisteria, seed: 1605, heading: {value: 56.9761, unit: deg}, position: {east: {value: 1750.417, unit: m}, north: {value: 1352.667, unit: m}, up: {value: 205.727, unit: m}}}
+      stair 6 wisteria 7: {recipe: stair 6 wisteria, seed: 1606, heading: {value: 56.9761, unit: deg}, position: {east: {value: 1751.500, unit: m}, north: {value: 1351.000, unit: m}, up: {value: 206.433, unit: m}}}
+      stair 6 wisteria 8: {recipe: stair 6 wisteria, seed: 1607, heading: {value: 56.9761, unit: deg}, position: {east: {value: 1752.583, unit: m}, north: {value: 1349.333, unit: m}, up: {value: 207.139, unit: m}}}
+      stair 6 wisteria 9: {recipe: stair 6 wisteria, seed: 1608, heading: {value: 56.9761, unit: deg}, position: {east: {value: 1753.667, unit: m}, north: {value: 1347.667, unit: m}, up: {value: 207.845, unit: m}}}
+      stair 6 wisteria 10: {recipe: stair 6 wisteria, seed: 1609, heading: {value: 56.9761, unit: deg}, position: {east: {value: 1754.750, unit: m}, north: {value: 1346.000, unit: m}, up: {value: 208.551, unit: m}}}
+      stair 6 wisteria 11: {recipe: stair 6 wisteria, seed: 1610, heading: {value: 56.9761, unit: deg}, position: {east: {value: 1755.833, unit: m}, north: {value: 1344.333, unit: m}, up: {value: 209.257, unit: m}}}
+      stair 6 wisteria 12: {recipe: stair 6 wisteria, seed: 1611, heading: {value: 56.9761, unit: deg}, position: {east: {value: 1756.917, unit: m}, north: {value: 1342.667, unit: m}, up: {value: 209.962, unit: m}}}
+      stair 7 wisteria 1: {recipe: stair 7 wisteria, seed: 1700, heading: {value: 310.6013, unit: deg}, position: {east: {value: 1758.000, unit: m}, north: {value: 1341.000, unit: m}, up: {value: 209.643, unit: m}}}
+      stair 7 wisteria 2: {recipe: stair 7 wisteria, seed: 1701, heading: {value: 310.6013, unit: deg}, position: {east: {value: 1759.500, unit: m}, north: {value: 1342.750, unit: m}, up: {value: 210.246, unit: m}}}
+      stair 7 wisteria 3: {recipe: stair 7 wisteria, seed: 1702, heading: {value: 310.6013, unit: deg}, position: {east: {value: 1761.000, unit: m}, north: {value: 1344.500, unit: m}, up: {value: 210.849, unit: m}}}
+      stair 7 wisteria 4: {recipe: stair 7 wisteria, seed: 1703, heading: {value: 310.6013, unit: deg}, position: {east: {value: 1762.500, unit: m}, north: {value: 1346.250, unit: m}, up: {value: 211.452, unit: m}}}
+      stair 7 wisteria 5: {recipe: stair 7 wisteria, seed: 1704, heading: {value: 310.6013, unit: deg}, position: {east: {value: 1764.000, unit: m}, north: {value: 1348.000, unit: m}, up: {value: 212.055, unit: m}}}
+      stair 7 wisteria 6: {recipe: stair 7 wisteria, seed: 1705, heading: {value: 310.6013, unit: deg}, position: {east: {value: 1765.500, unit: m}, north: {value: 1349.750, unit: m}, up: {value: 212.658, unit: m}}}
+      stair 7 wisteria 7: {recipe: stair 7 wisteria, seed: 1706, heading: {value: 310.6013, unit: deg}, position: {east: {value: 1767.000, unit: m}, north: {value: 1351.500, unit: m}, up: {value: 213.261, unit: m}}}
+      stair 7 wisteria 8: {recipe: stair 7 wisteria, seed: 1707, heading: {value: 310.6013, unit: deg}, position: {east: {value: 1768.500, unit: m}, north: {value: 1353.250, unit: m}, up: {value: 213.863, unit: m}}}
+      stair 8 wisteria 1: {recipe: stair 8 wisteria, seed: 1800, heading: {value: 9.4623, unit: deg}, position: {east: {value: 1770.000, unit: m}, north: {value: 1355.000, unit: m}, up: {value: 213.032, unit: m}}}
+      stair 8 wisteria 2: {recipe: stair 8 wisteria, seed: 1801, heading: {value: 9.4623, unit: deg}, position: {east: {value: 1771.024, unit: m}, north: {value: 1354.829, unit: m}, up: {value: 213.952, unit: m}}}
+      stair 8 wisteria 3: {recipe: stair 8 wisteria, seed: 1802, heading: {value: 9.4623, unit: deg}, position: {east: {value: 1772.049, unit: m}, north: {value: 1354.659, unit: m}, up: {value: 214.873, unit: m}}}
+      stair 8 wisteria 4: {recipe: stair 8 wisteria, seed: 1803, heading: {value: 9.4623, unit: deg}, position: {east: {value: 1773.073, unit: m}, north: {value: 1354.488, unit: m}, up: {value: 215.794, unit: m}}}
+      stair 8 wisteria 5: {recipe: stair 8 wisteria, seed: 1804, heading: {value: 9.4623, unit: deg}, position: {east: {value: 1774.098, unit: m}, north: {value: 1354.317, unit: m}, up: {value: 216.715, unit: m}}}
+      lower 1 wisteria 1: {recipe: lower 1 wisteria, seed: 1900, heading: {value: 180, unit: deg}, position: {east: {value: 1662.100, unit: m}, north: {value: 1293, unit: m}, up: {value: 148.471, unit: m}}}
+      lower 1 wisteria 2: {recipe: lower 1 wisteria, seed: 1901, heading: {value: 180, unit: deg}, position: {east: {value: 1660.500, unit: m}, north: {value: 1293, unit: m}, up: {value: 147.743, unit: m}}}
+      lower 1 wisteria 3: {recipe: lower 1 wisteria, seed: 1902, heading: {value: 180, unit: deg}, position: {east: {value: 1658.900, unit: m}, north: {value: 1293, unit: m}, up: {value: 147.014, unit: m}}}
+      lower 1 wisteria 4: {recipe: lower 1 wisteria, seed: 1903, heading: {value: 180, unit: deg}, position: {east: {value: 1657.300, unit: m}, north: {value: 1293, unit: m}, up: {value: 146.286, unit: m}}}
+      lower 1 wisteria 5: {recipe: lower 1 wisteria, seed: 1904, heading: {value: 180, unit: deg}, position: {east: {value: 1655.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 145.557, unit: m}}}
+      lower 1 wisteria 6: {recipe: lower 1 wisteria, seed: 1905, heading: {value: 180, unit: deg}, position: {east: {value: 1654.100, unit: m}, north: {value: 1293, unit: m}, up: {value: 144.829, unit: m}}}
+      lower 1 wisteria 7: {recipe: lower 1 wisteria, seed: 1906, heading: {value: 180, unit: deg}, position: {east: {value: 1652.500, unit: m}, north: {value: 1293, unit: m}, up: {value: 144.100, unit: m}}}
+      lower 1 wisteria 8: {recipe: lower 1 wisteria, seed: 1907, heading: {value: 180, unit: deg}, position: {east: {value: 1650.900, unit: m}, north: {value: 1293, unit: m}, up: {value: 143.371, unit: m}}}
+      lower 1 wisteria 9: {recipe: lower 1 wisteria, seed: 1908, heading: {value: 180, unit: deg}, position: {east: {value: 1649.300, unit: m}, north: {value: 1293, unit: m}, up: {value: 142.643, unit: m}}}
+      lower 1 wisteria 10: {recipe: lower 1 wisteria, seed: 1909, heading: {value: 180, unit: deg}, position: {east: {value: 1647.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 141.914, unit: m}}}
+      lower 1 wisteria 11: {recipe: lower 1 wisteria, seed: 1910, heading: {value: 180, unit: deg}, position: {east: {value: 1646.100, unit: m}, north: {value: 1293, unit: m}, up: {value: 141.186, unit: m}}}
+      lower 1 wisteria 12: {recipe: lower 1 wisteria, seed: 1911, heading: {value: 180, unit: deg}, position: {east: {value: 1644.500, unit: m}, north: {value: 1293, unit: m}, up: {value: 140.457, unit: m}}}
+      lower 1 wisteria 13: {recipe: lower 1 wisteria, seed: 1912, heading: {value: 180, unit: deg}, position: {east: {value: 1642.900, unit: m}, north: {value: 1293, unit: m}, up: {value: 139.729, unit: m}}}
+      lower 1 wisteria 14: {recipe: lower 1 wisteria, seed: 1913, heading: {value: 180, unit: deg}, position: {east: {value: 1641.300, unit: m}, north: {value: 1293, unit: m}, up: {value: 139.000, unit: m}}}
+      lower 2 wisteria 1: {recipe: lower 2 wisteria, seed: 2000, heading: {value: 180, unit: deg}, position: {east: {value: 1639.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 138.262, unit: m}}}
+      lower 2 wisteria 2: {recipe: lower 2 wisteria, seed: 2001, heading: {value: 180, unit: deg}, position: {east: {value: 1638.476, unit: m}, north: {value: 1293, unit: m}, up: {value: 137.524, unit: m}}}
+      lower 2 wisteria 3: {recipe: lower 2 wisteria, seed: 2002, heading: {value: 180, unit: deg}, position: {east: {value: 1637.251, unit: m}, north: {value: 1293, unit: m}, up: {value: 136.787, unit: m}}}
+      lower 2 wisteria 4: {recipe: lower 2 wisteria, seed: 2003, heading: {value: 180, unit: deg}, position: {east: {value: 1636.027, unit: m}, north: {value: 1293, unit: m}, up: {value: 136.049, unit: m}}}
+      lower 2 wisteria 5: {recipe: lower 2 wisteria, seed: 2004, heading: {value: 180, unit: deg}, position: {east: {value: 1634.802, unit: m}, north: {value: 1293, unit: m}, up: {value: 135.311, unit: m}}}
+      lower 2 wisteria 6: {recipe: lower 2 wisteria, seed: 2005, heading: {value: 180, unit: deg}, position: {east: {value: 1633.578, unit: m}, north: {value: 1293, unit: m}, up: {value: 134.573, unit: m}}}
+      lower 2 wisteria 7: {recipe: lower 2 wisteria, seed: 2006, heading: {value: 180, unit: deg}, position: {east: {value: 1632.353, unit: m}, north: {value: 1293, unit: m}, up: {value: 133.836, unit: m}}}
+      lower 2 wisteria 8: {recipe: lower 2 wisteria, seed: 2007, heading: {value: 180, unit: deg}, position: {east: {value: 1631.129, unit: m}, north: {value: 1293, unit: m}, up: {value: 133.098, unit: m}}}
+      lower 2 wisteria 9: {recipe: lower 2 wisteria, seed: 2008, heading: {value: 180, unit: deg}, position: {east: {value: 1629.904, unit: m}, north: {value: 1293, unit: m}, up: {value: 132.360, unit: m}}}
+      lower 2 wisteria 10: {recipe: lower 2 wisteria, seed: 2009, heading: {value: 180, unit: deg}, position: {east: {value: 1628.680, unit: m}, north: {value: 1293, unit: m}, up: {value: 131.622, unit: m}}}
+      lower 2 wisteria 11: {recipe: lower 2 wisteria, seed: 2010, heading: {value: 180, unit: deg}, position: {east: {value: 1627.455, unit: m}, north: {value: 1293, unit: m}, up: {value: 130.885, unit: m}}}
+      lower 2 wisteria 12: {recipe: lower 2 wisteria, seed: 2011, heading: {value: 180, unit: deg}, position: {east: {value: 1626.231, unit: m}, north: {value: 1293, unit: m}, up: {value: 130.147, unit: m}}}
+      lower 2 wisteria 13: {recipe: lower 2 wisteria, seed: 2012, heading: {value: 180, unit: deg}, position: {east: {value: 1625.006, unit: m}, north: {value: 1293, unit: m}, up: {value: 129.409, unit: m}}}
+      lower 2 wisteria 14: {recipe: lower 2 wisteria, seed: 2013, heading: {value: 180, unit: deg}, position: {east: {value: 1623.782, unit: m}, north: {value: 1293, unit: m}, up: {value: 128.671, unit: m}}}
+      lower 2 wisteria 15: {recipe: lower 2 wisteria, seed: 2014, heading: {value: 180, unit: deg}, position: {east: {value: 1622.557, unit: m}, north: {value: 1293, unit: m}, up: {value: 127.934, unit: m}}}
+      lower 2 wisteria 16: {recipe: lower 2 wisteria, seed: 2015, heading: {value: 180, unit: deg}, position: {east: {value: 1621.333, unit: m}, north: {value: 1293, unit: m}, up: {value: 127.196, unit: m}}}
+      lower 2 wisteria 17: {recipe: lower 2 wisteria, seed: 2016, heading: {value: 180, unit: deg}, position: {east: {value: 1620.108, unit: m}, north: {value: 1293, unit: m}, up: {value: 126.458, unit: m}}}
+      lower 2 wisteria 18: {recipe: lower 2 wisteria, seed: 2017, heading: {value: 180, unit: deg}, position: {east: {value: 1618.884, unit: m}, north: {value: 1293, unit: m}, up: {value: 125.720, unit: m}}}
+      lower 2 wisteria 19: {recipe: lower 2 wisteria, seed: 2018, heading: {value: 180, unit: deg}, position: {east: {value: 1617.659, unit: m}, north: {value: 1293, unit: m}, up: {value: 124.983, unit: m}}}
+      lower 2 wisteria 20: {recipe: lower 2 wisteria, seed: 2019, heading: {value: 180, unit: deg}, position: {east: {value: 1616.435, unit: m}, north: {value: 1293, unit: m}, up: {value: 124.245, unit: m}}}
+      lower 2 wisteria 21: {recipe: lower 2 wisteria, seed: 2020, heading: {value: 180, unit: deg}, position: {east: {value: 1615.210, unit: m}, north: {value: 1293, unit: m}, up: {value: 123.507, unit: m}}}
+      lower 2 wisteria 22: {recipe: lower 2 wisteria, seed: 2021, heading: {value: 180, unit: deg}, position: {east: {value: 1613.986, unit: m}, north: {value: 1293, unit: m}, up: {value: 122.769, unit: m}}}
+      lower 2 wisteria 23: {recipe: lower 2 wisteria, seed: 2022, heading: {value: 180, unit: deg}, position: {east: {value: 1612.761, unit: m}, north: {value: 1293, unit: m}, up: {value: 122.032, unit: m}}}
+      lower 2 wisteria 24: {recipe: lower 2 wisteria, seed: 2023, heading: {value: 180, unit: deg}, position: {east: {value: 1611.537, unit: m}, north: {value: 1293, unit: m}, up: {value: 121.294, unit: m}}}
+      lower 2 wisteria 25: {recipe: lower 2 wisteria, seed: 2024, heading: {value: 180, unit: deg}, position: {east: {value: 1610.312, unit: m}, north: {value: 1293, unit: m}, up: {value: 120.556, unit: m}}}
+      lower 2 wisteria 26: {recipe: lower 2 wisteria, seed: 2025, heading: {value: 180, unit: deg}, position: {east: {value: 1609.088, unit: m}, north: {value: 1293, unit: m}, up: {value: 119.818, unit: m}}}
+      lower 2 wisteria 27: {recipe: lower 2 wisteria, seed: 2026, heading: {value: 180, unit: deg}, position: {east: {value: 1607.863, unit: m}, north: {value: 1293, unit: m}, up: {value: 119.081, unit: m}}}
+      lower 2 wisteria 28: {recipe: lower 2 wisteria, seed: 2027, heading: {value: 180, unit: deg}, position: {east: {value: 1606.639, unit: m}, north: {value: 1293, unit: m}, up: {value: 118.343, unit: m}}}
+      lower 2 wisteria 29: {recipe: lower 2 wisteria, seed: 2028, heading: {value: 180, unit: deg}, position: {east: {value: 1605.414, unit: m}, north: {value: 1293, unit: m}, up: {value: 117.605, unit: m}}}
+      lower 2 wisteria 30: {recipe: lower 2 wisteria, seed: 2029, heading: {value: 180, unit: deg}, position: {east: {value: 1604.190, unit: m}, north: {value: 1293, unit: m}, up: {value: 116.867, unit: m}}}
+      lower 2 wisteria 31: {recipe: lower 2 wisteria, seed: 2030, heading: {value: 180, unit: deg}, position: {east: {value: 1602.965, unit: m}, north: {value: 1293, unit: m}, up: {value: 116.130, unit: m}}}
+      lower 2 wisteria 32: {recipe: lower 2 wisteria, seed: 2031, heading: {value: 180, unit: deg}, position: {east: {value: 1601.741, unit: m}, north: {value: 1293, unit: m}, up: {value: 115.392, unit: m}}}
+      lower 2 wisteria 33: {recipe: lower 2 wisteria, seed: 2032, heading: {value: 180, unit: deg}, position: {east: {value: 1600.516, unit: m}, north: {value: 1293, unit: m}, up: {value: 114.654, unit: m}}}
+      lower 2 wisteria 34: {recipe: lower 2 wisteria, seed: 2033, heading: {value: 180, unit: deg}, position: {east: {value: 1599.292, unit: m}, north: {value: 1293, unit: m}, up: {value: 113.916, unit: m}}}
+      lower 2 wisteria 35: {recipe: lower 2 wisteria, seed: 2034, heading: {value: 180, unit: deg}, position: {east: {value: 1598.067, unit: m}, north: {value: 1293, unit: m}, up: {value: 113.179, unit: m}}}
+      lower 2 wisteria 36: {recipe: lower 2 wisteria, seed: 2035, heading: {value: 180, unit: deg}, position: {east: {value: 1596.843, unit: m}, north: {value: 1293, unit: m}, up: {value: 112.441, unit: m}}}
+      lower 2 wisteria 37: {recipe: lower 2 wisteria, seed: 2036, heading: {value: 180, unit: deg}, position: {east: {value: 1595.618, unit: m}, north: {value: 1293, unit: m}, up: {value: 111.703, unit: m}}}
+      lower 2 wisteria 38: {recipe: lower 2 wisteria, seed: 2037, heading: {value: 180, unit: deg}, position: {east: {value: 1594.394, unit: m}, north: {value: 1293, unit: m}, up: {value: 110.965, unit: m}}}
+      lower 2 wisteria 39: {recipe: lower 2 wisteria, seed: 2038, heading: {value: 180, unit: deg}, position: {east: {value: 1593.169, unit: m}, north: {value: 1293, unit: m}, up: {value: 110.228, unit: m}}}
+      lower 2 wisteria 40: {recipe: lower 2 wisteria, seed: 2039, heading: {value: 180, unit: deg}, position: {east: {value: 1591.945, unit: m}, north: {value: 1293, unit: m}, up: {value: 109.490, unit: m}}}
+      lower 2 wisteria 41: {recipe: lower 2 wisteria, seed: 2040, heading: {value: 180, unit: deg}, position: {east: {value: 1590.720, unit: m}, north: {value: 1293, unit: m}, up: {value: 108.752, unit: m}}}
+      lower 2 wisteria 42: {recipe: lower 2 wisteria, seed: 2041, heading: {value: 180, unit: deg}, position: {east: {value: 1589.496, unit: m}, north: {value: 1293, unit: m}, up: {value: 108.014, unit: m}}}
+      lower 2 wisteria 43: {recipe: lower 2 wisteria, seed: 2042, heading: {value: 180, unit: deg}, position: {east: {value: 1588.271, unit: m}, north: {value: 1293, unit: m}, up: {value: 107.277, unit: m}}}
+      lower 2 wisteria 44: {recipe: lower 2 wisteria, seed: 2043, heading: {value: 180, unit: deg}, position: {east: {value: 1587.047, unit: m}, north: {value: 1293, unit: m}, up: {value: 106.539, unit: m}}}
+      lower 2 wisteria 45: {recipe: lower 2 wisteria, seed: 2044, heading: {value: 180, unit: deg}, position: {east: {value: 1585.822, unit: m}, north: {value: 1293, unit: m}, up: {value: 105.801, unit: m}}}
+      lower 2 wisteria 46: {recipe: lower 2 wisteria, seed: 2045, heading: {value: 180, unit: deg}, position: {east: {value: 1584.598, unit: m}, north: {value: 1293, unit: m}, up: {value: 105.063, unit: m}}}
+      lower 2 wisteria 47: {recipe: lower 2 wisteria, seed: 2046, heading: {value: 180, unit: deg}, position: {east: {value: 1583.373, unit: m}, north: {value: 1293, unit: m}, up: {value: 104.326, unit: m}}}
+      lower 2 wisteria 48: {recipe: lower 2 wisteria, seed: 2047, heading: {value: 180, unit: deg}, position: {east: {value: 1582.149, unit: m}, north: {value: 1293, unit: m}, up: {value: 103.588, unit: m}}}
+      lower 2 wisteria 49: {recipe: lower 2 wisteria, seed: 2048, heading: {value: 180, unit: deg}, position: {east: {value: 1580.924, unit: m}, north: {value: 1293, unit: m}, up: {value: 102.850, unit: m}}}
+      lower 3 wisteria 1: {recipe: lower 3 wisteria, seed: 2100, heading: {value: 180, unit: deg}, position: {east: {value: 1579.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 102.213, unit: m}}}
+      lower 3 wisteria 2: {recipe: lower 3 wisteria, seed: 2101, heading: {value: 180, unit: deg}, position: {east: {value: 1577.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 101.575, unit: m}}}
+      lower 3 wisteria 3: {recipe: lower 3 wisteria, seed: 2102, heading: {value: 180, unit: deg}, position: {east: {value: 1574.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 100.938, unit: m}}}
+      lower 3 wisteria 4: {recipe: lower 3 wisteria, seed: 2103, heading: {value: 180, unit: deg}, position: {east: {value: 1572.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 100.300, unit: m}}}
+      lower 3 wisteria 5: {recipe: lower 3 wisteria, seed: 2104, heading: {value: 180, unit: deg}, position: {east: {value: 1569.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 99.662, unit: m}}}
+      lower 3 wisteria 6: {recipe: lower 3 wisteria, seed: 2105, heading: {value: 180, unit: deg}, position: {east: {value: 1567.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 99.025, unit: m}}}
+      lower 3 wisteria 7: {recipe: lower 3 wisteria, seed: 2106, heading: {value: 180, unit: deg}, position: {east: {value: 1564.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 98.388, unit: m}}}
+      lower 3 wisteria 8: {recipe: lower 3 wisteria, seed: 2107, heading: {value: 180, unit: deg}, position: {east: {value: 1562.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 97.750, unit: m}}}
+      lower 3 wisteria 9: {recipe: lower 3 wisteria, seed: 2108, heading: {value: 180, unit: deg}, position: {east: {value: 1559.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 97.113, unit: m}}}
+      lower 3 wisteria 10: {recipe: lower 3 wisteria, seed: 2109, heading: {value: 180, unit: deg}, position: {east: {value: 1557.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 96.475, unit: m}}}
+      lower 3 wisteria 11: {recipe: lower 3 wisteria, seed: 2110, heading: {value: 180, unit: deg}, position: {east: {value: 1554.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 95.838, unit: m}}}
+      lower 3 wisteria 12: {recipe: lower 3 wisteria, seed: 2111, heading: {value: 180, unit: deg}, position: {east: {value: 1552.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 95.200, unit: m}}}
+      lower 3 wisteria 13: {recipe: lower 3 wisteria, seed: 2112, heading: {value: 180, unit: deg}, position: {east: {value: 1549.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 94.562, unit: m}}}
+      lower 3 wisteria 14: {recipe: lower 3 wisteria, seed: 2113, heading: {value: 180, unit: deg}, position: {east: {value: 1547.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 93.925, unit: m}}}
+      lower 3 wisteria 15: {recipe: lower 3 wisteria, seed: 2114, heading: {value: 180, unit: deg}, position: {east: {value: 1544.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 93.287, unit: m}}}
+      lower 3 wisteria 16: {recipe: lower 3 wisteria, seed: 2115, heading: {value: 180, unit: deg}, position: {east: {value: 1542.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 92.650, unit: m}}}
+      lower 3 wisteria 17: {recipe: lower 3 wisteria, seed: 2116, heading: {value: 180, unit: deg}, position: {east: {value: 1539.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 92.013, unit: m}}}
+      lower 3 wisteria 18: {recipe: lower 3 wisteria, seed: 2117, heading: {value: 180, unit: deg}, position: {east: {value: 1537.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 91.375, unit: m}}}
+      lower 3 wisteria 19: {recipe: lower 3 wisteria, seed: 2118, heading: {value: 180, unit: deg}, position: {east: {value: 1534.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 90.737, unit: m}}}
+      lower 3 wisteria 20: {recipe: lower 3 wisteria, seed: 2119, heading: {value: 180, unit: deg}, position: {east: {value: 1532.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 90.100, unit: m}}}
+      lower 3 wisteria 21: {recipe: lower 3 wisteria, seed: 2120, heading: {value: 180, unit: deg}, position: {east: {value: 1529.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 89.463, unit: m}}}
+      lower 3 wisteria 22: {recipe: lower 3 wisteria, seed: 2121, heading: {value: 180, unit: deg}, position: {east: {value: 1527.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 88.825, unit: m}}}
+      lower 3 wisteria 23: {recipe: lower 3 wisteria, seed: 2122, heading: {value: 180, unit: deg}, position: {east: {value: 1524.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 88.188, unit: m}}}
+      lower 3 wisteria 24: {recipe: lower 3 wisteria, seed: 2123, heading: {value: 180, unit: deg}, position: {east: {value: 1522.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 87.550, unit: m}}}
+      lower 3 wisteria 25: {recipe: lower 3 wisteria, seed: 2124, heading: {value: 180, unit: deg}, position: {east: {value: 1519.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 86.912, unit: m}}}
+      lower 3 wisteria 26: {recipe: lower 3 wisteria, seed: 2125, heading: {value: 180, unit: deg}, position: {east: {value: 1517.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 86.275, unit: m}}}
+      lower 3 wisteria 27: {recipe: lower 3 wisteria, seed: 2126, heading: {value: 180, unit: deg}, position: {east: {value: 1514.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 85.638, unit: m}}}
+      lower 3 wisteria 28: {recipe: lower 3 wisteria, seed: 2127, heading: {value: 180, unit: deg}, position: {east: {value: 1512.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 85.000, unit: m}}}
+      lower 3 wisteria 29: {recipe: lower 3 wisteria, seed: 2128, heading: {value: 180, unit: deg}, position: {east: {value: 1509.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 84.362, unit: m}}}
+      lower 3 wisteria 30: {recipe: lower 3 wisteria, seed: 2129, heading: {value: 180, unit: deg}, position: {east: {value: 1507.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 83.725, unit: m}}}
+      lower 3 wisteria 31: {recipe: lower 3 wisteria, seed: 2130, heading: {value: 180, unit: deg}, position: {east: {value: 1504.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 83.088, unit: m}}}
+      lower 3 wisteria 32: {recipe: lower 3 wisteria, seed: 2131, heading: {value: 180, unit: deg}, position: {east: {value: 1502.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 82.450, unit: m}}}
+      lower 4 wisteria 1: {recipe: lower 4 wisteria, seed: 2200, heading: {value: 180, unit: deg}, position: {east: {value: 1499.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 81.944, unit: m}}}
+      lower 4 wisteria 2: {recipe: lower 4 wisteria, seed: 2201, heading: {value: 180, unit: deg}, position: {east: {value: 1497.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 81.438, unit: m}}}
+      lower 4 wisteria 3: {recipe: lower 4 wisteria, seed: 2202, heading: {value: 180, unit: deg}, position: {east: {value: 1494.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 80.931, unit: m}}}
+      lower 4 wisteria 4: {recipe: lower 4 wisteria, seed: 2203, heading: {value: 180, unit: deg}, position: {east: {value: 1492.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 80.425, unit: m}}}
+      lower 4 wisteria 5: {recipe: lower 4 wisteria, seed: 2204, heading: {value: 180, unit: deg}, position: {east: {value: 1489.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 79.919, unit: m}}}
+      lower 4 wisteria 6: {recipe: lower 4 wisteria, seed: 2205, heading: {value: 180, unit: deg}, position: {east: {value: 1487.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 79.413, unit: m}}}
+      lower 4 wisteria 7: {recipe: lower 4 wisteria, seed: 2206, heading: {value: 180, unit: deg}, position: {east: {value: 1484.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 78.906, unit: m}}}
+      lower 4 wisteria 8: {recipe: lower 4 wisteria, seed: 2207, heading: {value: 180, unit: deg}, position: {east: {value: 1482.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 78.400, unit: m}}}
+      lower 4 wisteria 9: {recipe: lower 4 wisteria, seed: 2208, heading: {value: 180, unit: deg}, position: {east: {value: 1479.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 77.894, unit: m}}}
+      lower 4 wisteria 10: {recipe: lower 4 wisteria, seed: 2209, heading: {value: 180, unit: deg}, position: {east: {value: 1477.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 77.388, unit: m}}}
+      lower 4 wisteria 11: {recipe: lower 4 wisteria, seed: 2210, heading: {value: 180, unit: deg}, position: {east: {value: 1474.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 76.881, unit: m}}}
+      lower 4 wisteria 12: {recipe: lower 4 wisteria, seed: 2211, heading: {value: 180, unit: deg}, position: {east: {value: 1472.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 76.375, unit: m}}}
+      lower 4 wisteria 13: {recipe: lower 4 wisteria, seed: 2212, heading: {value: 180, unit: deg}, position: {east: {value: 1469.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 75.869, unit: m}}}
+      lower 4 wisteria 14: {recipe: lower 4 wisteria, seed: 2213, heading: {value: 180, unit: deg}, position: {east: {value: 1467.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 75.362, unit: m}}}
+      lower 4 wisteria 15: {recipe: lower 4 wisteria, seed: 2214, heading: {value: 180, unit: deg}, position: {east: {value: 1464.700, unit: m}, north: {value: 1293, unit: m}, up: {value: 74.856, unit: m}}}
+      lower 4 wisteria 16: {recipe: lower 4 wisteria, seed: 2215, heading: {value: 180, unit: deg}, position: {east: {value: 1462.200, unit: m}, north: {value: 1293, unit: m}, up: {value: 74.350, unit: m}}}
+      # trees line the walk: one each side, 4.5 m off its middle (picked:
+      # the jacaranda's and the willow's crowns reach over the arbor's 1.6),
+      # every 7.5 m along each flight from 3.75 m (the old corridor's
+      # spacing), kept 3.2 m from every flight's middle and 4 m from any
+      # other tree. jacarandas on the dry hillside and the stair; willows
+      # from east 1580 down, where the walk comes onto the low, wet valley
+      # floor the side valley's water runs through
+      walk jacaranda 1: {kind: jacaranda, seed: 501, east: 1672.73, north: 1336.30}
+      walk jacaranda 2: {kind: jacaranda, seed: 502, east: 1680.90, north: 1332.53}
+      walk jacaranda 3: {kind: jacaranda, seed: 503, east: 1675.87, north: 1343.11}
+      walk jacaranda 4: {kind: jacaranda, seed: 504, east: 1679.01, north: 1349.92}
+      walk jacaranda 5: {kind: jacaranda, seed: 505, east: 1689.82, north: 1349.32}
+      walk jacaranda 6: {kind: jacaranda, seed: 506, east: 1693.91, north: 1343.04}
+      walk jacaranda 7: {kind: jacaranda, seed: 507, east: 1686.38, north: 1338.12}
+      walk jacaranda 8: {kind: jacaranda, seed: 508, east: 1698.01, north: 1336.75}
+      walk jacaranda 9: {kind: jacaranda, seed: 509, east: 1690.47, north: 1331.84}
+      walk jacaranda 10: {kind: jacaranda, seed: 510, east: 1704.68, north: 1328.42}
+      walk jacaranda 11: {kind: jacaranda, seed: 511, east: 1707.95, north: 1335.17}
+      walk jacaranda 12: {kind: jacaranda, seed: 512, east: 1703.12, north: 1345.84}
+      walk jacaranda 13: {kind: jacaranda, seed: 513, east: 1711.22, north: 1341.92}
+      walk jacaranda 14: {kind: jacaranda, seed: 514, east: 1706.38, north: 1352.59}
+      walk jacaranda 15: {kind: jacaranda, seed: 515, east: 1714.48, north: 1348.67}
+      walk jacaranda 16: {kind: jacaranda, seed: 516, east: 1709.65, north: 1359.34}
+      walk jacaranda 17: {kind: jacaranda, seed: 517, east: 1719.70, north: 1356.66}
+      walk jacaranda 18: {kind: jacaranda, seed: 518, east: 1723.06, north: 1349.95}
+      walk jacaranda 19: {kind: jacaranda, seed: 519, east: 1726.41, north: 1343.24}
+      walk jacaranda 20: {kind: jacaranda, seed: 520, east: 1718.36, north: 1339.22}
+      walk jacaranda 21: {kind: jacaranda, seed: 521, east: 1721.71, north: 1332.51}
+      walk jacaranda 22: {kind: jacaranda, seed: 522, east: 1734.69, north: 1329.41}
+      walk jacaranda 23: {kind: jacaranda, seed: 523, east: 1729.86, north: 1340.09}
+      walk jacaranda 24: {kind: jacaranda, seed: 524, east: 1737.96, north: 1336.16}
+      walk jacaranda 25: {kind: jacaranda, seed: 525, east: 1733.13, north: 1346.83}
+      walk jacaranda 26: {kind: jacaranda, seed: 526, east: 1741.23, north: 1342.91}
+      walk jacaranda 27: {kind: jacaranda, seed: 527, east: 1736.40, north: 1353.58}
+      walk jacaranda 28: {kind: jacaranda, seed: 528, east: 1744.50, north: 1349.66}
+      walk jacaranda 29: {kind: jacaranda, seed: 529, east: 1739.68, north: 1360.33}
+      walk jacaranda 30: {kind: jacaranda, seed: 530, east: 1750.82, north: 1360.31}
+      walk jacaranda 31: {kind: jacaranda, seed: 531, east: 1754.90, north: 1354.02}
+      walk jacaranda 32: {kind: jacaranda, seed: 532, east: 1751.45, north: 1342.83}
+      walk jacaranda 33: {kind: jacaranda, seed: 533, east: 1658.35, north: 1288.50}
+      walk jacaranda 34: {kind: jacaranda, seed: 534, east: 1650.85, north: 1288.50}
+      walk jacaranda 35: {kind: jacaranda, seed: 535, east: 1650.85, north: 1297.50}
+      walk jacaranda 36: {kind: jacaranda, seed: 536, east: 1643.35, north: 1288.50}
+      walk jacaranda 37: {kind: jacaranda, seed: 537, east: 1643.35, north: 1297.50}
+      walk jacaranda 38: {kind: jacaranda, seed: 538, east: 1635.95, north: 1288.50}
+      walk jacaranda 39: {kind: jacaranda, seed: 539, east: 1635.95, north: 1297.50}
+      walk jacaranda 40: {kind: jacaranda, seed: 540, east: 1628.45, north: 1288.50}
+      walk jacaranda 41: {kind: jacaranda, seed: 541, east: 1628.45, north: 1297.50}
+      walk jacaranda 42: {kind: jacaranda, seed: 542, east: 1620.95, north: 1288.50}
+      walk jacaranda 43: {kind: jacaranda, seed: 543, east: 1620.95, north: 1297.50}
+      walk jacaranda 44: {kind: jacaranda, seed: 544, east: 1613.45, north: 1288.50}
+      walk jacaranda 45: {kind: jacaranda, seed: 545, east: 1613.45, north: 1297.50}
+      walk jacaranda 46: {kind: jacaranda, seed: 546, east: 1605.95, north: 1288.50}
+      walk jacaranda 47: {kind: jacaranda, seed: 547, east: 1605.95, north: 1297.50}
+      walk jacaranda 48: {kind: jacaranda, seed: 548, east: 1598.45, north: 1288.50}
+      walk jacaranda 49: {kind: jacaranda, seed: 549, east: 1598.45, north: 1297.50}
+      walk jacaranda 50: {kind: jacaranda, seed: 550, east: 1590.95, north: 1288.50}
+      walk jacaranda 51: {kind: jacaranda, seed: 551, east: 1590.95, north: 1297.50}
+      walk jacaranda 52: {kind: jacaranda, seed: 552, east: 1583.45, north: 1288.50}
+      walk jacaranda 53: {kind: jacaranda, seed: 553, east: 1583.45, north: 1297.50}
+      walk willow 54: {recipe: willow, seed: 554, complexity: quick, east: 1575.95, north: 1288.50}
+      walk willow 55: {recipe: willow, seed: 555, complexity: quick, east: 1575.95, north: 1297.50}
+      walk willow 56: {recipe: willow, seed: 556, complexity: quick, east: 1568.45, north: 1288.50}
+      walk willow 57: {recipe: willow, seed: 557, complexity: quick, east: 1568.45, north: 1297.50}
+      walk willow 58: {recipe: willow, seed: 558, complexity: quick, east: 1560.95, north: 1288.50}
+      walk willow 59: {recipe: willow, seed: 559, complexity: quick, east: 1560.95, north: 1297.50}
+      walk willow 60: {recipe: willow, seed: 560, complexity: quick, east: 1553.45, north: 1288.50}
+      walk willow 61: {recipe: willow, seed: 561, complexity: quick, east: 1553.45, north: 1297.50}
+      walk willow 62: {recipe: willow, seed: 562, complexity: quick, east: 1545.95, north: 1288.50}
+      walk willow 63: {recipe: willow, seed: 563, complexity: quick, east: 1545.95, north: 1297.50}
+      walk willow 64: {recipe: willow, seed: 564, complexity: quick, east: 1538.45, north: 1288.50}
+      walk willow 65: {recipe: willow, seed: 565, complexity: quick, east: 1538.45, north: 1297.50}
+      walk willow 66: {recipe: willow, seed: 566, complexity: quick, east: 1530.95, north: 1288.50}
+      walk willow 67: {recipe: willow, seed: 567, complexity: quick, east: 1530.95, north: 1297.50}
+      walk willow 68: {recipe: willow, seed: 568, complexity: quick, east: 1523.45, north: 1288.50}
+      walk willow 69: {recipe: willow, seed: 569, complexity: quick, east: 1523.45, north: 1297.50}
+      walk willow 70: {recipe: willow, seed: 570, complexity: quick, east: 1515.95, north: 1288.50}
+      walk willow 71: {recipe: willow, seed: 571, complexity: quick, east: 1515.95, north: 1297.50}
+      walk willow 72: {recipe: willow, seed: 572, complexity: quick, east: 1508.45, north: 1288.50}
+      walk willow 73: {recipe: willow, seed: 573, complexity: quick, east: 1508.45, north: 1297.50}
+      walk willow 74: {recipe: willow, seed: 574, complexity: quick, east: 1500.95, north: 1288.50}
+      walk willow 75: {recipe: willow, seed: 575, complexity: quick, east: 1500.95, north: 1297.50}
+      walk willow 76: {recipe: willow, seed: 576, complexity: quick, east: 1495.95, north: 1288.50}
+      walk willow 77: {recipe: willow, seed: 577, complexity: quick, east: 1495.95, north: 1297.50}
+      walk willow 78: {recipe: willow, seed: 578, complexity: quick, east: 1488.45, north: 1288.50}
+      walk willow 79: {recipe: willow, seed: 579, complexity: quick, east: 1488.45, north: 1297.50}
+      walk willow 80: {recipe: willow, seed: 580, complexity: quick, east: 1480.95, north: 1288.50}
+      walk willow 81: {recipe: willow, seed: 581, complexity: quick, east: 1480.95, north: 1297.50}
+      # the last 15 m of the walk stand open, no willow: the walk's mouth to
+      # the valley floor. with willows there (as every 7.5 m above), the
+      # camera at the sea end stood inside their curtains and metered black
+      # (log-average 2e-05)
+      # marks for the camera across the terraces: in the big field under
+      # the arbor, 3 m inside its north edge between two of the walk's
+      # jacarandas, and 50 m south along it
+      the terraces' near mark: {kind: human-scale-2m, seed: 8, east: 1609.7, north: 1281}
+      the terraces' far mark: {kind: human-scale-2m, seed: 9, east: 1607, north: 1231}
+      # a willow where each flight of terraces lets its water out, on the
+      # wet ground there, a few metres outside the flight's low corner
+      outfall willow 1: {recipe: willow, seed: 601, complexity: quick, east: 1484, north: 1307}
+      outfall willow 2: {recipe: willow, seed: 602, complexity: quick, east: 1581, north: 1306}
+      outfall willow 3: {recipe: willow, seed: 603, complexity: quick, east: 1658, north: 1377}
+      outfall willow 4: {recipe: willow, seed: 604, complexity: quick, east: 1464, north: 1279}
+      outfall willow 5: {recipe: willow, seed: 605, complexity: quick, east: 1581, north: 1279}
+      outfall willow 6: {recipe: willow, seed: 606, complexity: quick, east: 1686, north: 1306}
+      # marks for the hill's cameras: a person on the open valley floor
+      # below the terraces, at the valley floor study's "floor middle", on
+      # the line its four places run down the floor to the cliffs (the
+      # first place, east 1440, north 1200, stood on the valley's south
+      # side and looked uphill); one behind the south end of the fuchsia
+      # hedge under the warehouse, and one at its north end
+      the hill's mark: {kind: human-scale-2m, seed: 10, east: 1250, north: 1150}
+      the hedge's foot: {kind: human-scale-2m, seed: 11, east: 1760.5, north: 1368}
+      the hedge's head: {kind: human-scale-2m, seed: 12, east: 1770, north: 1403}
+    # corn on every tread: a field over each flight, its corners the
+    # flight's outline, sown along each tread's contour; the maize of the
+    # terraces study, its rows and spacing there
+    fields:
+      north corn on the floor: {crop: {species: zea-mays}, corners: [[1492, 1302], [1578, 1302], [1578, 1430], [1492, 1430]], rows: {heading: {value: 0, unit: deg}, spacing: {value: 0.76, unit: m}}, spacing: {value: 0.17, unit: m}, near: {value: 12, unit: m}, far: {value: 40, unit: m}, seed: 3}
+      north corn over the arbor: {crop: {species: zea-mays}, corners: [[1584, 1302], [1656, 1302], [1656, 1430], [1584, 1430]], rows: {heading: {value: 0, unit: deg}, spacing: {value: 0.76, unit: m}}, spacing: {value: 0.17, unit: m}, near: {value: 12, unit: m}, far: {value: 40, unit: m}, seed: 4}
+      north corn over the stair: {crop: {species: zea-mays}, corners: [[1664, 1372], [1755, 1372], [1755, 1440], [1664, 1440]], rows: {heading: {value: 0, unit: deg}, spacing: {value: 0.76, unit: m}}, spacing: {value: 0.17, unit: m}, near: {value: 12, unit: m}, far: {value: 40, unit: m}, seed: 5}
+      south corn on the floor: {crop: {species: zea-mays}, corners: [[1472, 1180], [1578, 1180], [1578, 1284], [1472, 1284]], rows: {heading: {value: 0, unit: deg}, spacing: {value: 0.76, unit: m}}, spacing: {value: 0.17, unit: m}, near: {value: 12, unit: m}, far: {value: 40, unit: m}, seed: 6}
+      south corn under the arbor: {crop: {species: zea-mays}, corners: [[1584, 1180], [1660, 1180], [1660, 1284], [1584, 1284]], rows: {heading: {value: 0, unit: deg}, spacing: {value: 0.76, unit: m}}, spacing: {value: 0.17, unit: m}, near: {value: 12, unit: m}, far: {value: 40, unit: m}, seed: 7}
+      south corn under the stair: {crop: {species: zea-mays}, corners: [[1690, 1180], [1755, 1180], [1755, 1314], [1690, 1314]], rows: {heading: {value: 0, unit: deg}, spacing: {value: 0.76, unit: m}}, spacing: {value: 0.17, unit: m}, near: {value: 12, unit: m}, far: {value: 40, unit: m}, seed: 8}
+    # the two cornfields of the plan, a long one to the north and a large
+    # one to the south, on ground gentle enough to plough. fields-study.yaml
+    # measured the ground every 50 m over east 1250 to 1950 and north 950
+    # to 1650, then every 25 m over the gentle places (heights by `slayer
+    # assess --places`, slopes by central differences): east of 1500, from
+    # the arbor up to the houses and the rise, the ground falls 1 in 1 to 1
+    # in 4; the valley floor west of 1500 and a shelf north of it are
+    # gentler. farmed ground gentler than about 1 in 4 is picked, as a
+    # tractor's working slope, not read. each field's rows run along its
+    # contour, toward 160 degrees: the plane through each field's heights
+    # falls toward 71 (north) and 58 (south), and the south field's
+    # southern half, where it falls most, toward 73. rows 0.76 m apart and
+    # a plant every 0.17 m (about 31,000 an acre) are the corn belt's
+    # thirty-inch rows, recalled, not read.
+      # the valley floor, 68.0 to 78.8 m up, a shallow bowl: its plane falls
+      # 1 in 20, its steepest 25 m about 1 in 4.7. The sea walk crosses
+      # the original outline, so the corn stands in two plots west of
+      # the walk's landing and the terraced fields, about 1.34 ha in all.
+      the south field:
+        crop: {species: zea-mays}
+        corners:
+          - [1376.829, 1244.922]
+          - [1343.65, 1336.07]
+          - [1437.62, 1370.28]
+          - [1455.15, 1322.123]
+          - [1455.15, 1295.01]
+        rows:
+          heading: {value: 160, unit: deg}
+          spacing: {value: 0.76, unit: m}
+        spacing: {value: 0.17, unit: m}
+        seed: 3
+      the south field below the walk:
+        crop: {species: zea-mays}
+        corners:
+          - [1455.15, 1206.387]
+          - [1398.38, 1185.72]
+          - [1378.526, 1240.26]
+          - [1455.15, 1289.263]
+        rows:
+          heading: {value: 160, unit: deg}
+          spacing: {value: 0.76, unit: m}
+        spacing: {value: 0.17, unit: m}
+        seed: 5
+      # the shelf north-west of the arbor, 122.7 to 130.0 m up, ending in
+      # steep ground on every side: its plane falls 1 in 29, its steepest
+      # 25 m within it about 1 in 4.7; 110 m east to west and 40 to 60 m
+      # north to south, 0.6 ha, its middle 275 m north of the arbor's north
+      # end and 200 m west of it
+      the north field:
+        crop: {species: zea-mays}
+        corners:
+          - [1420, 1568]
+          - [1530, 1568]
+          - [1532, 1605]
+          - [1508, 1628]
+          - [1447, 1628]
+          - [1420, 1605]
+        rows:
+          heading: {value: 160, unit: deg}
+          spacing: {value: 0.76, unit: m}
+        spacing: {value: 0.17, unit: m}
+        seed: 4
+    # no clash: the walk is kept clear, 2.25 m each side of its middle
+    # along every flight of the stair, the arbor and the lower walk, for
+    # the walk itself, its arbor, its wisteria, the ferns on the stair's
+    # banks and the two people on the arbor's walk; and each flight of
+    # terraces is kept clear for itself and its corn, so no tree stands
+    # on a tread, a wall or a channel. slayer refuses the set, naming
+    # both, where anything else stands in one (`slayer assess`).
+    clear:
+      the walk, the arbor:
+        outline: [[1674.07, 1322.92], [1666.31, 1293.94], [1661.96, 1295.10], [1669.73, 1324.08]]
+        for: [the hillside stair, the arrival court, the arbor, the wisteria, the lower walk, the walk's arbor, bank fern, the arbor's foot, the arbor's middle, stair 1 wisteria, stair 2 wisteria, stair 3 wisteria, stair 4 wisteria, stair 5 wisteria, stair 6 wisteria, stair 7 wisteria, stair 8 wisteria, lower 1 wisteria, lower 2 wisteria, lower 3 wisteria, lower 4 wisteria]
+      the walk, stair 1:
+        outline: [[1670.06, 1325.14], [1681.96, 1350.94], [1686.04, 1349.06], [1674.14, 1323.26]]
+        for: [the hillside stair, the arrival court, the arbor, the wisteria, the lower walk, the walk's arbor, bank fern, the arbor's foot, the arbor's middle, stair 1 wisteria, stair 2 wisteria, stair 3 wisteria, stair 4 wisteria, stair 5 wisteria, stair 6 wisteria, stair 7 wisteria, stair 8 wisteria, lower 1 wisteria, lower 2 wisteria, lower 3 wisteria, lower 4 wisteria]
+      the walk, stair 2:
+        outline: [[1685.88, 1351.23], [1700.88, 1328.23], [1697.12, 1325.77], [1682.12, 1348.77]]
+        for: [the hillside stair, the arrival court, the arbor, the wisteria, the lower walk, the walk's arbor, bank fern, the arbor's foot, the arbor's middle, stair 1 wisteria, stair 2 wisteria, stair 3 wisteria, stair 4 wisteria, stair 5 wisteria, stair 6 wisteria, stair 7 wisteria, stair 8 wisteria, lower 1 wisteria, lower 2 wisteria, lower 3 wisteria, lower 4 wisteria]
+      the walk, stair 3:
+        outline: [[1696.97, 1327.98], [1711.97, 1358.98], [1716.03, 1357.02], [1701.03, 1326.02]]
+        for: [the hillside stair, the arrival court, the arbor, the wisteria, the lower walk, the walk's arbor, bank fern, the arbor's foot, the arbor's middle, stair 1 wisteria, stair 2 wisteria, stair 3 wisteria, stair 4 wisteria, stair 5 wisteria, stair 6 wisteria, stair 7 wisteria, stair 8 wisteria, lower 1 wisteria, lower 2 wisteria, lower 3 wisteria, lower 4 wisteria]
+      the walk, stair 4:
+        outline: [[1716.01, 1359.01], [1731.01, 1329.01], [1726.99, 1326.99], [1711.99, 1356.99]]
+        for: [the hillside stair, the arrival court, the arbor, the wisteria, the lower walk, the walk's arbor, bank fern, the arbor's foot, the arbor's middle, stair 1 wisteria, stair 2 wisteria, stair 3 wisteria, stair 4 wisteria, stair 5 wisteria, stair 6 wisteria, stair 7 wisteria, stair 8 wisteria, lower 1 wisteria, lower 2 wisteria, lower 3 wisteria, lower 4 wisteria]
+      the walk, stair 5:
+        outline: [[1726.98, 1328.98], [1742.98, 1361.98], [1747.02, 1360.02], [1731.02, 1327.02]]
+        for: [the hillside stair, the arrival court, the arbor, the wisteria, the lower walk, the walk's arbor, bank fern, the arbor's foot, the arbor's middle, stair 1 wisteria, stair 2 wisteria, stair 3 wisteria, stair 4 wisteria, stair 5 wisteria, stair 6 wisteria, stair 7 wisteria, stair 8 wisteria, lower 1 wisteria, lower 2 wisteria, lower 3 wisteria, lower 4 wisteria]
+      the walk, stair 6:
+        outline: [[1746.89, 1362.23], [1759.89, 1342.23], [1756.11, 1339.77], [1743.11, 1359.77]]
+        for: [the hillside stair, the arrival court, the arbor, the wisteria, the lower walk, the walk's arbor, bank fern, the arbor's foot, the arbor's middle, stair 1 wisteria, stair 2 wisteria, stair 3 wisteria, stair 4 wisteria, stair 5 wisteria, stair 6 wisteria, stair 7 wisteria, stair 8 wisteria, lower 1 wisteria, lower 2 wisteria, lower 3 wisteria, lower 4 wisteria]
+      the walk, stair 7:
+        outline: [[1756.29, 1342.46], [1768.29, 1356.46], [1771.71, 1353.54], [1759.71, 1339.54]]
+        for: [the hillside stair, the arrival court, the arbor, the wisteria, the lower walk, the walk's arbor, bank fern, the arbor's foot, the arbor's middle, stair 1 wisteria, stair 2 wisteria, stair 3 wisteria, stair 4 wisteria, stair 5 wisteria, stair 6 wisteria, stair 7 wisteria, stair 8 wisteria, lower 1 wisteria, lower 2 wisteria, lower 3 wisteria, lower 4 wisteria]
+      the walk, stair 8:
+        outline: [[1770.37, 1357.22], [1775.49, 1356.37], [1774.75, 1351.93], [1769.63, 1352.78]]
+        for: [the hillside stair, the arrival court, the arbor, the wisteria, the lower walk, the walk's arbor, bank fern, the arbor's foot, the arbor's middle, stair 1 wisteria, stair 2 wisteria, stair 3 wisteria, stair 4 wisteria, stair 5 wisteria, stair 6 wisteria, stair 7 wisteria, stair 8 wisteria, lower 1 wisteria, lower 2 wisteria, lower 3 wisteria, lower 4 wisteria]
+      the walk, lower 1:
+        outline: [[1663.70, 1290.75], [1639.70, 1290.75], [1639.70, 1295.25], [1663.70, 1295.25]]
+        for: [the hillside stair, the arrival court, the arbor, the wisteria, the lower walk, the walk's arbor, bank fern, the arbor's foot, the arbor's middle, stair 1 wisteria, stair 2 wisteria, stair 3 wisteria, stair 4 wisteria, stair 5 wisteria, stair 6 wisteria, stair 7 wisteria, stair 8 wisteria, lower 1 wisteria, lower 2 wisteria, lower 3 wisteria, lower 4 wisteria]
+      the walk, lower 2:
+        outline: [[1639.70, 1290.75], [1579.70, 1290.75], [1579.70, 1295.25], [1639.70, 1295.25]]
+        for: [the hillside stair, the arrival court, the arbor, the wisteria, the lower walk, the walk's arbor, bank fern, the arbor's foot, the arbor's middle, stair 1 wisteria, stair 2 wisteria, stair 3 wisteria, stair 4 wisteria, stair 5 wisteria, stair 6 wisteria, stair 7 wisteria, stair 8 wisteria, lower 1 wisteria, lower 2 wisteria, lower 3 wisteria, lower 4 wisteria]
+      the walk, lower 3:
+        outline: [[1579.70, 1290.75], [1499.70, 1290.75], [1499.70, 1295.25], [1579.70, 1295.25]]
+        for: [the hillside stair, the arrival court, the arbor, the wisteria, the lower walk, the walk's arbor, bank fern, the arbor's foot, the arbor's middle, stair 1 wisteria, stair 2 wisteria, stair 3 wisteria, stair 4 wisteria, stair 5 wisteria, stair 6 wisteria, stair 7 wisteria, stair 8 wisteria, lower 1 wisteria, lower 2 wisteria, lower 3 wisteria, lower 4 wisteria]
+      the walk, lower 4:
+        outline: [[1499.70, 1290.75], [1456.50, 1290.75], [1456.50, 1295.25], [1499.70, 1295.25]]
+        for: [the hillside stair, the arrival court, the arbor, the wisteria, the lower walk, the walk's arbor, bank fern, the arbor's foot, the arbor's middle, stair 1 wisteria, stair 2 wisteria, stair 3 wisteria, stair 4 wisteria, stair 5 wisteria, stair 6 wisteria, stair 7 wisteria, stair 8 wisteria, lower 1 wisteria, lower 2 wisteria, lower 3 wisteria, lower 4 wisteria]
+      the walk to the sea:
+        outline: [[1457.71, 1291.10], [915.82, 944.55], [913.39, 948.34], [1455.29, 1294.90]]
+        for: [the walk to the sea, sea walk]
+      north terraces on the floor:
+        outline: [[1492, 1302], [1578, 1302], [1578, 1430], [1492, 1430]]
+        for: [north terraces on the floor, north corn on the floor]
+      north terraces over the arbor:
+        outline: [[1584, 1302], [1656, 1302], [1656, 1430], [1584, 1430]]
+        for: [north terraces over the arbor, north corn over the arbor]
+      north terraces over the stair:
+        outline: [[1664, 1372], [1755, 1372], [1755, 1440], [1664, 1440]]
+        for: [north terraces over the stair, north corn over the stair]
+      south terraces on the floor:
+        outline: [[1472, 1180], [1578, 1180], [1578, 1284], [1472, 1284]]
+        for: [south terraces on the floor, south corn on the floor]
+      south terraces under the arbor:
+        outline: [[1584, 1180], [1660, 1180], [1660, 1284], [1584, 1284]]
+        for: [south terraces under the arbor, south corn under the arbor, the terraces' near mark, the terraces' far mark]
+      south terraces under the stair:
+        outline: [[1690, 1180], [1755, 1180], [1755, 1314], [1690, 1314]]
+        for: [south terraces under the stair, south corn under the stair]
+  film:
+    width: 1080
+    height: 960
+    rays: 2
+    wide: 55
+  cameras:
+    # the luminarias along the walk, drawn at dusk (yaz.yaml's
+    # luminarias views say the moment)
+    luminarias-up-the-walk:
+      # 40 m over the landing at the walk's end on the edge over the sea
+      # (east 915.95, north 947.31, its top 56.3 m), so the rise 90 m up
+      # the walk (79 m) does not hide the rest: looking back up the walk,
+      # 237.4 degrees reversed, toward its foot and the court beyond
+      title: "up the walk from the edge over the sea, the lights receding over the valley floor and up the hill toward the distillery"
+      wide: 60
+      location: {at: [915.95, -1452.69, 96.3]}
+      orientation: {look_at: [1456.5, -1107.0, 75.35]}
+    luminarias-down-the-stair:
+      # 13 m over the arrival court's east side, as from an upper window
+      # of the tasting room, looking down west across the hillside stair,
+      # its flights under the arbor and the wisteria, to the arbor below
+      title: "down the hillside stair from over the court, the lights along every flight"
+      wide: 60
+      location: {at: [1786.0, -1046.0, 232.0]}
+      orientation: {look_at: [1722.0, -1070.0, 180.0]}
+    luminarias-close:
+      # on the walk to the sea, 95 m from its foot on the long level
+      # treads at 79.4 m: 0.95 m over the tread, a little off the middle,
+      # looking along the north edge at its luminarias 3 to 4 m off
+      title: "close on three luminarias at the north edge of the walk to the sea"
+      wide: 40
+      location: {at: [1377.467, -1157.90, 80.35]}
+      orientation: {look_at: [1373.747, -1158.581, 79.52]}
+    luminarias-plan:
+      # straight down over the whole walk, from its end over the sea (east
+      # 915) to the court (east 1786), north up and the sea south-west
+      title: "straight down over the walk at dusk, the line of lights from the water to the court"
+      wide: 55
+      location: {at: [1350, -1245, 900]}
+      orientation: {look_at: [1350, -1244, 0]}
+    # the site laid out as the sketch draws it, at the set's own moment
+    up-the-walk:
+      # on the landing at the lower walk's foot (east 1459, its top 75.35 m),
+      # under the end of the arbor's roof, eye height, looking east up the
+      # walk; a first place 3 m up the last flight, among the willows,
+      # metered black (log-average 1.2e-05)
+      title: "up the walk from its sea end, at eye height under the arbor, the wisteria, the willows and the terraces either side climbing to the stair"
+      wide: 60
+      location: {at: [1459.0, -1107.0, 77.0]}
+      orientation: {look_at: [1560, -1107.0, 100]}
+    down-the-walk:
+      # in the middle of the arrival court (218.3 m), eye height, looking
+      # west-south-west over the head of the stair, down the stair, the
+      # arbor and the lower walk to the valley floor and the sea; a first
+      # place at the stair's head, under its roof, metered 0.0016
+      title: "down the walk from the buildings toward the sea: the covered stair, the arbor and the lower walk, the terraces either side"
+      wide: 70
+      location: {at: [1781.0, -1043.5, 219.95]}
+      orientation: {look_at: [1300, -1150, 40]}
+    across-the-terraces:
+      # just off the walk, 3 m into the big field under the arbor between
+      # two of the walk's jacarandas, eye height over its ground, looking
+      # south along its treads. first places on the walk itself, among the
+      # willows at east 1530 and under the jacarandas at 1610, stood inside
+      # the trees' crowns and metered black (3.3e-05 and 3.5e-04)
+      title: "across the terraces from the walk: the corn on the treads and a channel at the foot of a wall, near"
+      wide: 60
+      location:
+        loc_relative:
+          object: the terraces' near mark
+          standoff_x: 0.5
+          standoff_y: 0
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: the terraces' far mark, alpha: -4}
+    the-hill-to-the-cliff:
+      # a metre in front of the hill's mark toward the stack, eye height,
+      # looking down the valley floor to the cliffs and the sea
+      title: "eye height on the open hill below the terraces, down the slope over the grasses and the heath to the cliff's edge and the sea"
+      wide: 60
+      location: {loc_relative: {object: the hill's mark, standoff_x: -0.84, standoff_y: -0.55, standoff_z: 1.65, standoff_over: ground}}
+      orientation: {point_to: the stack's heart, alpha: -4}
+    along-the-hedge:
+      # 2 m north of the hedge's foot mark, beside the hedge's south end,
+      # eye height, looking north along it to its head
+      title: "eye height under the warehouse's face, north along the fuchsia hedge at its foot"
+      wide: 60
+      location: {loc_relative: {object: the hedge's foot, standoff_x: 0.5, standoff_y: 2.0, standoff_z: 1.65, standoff_over: ground}}
+      orientation: {point_to: the hedge's head, alpha: 0}
+    plan-of-the-site:
+      title: "straight down over the whole site, north up and the sea west, framed as the sketch (read flipped left to right)"
+      wide: 50
+      location: {at: [1625, -1095, 600]}
+      orientation: {look_at: [1625, -1094, 0]}
+    valley-arrival:
+      title: "From the valley floor toward the trees, covered walk and distillery"
+      wide: 57
+      location:
+        loc_relative: {object: lower bank lookout, standoff_x: -8, standoff_y: -6, standoff_z: 1.65, standoff_over: ground}
+      orientation: {point_to: the arbor's middle, alpha: -5}
+    the-estate-from-the-valley:
+      title: "Above the lower valley, looking towards the covered walk, corn terraces and stillhouse"
+      wide: 66
+      location: {at: [1368, -1264, 190]}
+      orientation: {look_at: [1630, -1070, 152]}
+    spring-arbor-from-the-slope:
+      title: "Across the slope to the arbor, with room around the spring canopy"
+      wide: 55
+      location: {at: [1619, -1105, 156]}
+      orientation: {look_at: [1672, -1088, 153.5]}
+    plan-of-the-entrance:
+      title: "North up over the arbor, hillside stair and distillery court"
+      wide: 60
+      location: {at: [1728, -1048, 391]}
+      orientation: {look_at: [1728, -1047.95, 140]}
+    the-hillside-entrance:
+      title: "Across the planted stair from the arbor to the distillery"
+      wide: 60
+      location: {at: [1616, -1048, 206]}
+      orientation: {look_at: [1735, -1048, 188]}
+    the-arrival-court:
+      title: "From the stair towards the tasting room between the two original buildings"
+      wide: 76
+      location: {at: [1775.6, -1041.7, 220.05]}
+      orientation: {look_at: [1793.4, -1040.8, 223.3]}
+    the-warehouse-yard:
+      title: "From the stair's upper flight towards the loading canopy and cooperage"
+      wide: 56
+      location: {at: [1761, -1037, 220.5]}
+      orientation: {look_at: [1781.6, -1013.8, 220.6]}
+    plan:
+      title: "straight down from 1400 m over the valley, north up: where everything stands"
+      wide: 50
+      location: {at: [1100, -1250, 1400]}
+      orientation: {look_at: [1100, -1249, 0]}
+    on-the-water:
+      title: "from the sea south-west of the rocks, low, looking north-east at the stack and the spire with the cliffs behind"
+      location: {at: [384, -1925, 40]}
+      orientation: {look_at: [706, -1765, 40]}
+    the-arbor:
+      title: "on the terrace near the arbor's north end, at eye height, the posts on the downhill side framing the valley mouth and the arched stack in the sea"
+      wide: 60
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: -1.16
+          standoff_y: -4.35
+          standoff_z: 2.45
+      orientation: {point_to: the stack's heart, alpha: -3}
+    the-arbor-from-outside:
+      title: "from the slope behind the arbor's north end and above it, along the walk and its terrace, the valley and the sea beyond"
+      wide: 55
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: 10.5
+          standoff_y: 15.8
+          standoff_z: 9
+      orientation: {point_to: the arbor's middle, alpha: -14}
+    the-arbor-from-the-side:
+      title: "a working view: 25 m below the middle of the walk, eye height on the slope, up at the terrace's wall and the arbor on it"
+      wide: 70
+      location:
+        loc_relative:
+          object: the arbor's middle
+          standoff_x: -24.15
+          standoff_y: 6.47
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: the arbor's middle, alpha: 3}
+    the-wisteria:
+      title: "on the terrace under the wisteria, looking down the walk and up at the racemes hanging from the arbor"
+      wide: 50
+      location:
+        loc_relative:
+          object: the wisteria
+          standoff_x: -2.13
+          standoff_y: -7.97
+          standoff_z: 1.65
+      orientation: {point_to: the arbor's middle, alpha: 25}
+    the-jacaranda:
+      # under the closed canopy the walk sees only the canopy, so this
+      # stands 3 m beyond the arbor's north end and looks along its uphill
+      # side at the middle jacaranda
+      title: "from beyond the arbor's north end, at eye height, along its uphill side to the middle jacaranda, its crown against the sky"
+      wide: 60
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: 1.0
+          standoff_y: 1.5
+          standoff_z: 1.65
+      orientation: {point_to: jacaranda 2, alpha: 20}
+    the-stones:
+      title: "a working view: eye height on the slope 18 m east of the arbor's north end, toward the houses up the scarp, at stones lying in the grass and the scree under the face"
+      wide: 60
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: 18
+          standoff_y: 6
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: between the houses, alpha: 5}
+    the-valley:
+      title: "from the north slope above the place, 60 m up the hill, looking south-west down the valley over the arbor to the sea and the rocks"
+      location: {at: [1560, -1050, 220]}
+      orientation: {look_at: [900, -1300, 40]}
+    the-buildings:
+      title: "from the arbor's north end, at eye height, east up the scarp at the stillhouse (right) and the warehouse (left) on their terraces"
+      wide: 60
+      location:
+        loc_relative:
+          object: the arbor's foot
+          standoff_x: 1
+          standoff_y: 0
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: between the houses, alpha: 30}
+    plan-of-the-houses:
+      title: "straight down from about 300 m over the arbor and the two houses, north up: where they stand (the plan's own frame stops west of them)"
+      wide: 50
+      location: {at: [1725, -1060, 520]}
+      orientation: {look_at: [1725, -1059, 0]}
+    # the three in the stillhouse are drawn on 23 September at 15:30
+    # (yaz.yaml's views, and stillhouse-hall-study.yaml); each is given in
+    # the house's frame (see the stills), turned to the world as they are,
+    # a camera's north 2400 m less
+    barrel-store:
+      title: "Along the cask racks under the catwalk, with the base of the copper stills across the aisle"
+      wide: 73
+      location: {at: [1778.493, -1053.982, 220.170]}
+      orientation: {look_at: [1778.429, -1059.817, 219.820]}
+    cask-head-detail:
+      title: "Coopered oak, the chime and the iron bands of a cask at hand height"
+      wide: 60
+      location: {at: [1777.366, -1058.863, 220.040]}
+      orientation: {look_at: [1778.461, -1059.988, 219.580]}
+    the-working-hall:
+      title: "From the north door, with the copper stills and barrel store across the working aisle"
+      wide: 82
+      location: {at: [1778.674, -1052.443, 220.220]}
+      orientation: {look_at: [1775.339, -1061.823, 220.390]}
+    the-hall:
+      title: "from the catwalk at the stillhouse's north end, eye height, down the length of the hall across the four stills toward the glazed south gable"
+      wide: 80
+      # the eye at x 8.5, y 17.8, 5.173 m up (the deck's top 3.523 and
+      # 1.65 m); looking at x 1.5, y 8.0, 1.2 m up
+      location: {at: [1780.517, -1052.550, 223.673]}
+      orientation: {look_at: [1771.492, -1060.524, 219.7]}
+    the-stills-close:
+      title: "at eye height between the middle two stills, the south pair's spirit still large in frame, a west window behind it"
+      wide: 60
+      # the eye at x 3.7, y 9.3, 1.673 m up; looking at the spirit still's
+      # pot, x 2.1, y 7.2, 1.9 m up
+      location: {at: [1773.928, -1059.753, 220.173]}
+      orientation: {look_at: [1771.897, -1061.439, 220.4]}
+    the-hall-from-the-door:
+      title: "inside the north door, eye height, the whole room: the stills along the west windows, the catwalk on the east wall, the south gable at the end"
+      wide: 80
+      # the eye at x 6.2, y 17.5, 1.673 m up, inside the door's east jamb
+      # and east of the north spirit still's condenser, which stands in
+      # the middle of the view from the door's middle; looking at x 4.5,
+      # y 1.0, 2.5 m up
+      location: {at: [1778.209, -1052.325, 220.173]}
+      orientation: {look_at: [1772.841, -1068.020, 221.0]}
+    in-the-stillhouse:
+      title: "inside the stillhouse, eye height, 2.7 m east of its middle, looking west at the windows of its west wall"
+      wide: 75
+      # the house's middle turned 13 degrees: the eye 2.7 m toward 103
+      # degrees from it and 1.65 m over the floor (218.5 m), looking at the
+      # wall's inside face 4.2 m toward 283 degrees, 4.5 m over the floor
+      location: {at: [1777.63, -1060.61, 220.15]}
+      orientation: {look_at: [1770.91, -1059.06, 223.0]}
+    # the fields' cameras. plan-of-the-houses stops at east 1483, so the
+    # fields have a plan of their own
+    plan-of-the-fields:
+      title: "straight down from about 620 m over the two fields, north up: the north field on its shelf, the south field on the valley floor, the arbor at the right edge"
+      wide: 50
+      location: {at: [1440, -995, 720]}
+      orientation: {look_at: [1440, -994, 0]}
+    # the plan's second grid: from the rise behind the buildings, east 1845,
+    # north 1290, about 60 m above them and south of their line so the
+    # stillhouse does not stand between the eye and the arbor; eye height,
+    # facing 260 degrees and 12 down: the arbor's terrace below, the south
+    # field on the valley floor beyond it, the sea and the rocks
+    over-the-fields:
+      title: "from the rise behind the buildings, eye height, west down over the arbor and the south field on the valley floor to the sea and the rocks"
+      wide: 60
+      location:
+        loc_relative:
+          object: between the houses
+          standoff_x: 68.6
+          standoff_y: -71.5
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: the valley floor, alpha: -12}
+    # 6.7 m behind the person at the south field's north end, uphill of
+    # them, looking past them down the rows toward 153 degrees
+    the-field-edge:
+      title: "at the south field's north end, eye height, past a person down the rows of ripe corn, the valley floor and hills beyond"
+      wide: 60
+      location:
+        loc_relative:
+          object: the south field's foot
+          standoff_x: -3.0
+          standoff_y: 6.0
+          standoff_z: 1.65
+          standoff_over: ground
+      orientation: {point_to: the south field's foot, alpha: -4}

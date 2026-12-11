@@ -1,0 +1,7 @@
+$schema: https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {set: honopu.yaml}
+renderer: cpu
+camera: {name: valley-telephoto}
+film: {width: 1000, height: 667, rays: 1}
+outputs:
+  picture: ../out/honopu-optics/valley-telephoto.png

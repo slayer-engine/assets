@@ -1,0 +1,1 @@
+sets-retail-close-dive . :: sh tools/assess.sh sets/retail-close-dive.yaml

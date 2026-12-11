@@ -1,0 +1,1 @@
+models-buildings-yurt-study . :: sh tools/assess.sh models/buildings/yurt-study.yaml

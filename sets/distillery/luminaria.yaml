@@ -1,0 +1,56 @@
+# Metres. One luminaria: a paper bag with its top folded down, weighted
+# with sand, a candle standing in the sand. Its origin is the middle of
+# its foot; y up; its long side along x, so a line of them along a walk
+# runs along x; its short side across, along z.
+#
+# The bag is a brown kraft bag 0.15 by 0.09 m across and 0.25 m tall,
+# its top 0.05 m folded down outside, so it stands 0.20 m (picked, a
+# lunch bag's size, as luminarias are made of). Its walls are paper a
+# millimetre thick (picked: thicker than a bag's tenth of a millimetre,
+# so the mesh holds it; the light through it is the finish's share, not
+# its thickness). The fold hangs from the top edge, each side swung out
+# by its own draw, up to 12 degrees (picked), as a fold sits on a bag.
+# Sand 0.04 m deep (picked, "a few centimetres"), dry sand, the gadget
+# finish's. A votive candle of paraffin, 0.04 m across and 0.05 m tall
+# (picked, a votive's), standing in the sand; its flame a teardrop 1 cm
+# across and 2.5 cm tall (picked, a candle's flame by eye), 2 mm over
+# the wick's foot, a lamp of one candela at 1850 K: a paraffin candle's
+# flame is about one candela (the candela was defined from a standard
+# candle's, recalled) and burns about 1800 to 1900 K (recalled).
+#
+# The paper is the kraft-paper finish: it reflects a tan and lets a
+# share of each colour through diffusely, so the bag glows with the
+# candle's light through it and not by any light of its own.
+version: gadget-library/v1
+templates:
+  luminaria:
+    - {id: sand, at: [0, 0.02, 0], solid: {kind: box, finish: sand, size: [0.146, 0.04, 0.086]}}
+    - {id: front, at: [0, 0.1, 0.0445], solid: {kind: box, finish: kraft-paper, size: [0.15, 0.2, 0.001]}}
+    - {id: back, at: [0, 0.1, -0.0445], solid: {kind: box, finish: kraft-paper, size: [0.15, 0.2, 0.001]}}
+    - {id: east, at: [0.0745, 0.1, 0], solid: {kind: box, finish: kraft-paper, size: [0.001, 0.2, 0.088]}}
+    - {id: west, at: [-0.0745, 0.1, 0], solid: {kind: box, finish: kraft-paper, size: [0.001, 0.2, 0.088]}}
+    - id: fold-front
+      at: [0, 0.2, 0.0455]
+      vary: {seed: 41, swing-deg: 12}
+      parts:
+        - {id: fold, at: [0, -0.025, 0], solid: {kind: box, finish: kraft-paper, size: [0.152, 0.05, 0.001]}}
+    - id: fold-back
+      at: [0, 0.2, -0.0455]
+      rotate-deg: [0, 180, 0]
+      vary: {seed: 42, swing-deg: 12}
+      parts:
+        - {id: fold, at: [0, -0.025, 0], solid: {kind: box, finish: kraft-paper, size: [0.152, 0.05, 0.001]}}
+    - id: fold-east
+      at: [0.0755, 0.2, 0]
+      rotate-deg: [0, 90, 0]
+      vary: {seed: 43, swing-deg: 12}
+      parts:
+        - {id: fold, at: [0, -0.025, 0], solid: {kind: box, finish: kraft-paper, size: [0.09, 0.05, 0.001]}}
+    - id: fold-west
+      at: [-0.0755, 0.2, 0]
+      rotate-deg: [0, -90, 0]
+      vary: {seed: 44, swing-deg: 12}
+      parts:
+        - {id: fold, at: [0, -0.025, 0], solid: {kind: box, finish: kraft-paper, size: [0.09, 0.05, 0.001]}}
+    - {id: candle, at: [0, 0.065, 0], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: wax, radius: 0.02, length: 0.05}}
+    - {id: flame, at: [0, 0.092, 0], rotate-deg: [-90, 0, 0], lamp: {kelvin: 1850, candela: 1}, solid: {kind: bulb, finish: wax, radius: 0.005, length: 0.025}}

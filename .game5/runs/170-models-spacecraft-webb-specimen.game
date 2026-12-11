@@ -1,0 +1,1 @@
+models-spacecraft-webb-specimen . :: sh tools/assess.sh models/spacecraft/webb-specimen.yaml

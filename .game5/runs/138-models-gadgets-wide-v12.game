@@ -1,0 +1,1 @@
+models-gadgets-wide-v12 . :: sh tools/assess.sh models/gadgets/wide-v12.yaml

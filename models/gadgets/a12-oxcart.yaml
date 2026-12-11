@@ -1,0 +1,58 @@
+# A-12 OXCART exterior study in the spirit of the restored museum examples.
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: A-12 OXCART
+  setting: space
+  light: none
+  seed: 5
+  film: {width: 1200, height: 750, rays: 2, wide: 40, exposure: 1.15}
+  cameras:
+    flight:
+      title: A-12 OXCART three-quarter view
+      location: {at: [-31, 34, 19]}
+      orientation: {look_at: [0, 0.8, 0]}
+    plan:
+      title: Continuous chines and the thin delta wing
+      location: {at: [-24, 11, 44]}
+      orientation: {look_at: [0, 0.8, 0.05]}
+    nose:
+      title: Single cockpit and twin inlet spikes
+      location: {at: [13, 33.5, 8.8]}
+      orientation: {look_at: [0, 3.9, 0.23]}
+    afterburners:
+      title: Twin J58 plumes
+      location: {at: [118, -41, 11.8]}
+      orientation: {look_at: [100, -10.5, 0.63]}
+    cutaway:
+      title: The installed J58 with starboard cowling lifted
+      location: {at: [-79, -28, 16]}
+      orientation: {look_at: [-97, -8.5, 0.25]}
+  recipes:
+    airframe: {jet-display: {kind: a12-oxcart}}
+    lit: {jet-display: {kind: a12-oxcart, afterburner: true}}
+    open: {jet-display: {kind: a12-oxcart, component: cutaway}}
+  set:
+    things:
+      aircraft: {recipe: airframe, seed: 5, complexity: demo, east: 0, north: 0}
+      afterburning: {recipe: lit, seed: 5, complexity: demo, east: 100, north: 0}
+      cutaway: {recipe: open, seed: 5, complexity: demo, east: -100, north: 0}
+  world:
+    unit: 1
+    suns:
+      warm-key:
+        toward: [-0.85, 1.6, 1.50]
+        colour: {srgb_linear: [2.20, 1.87, 1.57]}
+        source: eye
+      cool-fill:
+        toward: [1.4, 0.5, 0.85]
+        colour: {srgb_linear: [0.72, 1.01, 1.4]}
+        source: eye
+      rim:
+        toward: [0.25, -2.0, 1.30]
+        colour: {srgb_linear: [1.12, 1.22, 1.46]}
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.104, 0.140, 0.210]}
+      zenith: {srgb_linear: [0.046, 0.067, 0.114]}
+      ground: {srgb_linear: [0.104, 0.140, 0.210]}
+      source: eye

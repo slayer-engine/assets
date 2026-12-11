@@ -1,0 +1,5 @@
+sources:
+  - key: ridge
+    from: https://example.invalid/ridge.tif
+    licence: synthetic Slayer fixture
+    sha256: a56b231966ee0528a240c051a7e2580f30d424c97fa1da6655efd5444f478cda

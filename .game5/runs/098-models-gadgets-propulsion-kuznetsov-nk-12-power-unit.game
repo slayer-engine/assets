@@ -1,0 +1,1 @@
+models-gadgets-propulsion-kuznetsov-nk-12-power-unit . :: sh tools/assess.sh models/gadgets/propulsion/kuznetsov-nk-12-power-unit.yaml

@@ -1,0 +1,119 @@
+version: 1
+name: tern-utility-twin
+paint: [0.8,0.83,0.78]
+trim: [0.16,0.37,0.43]
+mounts:
+  installation/port: {at: [-3.2,2.66,-1.99]}
+  installation/starboard: {at: [3.2,2.66,-1.99]}
+  propulsion/port: {"at":[-3.2,2.66,-3.19]}
+  propulsion/starboard: {"at":[3.2,2.66,-3.19]}
+power-units:
+  - {kind: pwc-pt6a-68, count: 2}
+bays:
+  - {name: port, host-mount: installation/port, guest: pwc-pt6a-68, guest-mount: mount, min: [-0.57,-0.57,-1.14], max: [0.57,0.57,1.14], wall: 0.035, clearance: 0.012, display-scale: 0.63, omit: ["propeller","fixture"]}
+  - {name: starboard, host-mount: installation/starboard, guest: pwc-pt6a-68, guest-mount: mount, min: [-0.57,-0.57,-1.14], max: [0.57,0.57,1.14], wall: 0.035, clearance: 0.012, display-scale: 0.63, omit: ["propeller","fixture"]}
+parts:
+  - name: airframe/cabin
+    shape: body
+    panels: {along: 2, around: 12}
+    sections:
+      - [-6,0.3,1.51,1.76]
+      - [-5.3,0.76,1.03,2.19]
+      - [-4.4,1.1,0.83,2.64]
+      - [1.93,1.14,0.69,2.82]
+      - [3.8,0.79,1.08,2.62]
+      - [5.73,0.24,1.73,2.43]
+  - name: airframe/glazing
+    shape: body
+    finish: glass
+    count: 8
+    sections:
+      - [-5.36,0.41,1.87,2.04]
+      - [-4.9,0.84,1.95,2.61]
+      - [-3.1,1.03,1.96,2.88]
+      - [-2.7,0.98,2.05,2.7]
+  - name: surfaces/high-wing
+    shape: foil
+    panels: {along: 2, around: 8}
+    mirror: true
+    sections:
+      - [0.07,2.73,-2.3,3.01,0.35]
+      - [3.32,2.76,-1.93,2.55,0.29]
+      - [8.91,3.18,-1.41,1.49,0.15]
+  - name: surfaces/tailplanes
+    shape: foil
+    panels: {along: 3, around: 6}
+    mirror: true
+    finish: trim
+    sections:
+      - [0.1,2.31,3.78,1.97,0.24]
+      - [3.12,2.68,4.47,1.24,0.16]
+  - name: surfaces/fin
+    shape: foil
+    panels: {along: 3, around: 6}
+    at: [0,2.45,0]
+    turn-deg: [0,0,90]
+    finish: trim
+    sections:
+      - [0,0,3.22,2.55,0.28]
+      - [2.08,0,4.61,1.2,0.17]
+  - name: propulsion/engine-nacelles
+    shape: duct
+    fit-cover: true
+    at: [3.2,2.66,-1.64]
+    size: [0.51,0.35,2.95]
+    count: 0
+    mirror: true
+    finish: trim
+  - name: propulsion/port-prop
+    shape: rotor
+    at: [0,0,0]
+    size: [1.5,0.305,0.065]
+    count: 5
+    rate-hz: -0.71
+    mount: propulsion/port
+    finish: dark
+  - name: propulsion/starboard-prop
+    shape: rotor
+    at: [0,0,0]
+    size: [1.5,0.305,0.065]
+    count: 5
+    rate-hz: 0.71
+    mount: propulsion/starboard
+    finish: dark
+  - name: airframe/cabin-windows
+    shape: box
+    at: [1.088,2.02,-1.43]
+    size: [0.063,0.31,0.51]
+    mirror: true
+    finish: glass
+    repeat: 5
+    step: [0,0,0.58]
+  - name: undercarriage/main
+    shape: wheel
+    at: [1.61,0.45,0.08]
+    size: [0.45,0.32,0]
+    count: 8
+    mirror: true
+    finish: metal
+  - name: undercarriage/nose
+    shape: wheel
+    at: [0,0.34,-4.42]
+    size: [0.34,0.24,0]
+    count: 7
+    finish: metal
+  - name: undercarriage/main-struts
+    shape: beam
+    radius: 0.12
+    mirror: true
+    finish: metal
+    points:
+      - [0.75,1.1,0.15]
+      - [1.61,0.45,0.08]
+  - name: undercarriage/nose-strut
+    shape: beam
+    radius: 0.11
+    finish: metal
+    points:
+      - [0,1.5,-4.62]
+      - [0,0.34,-4.42]

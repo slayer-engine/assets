@@ -1,0 +1,29 @@
+    floods:
+      night sky fill:
+        colour: {srgb_linear: [0.027, 0.039, 0.059]}
+        strength: 1
+        source: "Authored winter ambient fill."
+    sky:
+      horizon: {srgb_linear: [0.025, 0.033, 0.055]}
+      zenith: {srgb_linear: [0.004, 0.008, 0.021]}
+      ground: {srgb_linear: [0.009, 0.014, 0.023]}
+      source: "Authored clear winter night with urban skyglow."
+    lamps:
+      rotunda fill: {at: [323349, 4305590, 17.1], temperature: 2880, strength: 118, radius: 0.35, source: eye}
+    spots:
+      # Warm downlights under the north portico and a ceiling-mounted statue key.
+      portico west: {at: [323343, 4305611.4, 19.6], aim: [-3, 0, -9], cone: 60, soft: 44, temperature: 2860, strength: 110, source: eye}
+      portico east: {at: [323356, 4305611.4, 19.6], aim: [3, 0, -9], cone: 60, soft: 44, temperature: 2860, strength: 110, source: eye}
+      statue key: {at: [323348, 4305593, 20.6], aim: [1.5, -7.4, -6.2], cone: 24, soft: 15, temperature: 3400, strength: 64, source: eye}
+      # Off-building floodlights rake across the marble and leave the apex soft.
+      jefferson northwest marble: {at: [323315, 4305641, 17.5], aim: [29, -44, 10], cone: 39, soft: 27, temperature: 4100, strength: 2150, source: eye}
+      jefferson northeast marble: {at: [323389, 4305635, 17.1], aim: [-33, -39, 12], cone: 40, soft: 30, temperature: 4650, strength: 1430, source: eye}
+      jefferson stair wash: {at: [323332, 4305651, 15.6], aim: [17, -20, -9], cone: 51, soft: 42, temperature: 3770, strength: 420, source: eye}
+      north shaft: {at: [323483.436, 4306528.014, 13.5], aim: [0, -43, 73], cone: 55, soft: 39, temperature: 4850, strength: 3450, source: eye}
+      east shaft: {at: [323530.436, 4306479.014, 13.5], aim: [-41, 0, 73], cone: 55, soft: 39, temperature: 4850, strength: 3450, source: eye}
+      south shaft: {at: [323483.436, 4306428.014, 13.5], aim: [0, 45, 73], cone: 55, soft: 39, temperature: 4850, strength: 3450, source: eye}
+      west shaft: {at: [323433.436, 4306479.014, 13.5], aim: [44, 0, 73], cone: 55, soft: 39, temperature: 4850, strength: 3450, source: eye}
+      north pyramidion: {at: [323483.436, 4306589.014, 12.8], aim: [0, -105, 151], cone: 19, soft: 14, temperature: 4900, strength: 29000, source: eye}
+      east pyramidion: {at: [323593.436, 4306479.014, 12.8], aim: [-105, 0, 151], cone: 19, soft: 14, temperature: 4900, strength: 29000, source: eye}
+      south pyramidion: {at: [323483.436, 4306369.014, 12.8], aim: [0, 105, 151], cone: 19, soft: 14, temperature: 4900, strength: 29000, source: eye}
+      west pyramidion: {at: [323373.436, 4306479.014, 12.8], aim: [105, 0, 151], cone: 19, soft: 14, temperature: 4900, strength: 29000, source: eye}

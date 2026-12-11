@@ -1,0 +1,1 @@
+models-gadgets-propulsion-double-mamba . :: sh tools/assess.sh models/gadgets/propulsion/double-mamba.yaml

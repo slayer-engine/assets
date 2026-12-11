@@ -1,0 +1,164 @@
+# Metres. The walk on from the lower walk's foot to the sea: from the foot
+# landing's west edge (east 1456.5, north 1293, its top 75.35 m) straight
+# on toward 237.4 degrees, the way to the valley mouth, 640 m over the
+# valley floor and the rise before the coast to the edge where the ground
+# falls to the sea, 56 m over it. In the hillside stair's frame (x east
+# from its foot at east 1672, north 1324, 150 m up; y up; z south), as the
+# lower walk is.
+#
+# The ground was measured every 10 m along the line (a person stood at
+# each place, `slayer assess --places`): it dips to 68.6 m at 30 m, rises
+# to 79.6 m at 100 m, falls to 55.4 m at 270 m, rises and dips by a few
+# metres to 470 m, climbs to 78.9 m at 550 m, and falls to 55.9 m at
+# 640 m. Past that it falls 1 in 1.1 and more, 49.5 m at 650 m and 9.9 m
+# at 700 m, and the sea is under it 85 m on (0 m at 725 m). The walk is
+# cut into nineteen flights, each as long as keeps the ground within
+# 0.6 m of its line 0.4 m over the ground at its ends, each of 0.15 m
+# risers whose treads are as long as make it rise or fall as that line
+# does (worked from the measured line). It ends on a landing at the edge.
+#
+# Luminarias (luminaria.yaml) line both edges of every flight as on the
+# lower walk: 1.13 m off the middle, one every 1.5 m from 0.75 m along it,
+# each settled onto the tread under it.
+version: gadget-assembly/v1
+name: distillery-sea-walk
+title: "The walk from the valley floor to the edge over the sea"
+sources:
+  - "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N62_00_W008_00_DEM/Copernicus_DSM_COG_10_N62_00_W008_00_DEM.tif"
+geometry-notes: "Risers 0.15 m and treads 2.35 m wide and 1.5 m deep, picked as the lower walk's; each flight's going worked from the ground measured every 10 m along its line. A landing 3.2 m square at the edge, as the lower walk's. Luminarias 1.13 m off the middle and 1.5 m apart, picked as the lower walk's."
+libraries: [luminaria.yaml]
+parts:
+  - id: flight-1
+    at: [-215.5000, -74.6500, 31.0000]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [0.2857, -0.9000, 0], repeat: {count: 35, step: [0.5714, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.5914, 1.5, 2.35]}}
+      - {id: north, at: [0.75, -0.2719, 1.13], repeat: {count: 13, step: [1.5, -0.3937, 0]}, settle: {reach: 0.3}, vary: {seed: 5011, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -0.2719, -1.13], repeat: {count: 13, step: [1.5, -0.3937, 0]}, settle: {reach: 0.3}, vary: {seed: 5012, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-2
+    at: [-232.3500, -79.9000, 41.7760]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [0.7143, -0.9000, 0], repeat: {count: 7, step: [1.4286, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [1.4486, 1.5, 2.35]}}
+      - {id: north, at: [0.75, -0.1537, 1.13], repeat: {count: 6, step: [1.5, -0.1575, 0]}, settle: {reach: 0.3}, vary: {seed: 5021, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -0.1537, -1.13], repeat: {count: 6, step: [1.5, -0.1575, 0]}, settle: {reach: 0.3}, vary: {seed: 5022, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-3
+    at: [-240.7750, -80.9500, 47.1640]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [0.7692, -0.6000, 0], repeat: {count: 13, step: [1.5385, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [1.5585, 1.5, 2.35]}}
+      - {id: north, at: [0.75, 0.1481, 1.13], repeat: {count: 13, step: [1.5, 0.1462, 0]}, settle: {reach: 0.3}, vary: {seed: 5031, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, 0.1481, -1.13], repeat: {count: 13, step: [1.5, 0.1462, 0]}, settle: {reach: 0.3}, vary: {seed: 5032, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-4
+    at: [-257.6250, -79.0000, 57.9400]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [0.3509, -0.6000, 0], repeat: {count: 57, step: [0.7018, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.7218, 1.5, 2.35]}}
+      - {id: north, at: [0.75, 0.2353, 1.13], repeat: {count: 26, step: [1.5, 0.3206, 0]}, settle: {reach: 0.3}, vary: {seed: 5041, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, 0.2353, -1.13], repeat: {count: 26, step: [1.5, 0.3206, 0]}, settle: {reach: 0.3}, vary: {seed: 5042, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-5
+    at: [-291.3250, -70.4500, 79.4920]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [7.5000, -0.9000, 0], repeat: {count: 2, step: [15.0000, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [15.0200, 1.5, 2.35]}}
+      - {id: north, at: [0.75, -0.0825, 1.13], repeat: {count: 20, step: [1.5, -0.0150, 0]}, settle: {reach: 0.3}, vary: {seed: 5051, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -0.0825, -1.13], repeat: {count: 20, step: [1.5, -0.0150, 0]}, settle: {reach: 0.3}, vary: {seed: 5052, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-6
+    at: [-316.6000, -70.7500, 95.6560]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [0.8696, -0.9000, 0], repeat: {count: 23, step: [1.7391, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [1.7591, 1.5, 2.35]}}
+      - {id: north, at: [0.75, -0.1397, 1.13], repeat: {count: 26, step: [1.5, -0.1294, 0]}, settle: {reach: 0.3}, vary: {seed: 5061, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -0.1397, -1.13], repeat: {count: 26, step: [1.5, -0.1294, 0]}, settle: {reach: 0.3}, vary: {seed: 5062, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-7
+    at: [-350.3000, -74.2000, 117.2080]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [0.2874, -0.9000, 0], repeat: {count: 87, step: [0.5747, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.5947, 1.5, 2.35]}}
+      - {id: north, at: [0.75, -0.2707, 1.13], repeat: {count: 33, step: [1.5, -0.3915, 0]}, settle: {reach: 0.3}, vary: {seed: 5071, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -0.2707, -1.13], repeat: {count: 33, step: [1.5, -0.3915, 0]}, settle: {reach: 0.3}, vary: {seed: 5072, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-8
+    at: [-392.4250, -87.2500, 144.1480]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [0.6522, -0.9000, 0], repeat: {count: 46, step: [1.3043, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [1.3243, 1.5, 2.35]}}
+      - {id: north, at: [0.75, -0.1612, 1.13], repeat: {count: 40, step: [1.5, -0.1725, 0]}, settle: {reach: 0.3}, vary: {seed: 5081, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -0.1612, -1.13], repeat: {count: 40, step: [1.5, -0.1725, 0]}, settle: {reach: 0.3}, vary: {seed: 5082, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-9
+    at: [-442.9750, -94.1500, 176.4760]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [1.1111, -0.6000, 0], repeat: {count: 18, step: [2.2222, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [2.2422, 1.5, 2.35]}}
+      - {id: north, at: [0.75, 0.1256, 1.13], repeat: {count: 26, step: [1.5, 0.1012, 0]}, settle: {reach: 0.3}, vary: {seed: 5091, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, 0.1256, -1.13], repeat: {count: 26, step: [1.5, 0.1012, 0]}, settle: {reach: 0.3}, vary: {seed: 5092, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-10
+    at: [-476.6750, -91.4500, 198.0280]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [1.0000, -0.6000, 0], repeat: {count: 10, step: [2.0000, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [2.0200, 1.5, 2.35]}}
+      - {id: north, at: [0.75, 0.1313, 1.13], repeat: {count: 13, step: [1.5, 0.1125, 0]}, settle: {reach: 0.3}, vary: {seed: 5101, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, 0.1313, -1.13], repeat: {count: 13, step: [1.5, 0.1125, 0]}, settle: {reach: 0.3}, vary: {seed: 5102, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-11
+    at: [-493.5250, -89.9500, 208.8040]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [2.2222, -0.6000, 0], repeat: {count: 9, step: [4.4444, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [4.4644, 1.5, 2.35]}}
+      - {id: north, at: [0.75, 0.1003, 1.13], repeat: {count: 26, step: [1.5, 0.0506, 0]}, settle: {reach: 0.3}, vary: {seed: 5111, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, 0.1003, -1.13], repeat: {count: 26, step: [1.5, 0.0506, 0]}, settle: {reach: 0.3}, vary: {seed: 5112, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-12
+    at: [-527.2250, -88.6000, 230.3560]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [1.3636, -0.6000, 0], repeat: {count: 11, step: [2.7273, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [2.7473, 1.5, 2.35]}}
+      - {id: north, at: [0.75, 0.1162, 1.13], repeat: {count: 20, step: [1.5, 0.0825, 0]}, settle: {reach: 0.3}, vary: {seed: 5121, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, 0.1162, -1.13], repeat: {count: 20, step: [1.5, 0.0825, 0]}, settle: {reach: 0.3}, vary: {seed: 5122, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-13
+    at: [-552.5000, -86.9500, 246.5200]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [0.6061, -0.9000, 0], repeat: {count: 33, step: [1.2121, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [1.2321, 1.5, 2.35]}}
+      - {id: north, at: [0.75, -0.1678, 1.13], repeat: {count: 26, step: [1.5, -0.1856, 0]}, settle: {reach: 0.3}, vary: {seed: 5131, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -0.1678, -1.13], repeat: {count: 26, step: [1.5, -0.1856, 0]}, settle: {reach: 0.3}, vary: {seed: 5132, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-14
+    at: [-586.2000, -91.9000, 268.0720]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [1.8750, -0.6000, 0], repeat: {count: 8, step: [3.7500, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [3.7700, 1.5, 2.35]}}
+      - {id: north, at: [0.75, 0.1050, 1.13], repeat: {count: 20, step: [1.5, 0.0600, 0]}, settle: {reach: 0.3}, vary: {seed: 5141, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, 0.1050, -1.13], repeat: {count: 20, step: [1.5, 0.0600, 0]}, settle: {reach: 0.3}, vary: {seed: 5142, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-15
+    at: [-611.4750, -90.7000, 284.2360]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [0.2692, -0.6000, 0], repeat: {count: 130, step: [0.5385, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.5585, 1.5, 2.35]}}
+      - {id: north, at: [0.75, 0.2839, 1.13], repeat: {count: 46, step: [1.5, 0.4179, 0]}, settle: {reach: 0.3}, vary: {seed: 5151, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, 0.2839, -1.13], repeat: {count: 46, step: [1.5, 0.4179, 0]}, settle: {reach: 0.3}, vary: {seed: 5152, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-16
+    at: [-670.4500, -71.2000, 321.9520]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [1.6667, -0.6000, 0], repeat: {count: 3, step: [3.3333, 0.15, 0]}, solid: {kind: box, finish: asphalt, size: [3.3533, 1.5, 2.35]}}
+      - {id: north, at: [0.75, 0.1087, 1.13], repeat: {count: 6, step: [1.5, 0.0675, 0]}, settle: {reach: 0.3}, vary: {seed: 5161, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, 0.1087, -1.13], repeat: {count: 6, step: [1.5, 0.0675, 0]}, settle: {reach: 0.3}, vary: {seed: 5162, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-17
+    at: [-678.8750, -70.7500, 327.3400]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [0.6250, -0.9000, 0], repeat: {count: 16, step: [1.2500, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [1.2700, 1.5, 2.35]}}
+      - {id: north, at: [0.75, -0.1650, 1.13], repeat: {count: 13, step: [1.5, -0.1800, 0]}, settle: {reach: 0.3}, vary: {seed: 5171, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -0.1650, -1.13], repeat: {count: 13, step: [1.5, -0.1800, 0]}, settle: {reach: 0.3}, vary: {seed: 5172, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-18
+    at: [-695.7250, -73.1500, 338.1160]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [0.2941, -0.9000, 0], repeat: {count: 85, step: [0.5882, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.6082, 1.5, 2.35]}}
+      - {id: north, at: [0.75, -0.2662, 1.13], repeat: {count: 33, step: [1.5, -0.3825, 0]}, settle: {reach: 0.3}, vary: {seed: 5181, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -0.2662, -1.13], repeat: {count: 33, step: [1.5, -0.3825, 0]}, settle: {reach: 0.3}, vary: {seed: 5182, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+  - id: flight-19
+    at: [-737.8500, -85.9000, 365.0560]
+    rotate-deg: [0, -147.4, 0]
+    parts:
+      - {id: treads, at: [0.1923, -0.9000, 0], repeat: {count: 52, step: [0.3846, -0.15, 0]}, solid: {kind: box, finish: asphalt, size: [0.4046, 1.5, 2.35]}}
+      - {id: end-landing, at: [21.6000, -8.5500, 0], solid: {kind: box, finish: asphalt, size: [3.2, 1.5, 3.2]}}
+      - {id: north, at: [0.75, -0.3675, 1.13], repeat: {count: 13, step: [1.5, -0.5850, 0]}, settle: {reach: 0.3}, vary: {seed: 5191, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}
+      - {id: south, at: [0.75, -0.3675, -1.13], repeat: {count: 13, step: [1.5, -0.5850, 0]}, settle: {reach: 0.3}, vary: {seed: 5192, turn-deg: 5, lean-deg: 2, size: 0.08}, use: luminaria}

@@ -1,0 +1,1 @@
+sets-distillery-studies-arbor-equinox . :: sh tools/assess.sh sets/distillery/studies/arbor-equinox.yaml

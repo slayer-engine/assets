@@ -1,0 +1,1 @@
+sets-vanguard-before . :: sh tools/assess.sh sets/vanguard/before.yaml

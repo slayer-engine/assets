@@ -1,0 +1,1 @@
+sets-vanguard-beam-motion . :: sh tools/assess.sh sets/vanguard/beam-motion.yaml

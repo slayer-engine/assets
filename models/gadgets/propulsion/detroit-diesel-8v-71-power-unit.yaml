@@ -1,0 +1,39 @@
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: "Detroit Diesel 8V-71 dressed power unit"
+  setting: space
+  light: none
+  seed: 1
+  film: {width: 920, height: 620, rays: 2, wide: 43, exposure: 1.23}
+  cameras:
+    assembled:
+      title: "Detroit Diesel 8V-71 dressed power unit assembled"
+      location: {at: [1.6770311, 0.8782812, 1.1254817]}
+      orientation: {look_at: [0, 0, 0.38318931]}
+    cutaway:
+      title: "Detroit Diesel 8V-71 dressed power unit cutaway"
+      location: {at: [19.687454, 0.98367494, 1.1145568]}
+      orientation: {look_at: [17.809179, 0, 0.28318931]}
+    exploded:
+      title: "Detroit Diesel 8V-71 dressed power unit exploded"
+      location: {at: [37.815269, 1.1505484, 1.3555924]}
+      orientation: {look_at: [35.618359, 0, 0.38318931]}
+  recipes:
+    assembled: {gadget-assembly: {name: detroit-diesel-8v-71-power-unit, component: assembled}}
+    cutaway: {gadget-assembly: {name: detroit-diesel-8v-71-power-unit, component: cutaway}}
+    exploded: {gadget-assembly: {name: detroit-diesel-8v-71-power-unit, component: exploded}}
+  set:
+    things:
+      assembled: {recipe: assembled, seed: 1, complexity: quick, east: 0, north: 0}
+      cutaway: {recipe: cutaway, seed: 1, complexity: quick, east: 17.809179, north: 0}
+      exploded: {recipe: exploded, seed: 1, complexity: quick, east: 35.618359, north: 0}
+  world:
+    unit: 1
+    suns:
+      key: {toward: [-1.3, 1.4, 2.0], colour: {srgb_linear: [1.65, 1.50, 1.32]}, source: eye}
+      fill: {toward: [1.5, -0.5, 1], colour: {srgb_linear: [0.70, 0.79, 0.96]}, source: eye}
+    sky:
+      horizon: {srgb_linear: [0.083, 0.095, 0.118]}
+      zenith: {srgb_linear: [0.083, 0.095, 0.118]}
+      ground: {srgb_linear: [0.083, 0.095, 0.118]}
+      source: eye

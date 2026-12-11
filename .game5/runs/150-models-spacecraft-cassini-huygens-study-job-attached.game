@@ -1,0 +1,1 @@
+models-spacecraft-cassini-huygens-study-job-attached . :: sh tools/assess.sh models/spacecraft/cassini-huygens-study/job-attached.yaml

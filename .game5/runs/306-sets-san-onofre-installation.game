@@ -1,0 +1,1 @@
+sets-san-onofre-installation . :: sh tools/assess.sh sets/san-onofre/installation.yaml

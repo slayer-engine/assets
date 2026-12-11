@@ -1,0 +1,1 @@
+sets-restir-crowd-100k-job . :: sh tools/assess.sh sets/restir-crowd-100k-job.yaml

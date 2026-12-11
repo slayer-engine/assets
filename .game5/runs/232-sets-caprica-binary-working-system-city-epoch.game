@@ -1,0 +1,1 @@
+sets-caprica-binary-working-system-city-epoch . :: sh tools/assess.sh sets/caprica-binary/working-system-city-epoch.yaml

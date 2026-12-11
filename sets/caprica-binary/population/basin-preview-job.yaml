@@ -1,0 +1,6 @@
+"$schema": https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {set: basin.yaml}
+camera: {name: basin-survey}
+film: {width: 320, height: 180, rays: 1}
+outputs:
+  picture: ../../../out/caprica-population/basin-preview.png

@@ -1,0 +1,5 @@
+summary: Fictional alpine lake with fresh snow on layered summits, rooted spruce and Norway spruce, soft cloud forms and a foreground timber survey dock.
+tags: [alpine, lake, tarn, reflective-water, mountains, forest, spruce, snow, dock, warm-light]
+placement_notes: Positions are east, north and up in metres. Mean lake water is at up=0. The foreground water between the cameras and the foothills is open. The dock enters the right side of either frame. The two native cameras frame the landscape and its foreground reflection at different heights.
+landmarks:
+  - {name: timber-survey-dock, east: 6.7, north: -7.5, up: 0.56, note: Centre of the right-side timber deck.}

@@ -1,0 +1,1 @@
+sets-tidal-basin-spring . :: sh tools/assess.sh sets/tidal-basin/spring.yaml

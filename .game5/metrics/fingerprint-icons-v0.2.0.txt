@@ -1,0 +1,23 @@
+fingerprint 2
+commit b875817b1945261199d959424565be95fd023513
+tree 56b9262a42d3cc027aea50c25255fb6d618cdac1
+dirty false
+package icons code 16 tests 44 statements 4 covered 4 coverage 100.0 declared 2 packages-passed 1
+package oakland code 1950 tests 647 statements 891 covered 692 coverage 77.7 declared 21 packages-passed 1
+package oakland/internal/nanovdb code 66 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package rigs/members code 195 tests 208 statements 31 covered 29 coverage 93.5 declared 7 packages-passed 1
+package rigs/skin code 496 tests 634 statements 134 covered 134 coverage 100.0 declared 24 packages-passed 1
+package rigs/voxels code 405 tests 741 statements 127 covered 125 coverage 98.4 declared 28 packages-passed 1
+package rigs/wave code 230 tests 426 statements 53 covered 53 coverage 100.0 declared 11 packages-passed 1
+package sets/bajor code 240 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+package sets/wren-tarn/source code 382 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+total code 3980 tests 2700 statements 1240 covered 1037 coverage 83.6 declared 93 packages-passed 6 packages 9
+sha256 38d8506d935e5eef20d95645f658a94d48a69ebbc6ce1fb7bf368119fdf7aa35
+
+unhashed
+timing icons 0.256s
+timing oakland 0.239s
+timing rigs/members 0.165s
+timing rigs/skin 0.149s
+timing rigs/voxels 0.232s
+timing rigs/wave 0.213s

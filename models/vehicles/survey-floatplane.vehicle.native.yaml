@@ -1,0 +1,4 @@
+summary: Original civil survey floatplane with pale silver body, orange visibility markings, a high braced wing and twin aluminium floats.
+tags: [civil, aircraft, floatplane, survey, high-wing, twin-float]
+size_m: [14.60, 9.30, 4.044]
+placement_notes: Dimensions are the authored width, depth and height of the native profile. Set heading zero points north and positive headings turn clockwise. Up=0 is the profile's water datum, with floats extending 0.274 m below it. Use the resting mean lake level as the placement altitude.

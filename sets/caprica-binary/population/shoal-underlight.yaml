@@ -1,0 +1,119 @@
+# Hand-framed local study based on the three seeded schools in shoals.yaml.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Caprica local shoal underlight study
+  seed: 381726
+  renderer: cpu
+  setting: space
+  light: none
+  recipes:
+    sardines: {animal: {family: fish,species: pacific-sardine, pose: swim, count: 200}}
+    yellowtail: {animal: {family: fish,species: california-yellowtail, pose: swim}}
+  set:
+    things:
+      yellowtail:
+        recipe: yellowtail
+        seed: 762320
+        position:
+          east: {value: -10.95, unit: m}
+          north: {value: -3.65, unit: m}
+          up: {value: -4.9, unit: m}
+        heading: {value: 14, unit: deg}
+      shoal-01:
+        recipe: sardines
+        seed: 733224118
+        position:
+          east: {value: -9, unit: m}
+          north: {value: -1, unit: m}
+          up: {value: -5, unit: m}
+        heading: {value: 24, unit: deg}
+      shoal-02:
+        recipe: sardines
+        seed: 1767534986
+        position:
+          east: {value: -1, unit: m}
+          north: {value: 0, unit: m}
+          up: {value: -4, unit: m}
+        heading: {value: 29, unit: deg}
+      shoal-03:
+        recipe: sardines
+        seed: 961211968
+        position:
+          east: {value: 9, unit: m}
+          north: {value: 0, unit: m}
+          up: {value: -6, unit: m}
+        heading: {value: 18, unit: deg}
+  film: {width: 512, height: 288, rays: 2, wide: 46}
+  cameras:
+    underlight:
+      location: {at: [-11.65, -5.15, -5.02]}
+      orientation: {look_at: [-10.74, -3.5, -4.8]}
+      initial-media: [water]
+      wide: 46
+  world:
+    unit: 1
+    materials:
+      water:
+        colour: {srgb_linear: [0, 0, 0]}
+        clear:
+          through: 1
+          index: 1.333
+          gloss: 1
+          rank: 0
+          extinction-per-metre: [0.15, 0.061, 0.055]
+          scatter:
+            coefficient-per-metre: [0.032, 0.038, 0.042]
+            phase-g: 0.65
+            steps: 16
+            max-distance: {value: 16, unit: m}
+        source: "art-directed extinction and single scattering for the local study"
+      sediment:
+        colour: {srgb_linear: [0.06, 0.10, 0.09]}
+        source: eye
+    boxes:
+      seabed:
+        material: sediment
+        middle: [0, 0, -10]
+        size: [150, 150, 0.3]
+        source: eye
+    ocean:
+      material: water
+      in-scatter: spot-lamps
+      middle: [0, 0, 0]
+      extent: {value: 100, unit: m}
+      samples: 129
+      sea:
+        wind: {value: 2, unit: m/s}
+        fetch: {value: 200000, unit: m}
+        depth: {value: 0, unit: m}
+        toward: {value: 1.5708, unit: rad}
+      seed: 11
+      time: {value: 0, unit: s}
+      source: "authored wave conditions"
+    sky:
+      horizon: {srgb_linear: [0.08, 0.19, 0.27]}
+      zenith: {srgb_linear: [0.18, 0.43, 0.56]}
+      ground: {srgb_linear: [0.018, 0.067, 0.11]}
+      source: eye
+    spots:
+      key:
+        at: [-11.7, -4.55, -2.55]
+        aim: [1.2, 1.5, -2.4]
+        cone: 42
+        soft: 18
+        temperature: 5600
+        strength: 38
+        source: eye
+      rim:
+        at: [-8.15, -0.2, -1.7]
+        aim: [-1.3, -0.8, -3.5]
+        cone: 36
+        soft: 15
+        temperature: 10500
+        strength: 45
+        source: eye
+    floods:
+      fill:
+        colour: {srgb_linear: [0.32, 0.56, 0.77]}
+        strength: 0.10
+        source: eye

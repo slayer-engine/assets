@@ -1,0 +1,211 @@
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Vehicle power-unit exhibits
+  setting: space
+  light: none
+  seed: 5
+  film: {width: 780, height: 500, rays: 1, wide: 44, exposure: 1.07}
+  cameras:
+    honda-k20c1-atom-display:
+      title: "Honda K20C1-family Atom power unit"
+      location: {at: [-1.05207,0.9295,0.81516]}
+      orientation: {look_at: [0,0,0.1325]}
+    mercedes-f3-power-display:
+      title: "Mercedes Formula 3 four-cylinder power unit"
+      location: {at: [22.98162,0.89982,0.78898]}
+      orientation: {look_at: [24,0,0.12730000000000002]}
+    shadow-chevrolet-v8-display:
+      title: "Chevrolet small-block V8 Can-Am power unit"
+      location: {at: [46.62224,1.21723,1.04194]}
+      orientation: {look_at: [48,0,0.20090000000000002]}
+    auto-union-type-c-v16-display:
+      title: "Auto Union Type C V16"
+      location: {at: [70.2073,1.5838,1.305]}
+      orientation: {look_at: [72,0,0.1911]}
+    fiat-s76-four-display:
+      title: "Fiat S76 28.4-litre inline four"
+      location: {at: [93.90429,1.85154,1.62343]}
+      orientation: {look_at: [96,0,0.31370000000000003]}
+    packard-mavis-v12-display:
+      title: "Packard-Bentley Mavis 42-litre V12"
+      location: {at: [116.8969,2.74164,2.27006]}
+      orientation: {look_at: [120,0,0.32189999999999996]}
+    ge-j79-display:
+      title: "GE J79 turbojet"
+      location: {at: [138.7048,4.6783,3.2902]}
+      orientation: {look_at: [144,0,0]}
+    yj93-power-unit:
+      title: "GE YJ93 turbojet"
+      location: {at: [161.099,6.097,4.288]}
+      orientation: {look_at: [168,0,0]}
+    xlr11-display:
+      title: "Reaction Motors XLR11 exhibit"
+      location: {at: [189.69168,-2.03944,1.43576]}
+      orientation: {look_at: [192,0,-0.065]}
+    xlr99-display:
+      title: "Reaction Motors XLR99 exhibit"
+      location: {at: [212.35786,-3.21781,2.26442]}
+      orientation: {look_at: [216,0,-0.065]}
+    ge-f404-display:
+      title: "GE F404 turbofan"
+      location: {at: [235.8948,3.6269,2.5508]}
+      orientation: {look_at: [240,0,0]}
+    saturn-al-41f1-display:
+      title: "Saturn AL-41F1-family turbofan"
+      location: {at: [258.9559,4.4565,3.1342]}
+      orientation: {look_at: [264,0,0]}
+    saturn-al-31f-display:
+      title: "Saturn AL-31F-family turbofan"
+      location: {at: [282.7594,4.6301,3.2563]}
+      orientation: {look_at: [288,0,0]}
+    pwa-yf119-display:
+      title: "Pratt & Whitney YF119 family, first YF-23 prototype"
+      location: {at: [307.4254,4.0417,2.8425]}
+      orientation: {look_at: [312,0,0]}
+    f119-power-unit:
+      title: "Pratt & Whitney F119 turbofan"
+      location: {at: [330.232,5.096,3.584]}
+      orientation: {look_at: [336,0,0]}
+    pwa-f100-eagle-display:
+      title: "Pratt & Whitney F100 family, early F-15"
+      location: {at: [355.2725,4.1767,2.9375]}
+      orientation: {look_at: [360,0,0]}
+    pwa-tf30-tomcat-display:
+      title: "Pratt & Whitney TF30 family, F-14A"
+      location: {at: [379.0105,4.4082,3.1003]}
+      orientation: {look_at: [384,0,0]}
+    klimov-rd-33-display:
+      title: "Klimov RD-33 turbofan"
+      location: {at: [403.6219,3.868,2.7204]}
+      orientation: {look_at: [408,0,0]}
+    klimov-tv3-117vma-display:
+      title: "Klimov TV3-117VMA-family turboshaft"
+      location: {at: [430.0457,1.7266,1.2143]}
+      orientation: {look_at: [432,0,0]}
+    ge-t700-401c-display:
+      title: "GE T700-401C turboshaft"
+      location: {at: [454.1767,1.6109,1.1329]}
+      orientation: {look_at: [456,0,0]}
+    ge-t64-sea-dragon-display:
+      title: "GE T64 family, MH-53E Sea Dragon"
+      location: {at: [477.8055,1.9388,1.3636]}
+      orientation: {look_at: [480,0,0]}
+    rolls-royce-trent-900-display:
+      title: "Rolls-Royce Trent 900 turbofan"
+      location: {at: [496.3781,6.73387,4.7359]}
+      orientation: {look_at: [504,0,-0.11]}
+    ge-genx-2b-display:
+      title: "GE GEnx-2B turbofan"
+      location: {at: [521.19731,6.01011,4.22694]}
+      orientation: {look_at: [528,0,-0.11]}
+    dobrynin-vd-7-display:
+      title: "Dobrynin VD-7 family"
+      location: {at: [546.8467,4.5529,3.202]}
+      orientation: {look_at: [552,0,0]}
+    tumansky-r15b-300-display:
+      title: "Tumansky R-15B-300 turbojet"
+      location: {at: [570.5192,4.8423,3.4056]}
+      orientation: {look_at: [576,0,0]}
+    soloviev-d30f6-display:
+      title: "Soloviev D-30F6 turbofan"
+      location: {at: [595.1087,4.3214,3.0392]}
+      orientation: {look_at: [600,0,0]}
+    pwc-pt6a-68:
+      title: "Pratt & Whitney Canada PT6A family display choice"
+      location: {at: [620.14368,3.40704,2.39616]}
+      orientation: {look_at: [624,0,-0.13]}
+    williams-f107-exhibit:
+      title: "Williams F107 family casing exhibit"
+      location: {at: [646.15416,1.63079,1.15813]}
+      orientation: {look_at: [648,0,-0.13]}
+    tumansky-r15b-300-display-cutaway:
+      title: "R-15B-300 symbolic rotor and casing cutaway"
+      location: {at: [666.12,-5.6448,3.1164]}
+      orientation: {look_at: [672,0,0]}
+    soloviev-d30f6-display-cutaway:
+      title: "D-30F6 symbolic rotor and casing cutaway"
+      location: {at: [690.62,-5.1648,2.8514]}
+      orientation: {look_at: [696,0,0]}
+  recipes:
+    honda-k20c1-atom-display: {gadget-assembly: {name: honda-k20c1-atom-display}}
+    mercedes-f3-power-display: {gadget-assembly: {name: mercedes-f3-power-display}}
+    shadow-chevrolet-v8-display: {gadget-assembly: {name: shadow-chevrolet-v8-display}}
+    auto-union-type-c-v16-display: {gadget-assembly: {name: auto-union-type-c-v16-display}}
+    fiat-s76-four-display: {gadget-assembly: {name: fiat-s76-four-display}}
+    packard-mavis-v12-display: {gadget-assembly: {name: packard-mavis-v12-display}}
+    ge-j79-display: {gadget-assembly: {name: ge-j79-display}}
+    yj93-power-unit: {gadget-assembly: {name: yj93-power-unit}}
+    xlr11-display: {gadget-assembly: {name: xlr11-display}}
+    xlr99-display: {gadget-assembly: {name: xlr99-display}}
+    ge-f404-display: {gadget-assembly: {name: ge-f404-display}}
+    saturn-al-41f1-display: {gadget-assembly: {name: saturn-al-41f1-display}}
+    saturn-al-31f-display: {gadget-assembly: {name: saturn-al-31f-display}}
+    pwa-yf119-display: {gadget-assembly: {name: pwa-yf119-display}}
+    f119-power-unit: {gadget-assembly: {name: f119-power-unit}}
+    pwa-f100-eagle-display: {gadget-assembly: {name: pwa-f100-eagle-display}}
+    pwa-tf30-tomcat-display: {gadget-assembly: {name: pwa-tf30-tomcat-display}}
+    klimov-rd-33-display: {gadget-assembly: {name: klimov-rd-33-display}}
+    klimov-tv3-117vma-display: {gadget-assembly: {name: klimov-tv3-117vma-display}}
+    ge-t700-401c-display: {gadget-assembly: {name: ge-t700-401c-display}}
+    ge-t64-sea-dragon-display: {gadget-assembly: {name: ge-t64-sea-dragon-display}}
+    rolls-royce-trent-900-display: {gadget-assembly: {name: rolls-royce-trent-900-display}}
+    ge-genx-2b-display: {gadget-assembly: {name: ge-genx-2b-display}}
+    dobrynin-vd-7-display: {gadget-assembly: {name: dobrynin-vd-7-display}}
+    tumansky-r15b-300-display: {gadget-assembly: {name: tumansky-r15b-300-display}}
+    soloviev-d30f6-display: {gadget-assembly: {name: soloviev-d30f6-display}}
+    pwc-pt6a-68: {gadget-assembly: {name: pwc-pt6a-68}}
+    williams-f107-exhibit: {gadget-assembly: {name: williams-f107-exhibit}}
+    tumansky-r15b-300-display-cutaway: {gadget-assembly: {name: tumansky-r15b-300-display, component: cutaway}}
+    soloviev-d30f6-display-cutaway: {gadget-assembly: {name: soloviev-d30f6-display, component: cutaway}}
+  set:
+    things:
+      honda-k20c1-atom-display: {recipe: honda-k20c1-atom-display, seed: 5, east: 0, north: 0}
+      mercedes-f3-power-display: {recipe: mercedes-f3-power-display, seed: 5, east: 24, north: 0}
+      shadow-chevrolet-v8-display: {recipe: shadow-chevrolet-v8-display, seed: 5, east: 48, north: 0}
+      auto-union-type-c-v16-display: {recipe: auto-union-type-c-v16-display, seed: 5, east: 72, north: 0}
+      fiat-s76-four-display: {recipe: fiat-s76-four-display, seed: 5, east: 96, north: 0}
+      packard-mavis-v12-display: {recipe: packard-mavis-v12-display, seed: 5, east: 120, north: 0}
+      ge-j79-display: {recipe: ge-j79-display, seed: 5, east: 144, north: 0}
+      yj93-power-unit: {recipe: yj93-power-unit, seed: 5, east: 168, north: 0}
+      xlr11-display: {recipe: xlr11-display, seed: 5, east: 192, north: 0}
+      xlr99-display: {recipe: xlr99-display, seed: 5, east: 216, north: 0}
+      ge-f404-display: {recipe: ge-f404-display, seed: 5, east: 240, north: 0}
+      saturn-al-41f1-display: {recipe: saturn-al-41f1-display, seed: 5, east: 264, north: 0}
+      saturn-al-31f-display: {recipe: saturn-al-31f-display, seed: 5, east: 288, north: 0}
+      pwa-yf119-display: {recipe: pwa-yf119-display, seed: 5, east: 312, north: 0}
+      f119-power-unit: {recipe: f119-power-unit, seed: 5, east: 336, north: 0}
+      pwa-f100-eagle-display: {recipe: pwa-f100-eagle-display, seed: 5, east: 360, north: 0}
+      pwa-tf30-tomcat-display: {recipe: pwa-tf30-tomcat-display, seed: 5, east: 384, north: 0}
+      klimov-rd-33-display: {recipe: klimov-rd-33-display, seed: 5, east: 408, north: 0}
+      klimov-tv3-117vma-display: {recipe: klimov-tv3-117vma-display, seed: 5, east: 432, north: 0}
+      ge-t700-401c-display: {recipe: ge-t700-401c-display, seed: 5, east: 456, north: 0}
+      ge-t64-sea-dragon-display: {recipe: ge-t64-sea-dragon-display, seed: 5, east: 480, north: 0}
+      rolls-royce-trent-900-display: {recipe: rolls-royce-trent-900-display, seed: 5, east: 504, north: 0}
+      ge-genx-2b-display: {recipe: ge-genx-2b-display, seed: 5, east: 528, north: 0}
+      dobrynin-vd-7-display: {recipe: dobrynin-vd-7-display, seed: 5, east: 552, north: 0}
+      tumansky-r15b-300-display: {recipe: tumansky-r15b-300-display, seed: 5, east: 576, north: 0}
+      soloviev-d30f6-display: {recipe: soloviev-d30f6-display, seed: 5, east: 600, north: 0}
+      pwc-pt6a-68: {recipe: pwc-pt6a-68, seed: 5, east: 624, north: 0}
+      williams-f107-exhibit: {recipe: williams-f107-exhibit, seed: 5, east: 648, north: 0}
+      tumansky-r15b-300-display-cutaway: {recipe: tumansky-r15b-300-display-cutaway, seed: 5, east: 672, north: 0}
+      soloviev-d30f6-display-cutaway: {recipe: soloviev-d30f6-display-cutaway, seed: 5, east: 696, north: 0}
+  world:
+    unit: 1
+    suns:
+      key:
+        toward: [-1.1, 1.35, 1.50]
+        colour: {srgb_linear: [2.15, 1.85, 1.58]}
+        source: eye
+      fill:
+        toward: [1.51, 0.41, 0.85]
+        colour: {srgb_linear: [0.80, 1.01, 1.29]}
+        source: eye
+      edge:
+        toward: [0.43, -1.96, 1.70]
+        colour: {srgb_linear: [1.21, 1.22, 1.40]}
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.061, 0.086, 0.125]}
+      zenith: {srgb_linear: [0.024, 0.039, 0.069]}
+      ground: {srgb_linear: [0.061, 0.086, 0.125]}
+      source: eye

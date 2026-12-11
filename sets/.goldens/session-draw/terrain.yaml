@@ -1,0 +1,38 @@
+# A 17-by-17 synthetic GeoTIFF with a ridge and a step in elevation.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: terrain fixture
+  light: sun
+  sun: {azimuth: 255, altitude: 26}
+  film: {width: 96, height: 64, rays: 2, wide: 55, exposure: 1.4}
+  terrain:
+    from: ridge
+    file: ridge.tif
+    west: 1
+    north: 19
+    across: 14
+    down: 14
+    step: 1
+  weather:
+    bank:
+      kind: prescribed-mist
+      extinction: {value: 0.16, unit: m^-1}
+      depth: {value: 2.1, unit: m}
+      coverage: 1
+      seed: 34
+  atmosphere:
+    weather: bank
+    extent: terrain
+    albedo: 0.65
+  cameras:
+    ridge:
+      location:
+        loc_relative: {object: boulder, standoff_x: -5, standoff_y: -5, standoff_z: 4, standoff_over: ground}
+      orientation: {point_to: boulder, alpha: -3}
+  set:
+    things:
+      boulder: {kind: boulder, east: 8, north: 12, seed: 8}
+  world:
+    unit: 1
+    floods:
+      fill: {colour: {srgb_linear: [0.3, 0.4, 0.56]}, strength: 0.5, source: eye}

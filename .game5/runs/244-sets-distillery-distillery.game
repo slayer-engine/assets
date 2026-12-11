@@ -1,0 +1,1 @@
+sets-distillery-distillery . :: sh tools/assess.sh sets/distillery/distillery.yaml

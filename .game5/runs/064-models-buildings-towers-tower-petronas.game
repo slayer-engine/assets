@@ -1,0 +1,1 @@
+models-buildings-towers-tower-petronas . :: sh tools/assess.sh models/buildings/towers/tower-petronas.yaml

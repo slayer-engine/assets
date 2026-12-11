@@ -1,0 +1,1 @@
+sets-guide-step-8 . :: sh tools/assess.sh sets/guide/step-8.yaml

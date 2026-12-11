@@ -1,0 +1,471 @@
+{
+  "version": 1,
+  "seed": 381726,
+  "floor_depth_m_south_to_north_west_to_east": [
+    [
+      4,
+      5,
+      7,
+      6
+    ],
+    [
+      4,
+      8,
+      11,
+      8
+    ],
+    [
+      5,
+      9,
+      13,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      8
+    ]
+  ],
+  "constraints": {
+    "region_half_width_m": 20,
+    "school_horizontal_half_width_m": 3,
+    "school_vertical_half_height_m": 1,
+    "surface_clearance_m": 1,
+    "floor_clearance_m": 1,
+    "minimum_horizontal_school_separation_m": 9
+  },
+  "requested_schools": 3,
+  "selected_schools": 3,
+  "candidates": [
+    {
+      "candidate": 0,
+      "east_m": 20,
+      "north_m": 12,
+      "depth_m": 8,
+      "heading_degrees": 97,
+      "constructor_seed": 126532668,
+      "status": "rejected",
+      "rejections": [
+        "outside_region"
+      ]
+    },
+    {
+      "candidate": 1,
+      "east_m": 9,
+      "north_m": -16,
+      "depth_m": 4,
+      "heading_degrees": 279,
+      "constructor_seed": 1277340563,
+      "shallowest_floor_m": 6,
+      "status": "selected"
+    },
+    {
+      "candidate": 2,
+      "east_m": 14,
+      "north_m": 12,
+      "depth_m": 6,
+      "heading_degrees": 57,
+      "constructor_seed": 659419109,
+      "shallowest_floor_m": 8,
+      "nearest_selected_distance_squared_m2": 809,
+      "status": "selected"
+    },
+    {
+      "candidate": 3,
+      "east_m": 9,
+      "north_m": -5,
+      "depth_m": 2,
+      "heading_degrees": 241,
+      "constructor_seed": 583162702,
+      "shallowest_floor_m": 8,
+      "nearest_selected_distance_squared_m2": 121,
+      "status": "selected"
+    },
+    {
+      "candidate": 4,
+      "east_m": 18,
+      "north_m": 1,
+      "depth_m": 6,
+      "heading_degrees": 117,
+      "constructor_seed": 1163534752,
+      "nearest_selected_distance_squared_m2": 117,
+      "status": "rejected",
+      "rejections": [
+        "outside_region"
+      ]
+    },
+    {
+      "candidate": 5,
+      "east_m": 9,
+      "north_m": 15,
+      "depth_m": 6,
+      "heading_degrees": 346,
+      "constructor_seed": 1065853347,
+      "shallowest_floor_m": 8,
+      "nearest_selected_distance_squared_m2": 34,
+      "status": "rejected",
+      "rejections": [
+        "school_separation"
+      ]
+    },
+    {
+      "candidate": 6,
+      "east_m": 20,
+      "north_m": 17,
+      "depth_m": 9,
+      "heading_degrees": 74,
+      "constructor_seed": 253608539,
+      "nearest_selected_distance_squared_m2": 61,
+      "status": "rejected",
+      "rejections": [
+        "outside_region",
+        "school_separation"
+      ]
+    },
+    {
+      "candidate": 7,
+      "east_m": 9,
+      "north_m": -15,
+      "depth_m": 5,
+      "heading_degrees": 261,
+      "constructor_seed": 880746430,
+      "shallowest_floor_m": 6,
+      "nearest_selected_distance_squared_m2": 1,
+      "status": "rejected",
+      "rejections": [
+        "floor_clearance",
+        "school_separation"
+      ]
+    },
+    {
+      "candidate": 8,
+      "east_m": -18,
+      "north_m": 6,
+      "depth_m": 6,
+      "heading_degrees": 42,
+      "constructor_seed": 1010970085,
+      "nearest_selected_distance_squared_m2": 850,
+      "status": "rejected",
+      "rejections": [
+        "outside_region"
+      ]
+    },
+    {
+      "candidate": 9,
+      "east_m": 14,
+      "north_m": -9,
+      "depth_m": 1,
+      "heading_degrees": 274,
+      "constructor_seed": 1838090786,
+      "shallowest_floor_m": 6,
+      "nearest_selected_distance_squared_m2": 41,
+      "status": "rejected",
+      "rejections": [
+        "surface_clearance",
+        "school_separation"
+      ]
+    },
+    {
+      "candidate": 10,
+      "east_m": -8,
+      "north_m": 8,
+      "depth_m": 8,
+      "heading_degrees": 209,
+      "constructor_seed": 981361672,
+      "shallowest_floor_m": 3,
+      "nearest_selected_distance_squared_m2": 458,
+      "status": "rejected",
+      "rejections": [
+        "floor_clearance"
+      ]
+    },
+    {
+      "candidate": 11,
+      "east_m": -18,
+      "north_m": -10,
+      "depth_m": 8,
+      "heading_degrees": 264,
+      "constructor_seed": 1825014178,
+      "nearest_selected_distance_squared_m2": 754,
+      "status": "rejected",
+      "rejections": [
+        "outside_region"
+      ]
+    },
+    {
+      "candidate": 12,
+      "east_m": 15,
+      "north_m": -5,
+      "depth_m": 6,
+      "heading_degrees": 313,
+      "constructor_seed": 1332665602,
+      "shallowest_floor_m": 8,
+      "nearest_selected_distance_squared_m2": 36,
+      "status": "rejected",
+      "rejections": [
+        "school_separation"
+      ]
+    },
+    {
+      "candidate": 13,
+      "east_m": -1,
+      "north_m": -18,
+      "depth_m": 3,
+      "heading_degrees": 338,
+      "constructor_seed": 499903331,
+      "nearest_selected_distance_squared_m2": 104,
+      "status": "rejected",
+      "rejections": [
+        "outside_region"
+      ]
+    },
+    {
+      "candidate": 14,
+      "east_m": 19,
+      "north_m": 13,
+      "depth_m": 4,
+      "heading_degrees": 88,
+      "constructor_seed": 1246641842,
+      "nearest_selected_distance_squared_m2": 26,
+      "status": "rejected",
+      "rejections": [
+        "outside_region",
+        "school_separation"
+      ]
+    },
+    {
+      "candidate": 15,
+      "east_m": -8,
+      "north_m": -19,
+      "depth_m": 6,
+      "heading_degrees": 28,
+      "constructor_seed": 2134520717,
+      "nearest_selected_distance_squared_m2": 298,
+      "status": "rejected",
+      "rejections": [
+        "outside_region"
+      ]
+    },
+    {
+      "candidate": 16,
+      "east_m": -12,
+      "north_m": -13,
+      "depth_m": 7,
+      "heading_degrees": 137,
+      "constructor_seed": 1077515919,
+      "shallowest_floor_m": 4,
+      "nearest_selected_distance_squared_m2": 450,
+      "status": "rejected",
+      "rejections": [
+        "floor_clearance"
+      ]
+    },
+    {
+      "candidate": 17,
+      "east_m": -15,
+      "north_m": 20,
+      "depth_m": 1,
+      "heading_degrees": 320,
+      "constructor_seed": 1917801715,
+      "nearest_selected_distance_squared_m2": 905,
+      "status": "rejected",
+      "rejections": [
+        "outside_region",
+        "surface_clearance"
+      ]
+    },
+    {
+      "candidate": 18,
+      "east_m": -9,
+      "north_m": -17,
+      "depth_m": 7,
+      "heading_degrees": 192,
+      "constructor_seed": 413638501,
+      "shallowest_floor_m": 4,
+      "nearest_selected_distance_squared_m2": 325,
+      "status": "rejected",
+      "rejections": [
+        "floor_clearance"
+      ]
+    },
+    {
+      "candidate": 19,
+      "east_m": -9,
+      "north_m": -19,
+      "depth_m": 7,
+      "heading_degrees": 321,
+      "constructor_seed": 598934571,
+      "nearest_selected_distance_squared_m2": 333,
+      "status": "rejected",
+      "rejections": [
+        "outside_region"
+      ]
+    },
+    {
+      "candidate": 20,
+      "east_m": 6,
+      "north_m": 0,
+      "depth_m": 4,
+      "heading_degrees": 211,
+      "constructor_seed": 1493120989,
+      "shallowest_floor_m": 11,
+      "nearest_selected_distance_squared_m2": 34,
+      "status": "rejected",
+      "rejections": [
+        "school_separation"
+      ]
+    },
+    {
+      "candidate": 21,
+      "east_m": -6,
+      "north_m": -8,
+      "depth_m": 8,
+      "heading_degrees": 191,
+      "constructor_seed": 1039712782,
+      "shallowest_floor_m": 5,
+      "nearest_selected_distance_squared_m2": 234,
+      "status": "rejected",
+      "rejections": [
+        "floor_clearance"
+      ]
+    },
+    {
+      "candidate": 22,
+      "east_m": 3,
+      "north_m": 19,
+      "depth_m": 6,
+      "heading_degrees": 29,
+      "constructor_seed": 748040974,
+      "nearest_selected_distance_squared_m2": 170,
+      "status": "rejected",
+      "rejections": [
+        "outside_region"
+      ]
+    },
+    {
+      "candidate": 23,
+      "east_m": -12,
+      "north_m": 13,
+      "depth_m": 8,
+      "heading_degrees": 129,
+      "constructor_seed": 1961061780,
+      "shallowest_floor_m": 3,
+      "nearest_selected_distance_squared_m2": 677,
+      "status": "rejected",
+      "rejections": [
+        "floor_clearance"
+      ]
+    },
+    {
+      "candidate": 24,
+      "east_m": 1,
+      "north_m": 6,
+      "depth_m": 5,
+      "heading_degrees": 354,
+      "constructor_seed": 625375133,
+      "shallowest_floor_m": 9,
+      "nearest_selected_distance_squared_m2": 185,
+      "status": "eligible"
+    },
+    {
+      "candidate": 25,
+      "east_m": 18,
+      "north_m": -17,
+      "depth_m": 7,
+      "heading_degrees": 329,
+      "constructor_seed": 1809857078,
+      "nearest_selected_distance_squared_m2": 82,
+      "status": "rejected",
+      "rejections": [
+        "outside_region"
+      ]
+    },
+    {
+      "candidate": 26,
+      "east_m": -18,
+      "north_m": -17,
+      "depth_m": 5,
+      "heading_degrees": 169,
+      "constructor_seed": 157805218,
+      "nearest_selected_distance_squared_m2": 730,
+      "status": "rejected",
+      "rejections": [
+        "outside_region"
+      ]
+    },
+    {
+      "candidate": 27,
+      "east_m": 12,
+      "north_m": 19,
+      "depth_m": 8,
+      "heading_degrees": 132,
+      "constructor_seed": 1860819604,
+      "nearest_selected_distance_squared_m2": 53,
+      "status": "rejected",
+      "rejections": [
+        "outside_region",
+        "school_separation"
+      ]
+    },
+    {
+      "candidate": 28,
+      "east_m": 11,
+      "north_m": -1,
+      "depth_m": 4,
+      "heading_degrees": 244,
+      "constructor_seed": 1216681034,
+      "shallowest_floor_m": 8,
+      "nearest_selected_distance_squared_m2": 20,
+      "status": "rejected",
+      "rejections": [
+        "school_separation"
+      ]
+    },
+    {
+      "candidate": 29,
+      "east_m": 14,
+      "north_m": 4,
+      "depth_m": 1,
+      "heading_degrees": 267,
+      "constructor_seed": 527374992,
+      "shallowest_floor_m": 10,
+      "nearest_selected_distance_squared_m2": 64,
+      "status": "rejected",
+      "rejections": [
+        "surface_clearance",
+        "school_separation"
+      ]
+    },
+    {
+      "candidate": 30,
+      "east_m": 15,
+      "north_m": -3,
+      "depth_m": 9,
+      "heading_degrees": 80,
+      "constructor_seed": 1667103027,
+      "shallowest_floor_m": 8,
+      "nearest_selected_distance_squared_m2": 40,
+      "status": "rejected",
+      "rejections": [
+        "floor_clearance",
+        "school_separation"
+      ]
+    },
+    {
+      "candidate": 31,
+      "east_m": 4,
+      "north_m": -13,
+      "depth_m": 9,
+      "heading_degrees": 118,
+      "constructor_seed": 2077040512,
+      "shallowest_floor_m": 7,
+      "nearest_selected_distance_squared_m2": 34,
+      "status": "rejected",
+      "rejections": [
+        "floor_clearance",
+        "school_separation"
+      ]
+    }
+  ]
+}

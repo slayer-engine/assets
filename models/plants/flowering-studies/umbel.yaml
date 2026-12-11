@@ -1,0 +1,34 @@
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: "Yoshino blossom anatomy"
+  seed: 13
+  setting: space
+  light: none
+  set:
+    things:
+      specimen:
+        kind: yoshino-blossom
+        seed: 13
+        scale: 18
+        position: {east: {value: 0, unit: m}, north: {value: 0, unit: m}, up: {value: 1.8, unit: m}}
+  film: {width: 840, height: 570, rays: 2, exposure: 1.65, wide: 38}
+  cameras:
+    umbel:
+      location: {at: [1.58,-4.15,4.02]}
+      orientation: {look_at: [0.25,0.12,2.38]}
+  world:
+    unit: 1
+    materials:
+      stage floor: {colour: {srgb_linear: [0.19,0.23,0.207]}, source: eye}
+    boxes:
+      study stage: {material: stage floor, middle: [0,0,-0.17], size: [90,90,0.30], source: eye}
+    sky:
+      horizon: {srgb_linear: [0.19,0.23,0.207]}
+      zenith: {srgb_linear: [0.16,0.192,0.177]}
+      ground: {srgb_linear: [0.19,0.23,0.207]}
+      source: eye
+    floods:
+      diffuse sky: {colour: {srgb_linear: [0.54,0.51,0.49]}, strength: 1.3, source: eye}
+    suns:
+      broad key: {toward: [-0.58,0.61,-0.54], colour: {srgb_linear: [1.32,1.18,1.06]}, source: eye}
+      petal rim: {toward: [0.35,0.75,0.55], colour: {srgb_linear: [0.63,0.66,0.73]}, source: eye}

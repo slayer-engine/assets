@@ -1,0 +1,123 @@
+version: gadget-assembly/v1
+name: san-onofre-site
+title: San Onofre site structures
+sources:
+  - https://s3.amazonaws.com/cms.ipressroom.com/339/files/20181/eieaug1_201802270527.pdf
+  - https://www.songscommunity.com/decomm-digest/dismantlement-works-begins-on-turbine-deck
+  - https://ia.cpuc.ca.gov/Environment/info/aspen/sanonofre/deir/figs/Fig%20ES-2.pdf
+geometry-notes: "Operating-era visual reconstruction using the 2005 site plan and 2012 aerial as guides. Building sizes and placements are approximate; the shoreline is interpretive, and equipment is representative."
+drives: {inspection: {hz: 1}}
+parts:
+  - {id: site-pad, at: [0, -1, 0], solid: {kind: box, finish: asphalt, size: [360, 2, 220]}}
+  - id: unit-2
+    at: [-30, 0, 0]
+    parts:
+      - {id: containment-wall, at: [0, 18, 0], rotate-deg: [-90, 0, 0], cover: true, solid: {kind: ring, finish: concrete, radius: 20, bore: 18.8, length: 36}}
+      - {id: dome, at: [0, 36, 0], rotate-deg: [-90, 0, 0], cover: true, solid: {kind: dome, finish: concrete, radius: 20, bore: 18.8, length: 20}}
+      - id: containment-access
+        cover: true
+        parts:
+          - {id: left-rail, at: [-0.55, 17.5, 20.1], solid: {kind: box, finish: fin, size: [0.12, 35, 0.12]}}
+          - {id: right-rail, at: [0.55, 17.5, 20.1], solid: {kind: box, finish: fin, size: [0.12, 35, 0.12]}}
+          - {id: rung, at: [0, 0.7, 20.1], repeat: {count: 45, step: [0, 0.75, 0]}, solid: {kind: box, finish: steel, size: [1.1, 0.06, 0.08]}}
+      - {id: fuel-handling, at: [0, 16, -40], cover: true, solid: {kind: box, finish: concrete, size: [40.84, 32, 26.21]}}
+      - {id: turbine-hall, at: [0, 15, 55], cover: true, solid: {kind: box, finish: concrete, size: [48, 30, 56]}}
+      - id: hall-facade
+        cover: true
+        parts:
+          - {id: vertical-joint, at: [-22, 15, 83.1], repeat: {count: 12, step: [4, 0, 0]}, solid: {kind: box, finish: fin, size: [0.12, 29.5, 0.15]}}
+          - {id: window-strip, at: [-21, 22, 83.2], repeat: {count: 11, step: [4, 0, 0]}, solid: {kind: box, finish: paint, size: [2.5, 1.2, 0.12]}}
+          - {id: loading-door, at: [-13, 3, 83.25], repeat: {count: 3, step: [13, 0, 0]}, solid: {kind: box, finish: fin, size: [6, 6, 0.2]}}
+          - {id: eave, at: [0, 29.5, 83.2], solid: {kind: box, finish: fin, size: [48, 0.5, 0.4]}}
+      - id: turbine-hall-roof-equipment
+        cover: true
+        parts:
+          - {id: vent, at: [-16, 30.8, 45], rotate-deg: [-90, 0, 0], repeat: {count: 5, step: [8, 0, 0]}, solid: {kind: cylinder, finish: fin, radius: 1, length: 1.6}}
+          - {id: duct, at: [0, 31.4, 60], rotate-deg: [0, 90, 0], solid: {kind: cylinder, finish: steel, radius: 0.6, length: 38}}
+  - id: unit-3
+    at: [30, 0, 0]
+    parts:
+      - {id: containment-wall, at: [0, 18, 0], rotate-deg: [-90, 0, 0], cover: true, solid: {kind: ring, finish: concrete, radius: 20, bore: 18.8, length: 36}}
+      - {id: dome, at: [0, 36, 0], rotate-deg: [-90, 0, 0], cover: true, solid: {kind: dome, finish: concrete, radius: 20, bore: 18.8, length: 20}}
+      - id: containment-access
+        cover: true
+        parts:
+          - {id: left-rail, at: [-0.55, 17.5, 20.1], solid: {kind: box, finish: fin, size: [0.12, 35, 0.12]}}
+          - {id: right-rail, at: [0.55, 17.5, 20.1], solid: {kind: box, finish: fin, size: [0.12, 35, 0.12]}}
+          - {id: rung, at: [0, 0.7, 20.1], repeat: {count: 45, step: [0, 0.75, 0]}, solid: {kind: box, finish: steel, size: [1.1, 0.06, 0.08]}}
+      - {id: fuel-handling, at: [0, 16, -40], cover: true, solid: {kind: box, finish: concrete, size: [40.84, 32, 26.21]}}
+      - {id: turbine-hall, at: [0, 15, 55], cover: true, solid: {kind: box, finish: concrete, size: [48, 30, 56]}}
+      - id: hall-facade
+        cover: true
+        parts:
+          - {id: vertical-joint, at: [-22, 15, 83.1], repeat: {count: 12, step: [4, 0, 0]}, solid: {kind: box, finish: fin, size: [0.12, 29.5, 0.15]}}
+          - {id: window-strip, at: [-21, 22, 83.2], repeat: {count: 11, step: [4, 0, 0]}, solid: {kind: box, finish: paint, size: [2.5, 1.2, 0.12]}}
+          - {id: loading-door, at: [-13, 3, 83.25], repeat: {count: 3, step: [13, 0, 0]}, solid: {kind: box, finish: fin, size: [6, 6, 0.2]}}
+          - {id: eave, at: [0, 29.5, 83.2], solid: {kind: box, finish: fin, size: [48, 0.5, 0.4]}}
+      - id: turbine-hall-roof-equipment
+        cover: true
+        parts:
+          - {id: vent, at: [-16, 30.8, 45], rotate-deg: [-90, 0, 0], repeat: {count: 5, step: [8, 0, 0]}, solid: {kind: cylinder, finish: fin, radius: 1, length: 1.6}}
+          - {id: duct, at: [0, 31.4, 60], rotate-deg: [0, 90, 0], solid: {kind: cylinder, finish: steel, radius: 0.6, length: 38}}
+  - {id: auxiliary-building, at: [0, 10, -66], solid: {kind: box, finish: concrete, size: [115, 20, 24]}}
+  - {id: seawall, at: [0, 3, 96], solid: {kind: box, finish: fin, size: [260, 6, 2]}}
+  - {id: sloping-beach, at: [0, -1.8, 125], rotate-deg: [2, 0, 0], solid: {kind: box, finish: sand, size: [360, 1, 58]}}
+  - {id: freeway, at: [0, -0.2, -142], solid: {kind: box, finish: asphalt, size: [440, 0.5, 28]}}
+  - {id: control-building, at: [0, 8, 31], cover: true, solid: {kind: box, finish: concrete, size: [30, 16, 23]}}
+  - {id: retired-unit-one-remnant, at: [-125, 8, -10], solid: {kind: box, finish: concrete, size: [36, 16, 42]}}
+  - id: switchyard
+    at: [-55, 0, -85]
+    parts:
+      - {id: equipment-pad, at: [55, 0.2, 0], solid: {kind: box, finish: concrete, size: [132, 0.4, 25]}}
+      - id: bay
+        repeat: {count: 8, step: [15, 0, 0]}
+        parts:
+          - {id: transformer, at: [0, 2, 0], solid: {kind: box, finish: fin, size: [6, 4, 5]}}
+          - {id: post-left, at: [-4, 6, -8], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: steel, radius: 0.13, length: 12}}
+          - {id: post-right, at: [4, 6, -8], rotate-deg: [-90, 0, 0], solid: {kind: cylinder, finish: steel, radius: 0.13, length: 12}}
+          - {id: crossbar, at: [0, 12, -8], rotate-deg: [0, 90, 0], solid: {kind: cylinder, finish: steel, radius: 0.1, length: 8}}
+          - {id: insulator, at: [-2, 5, 0], rotate-deg: [-90, 0, 0], repeat: {count: 3, step: [2, 0, 0]}, solid: {kind: cylinder, finish: ceramic, radius: 0.18, length: 2}}
+  - id: storage-tanks
+    at: [120, 0, -68]
+    parts:
+      - {id: tank, at: [0, 6, 0], rotate-deg: [-90, 0, 0], repeat: {count: 4, step: [15, 0, 0]}, solid: {kind: cylinder, finish: concrete, radius: 5.5, length: 12}}
+  - id: coastal-pipe-rack
+    cover: true
+    at: [0, 0, 87]
+    parts:
+      - {id: main-pipe, at: [0, 6, 0], rotate-deg: [0, 90, 0], repeat: {count: 3, step: [0, 1.4, 0]}, solid: {kind: cylinder, finish: fin, radius: 0.48, length: 220}}
+      - {id: support, at: [-100, 3, 0], repeat: {count: 11, step: [20, 0, 0]}, solid: {kind: box, finish: steel, size: [0.35, 6, 2]}}
+  - {id: railway-bed, at: [0, 0.1, -117], solid: {kind: box, finish: fin, size: [360, 0.3, 5]}}
+  - {id: inland-ground, at: [0, -0.8, -360], solid: {kind: box, finish: sand, size: [1000, 1, 500]}}
+  - id: service-compound
+    at: [-145, 0, 35]
+    parts:
+      - {id: office, at: [0, 5, 0], solid: {kind: box, finish: concrete, size: [25, 10, 16]}}
+      - {id: warehouse, at: [0, 7, 24], solid: {kind: box, finish: concrete, size: [32, 14, 25]}}
+      - {id: service-building, at: [0, 4, 48], solid: {kind: box, finish: concrete, size: [27, 8, 17]}}
+      - {id: rooftop-vent, at: [-10, 14.6, 24], rotate-deg: [-90, 0, 0], repeat: {count: 4, step: [6, 0, 0]}, solid: {kind: cylinder, finish: fin, radius: 0.8, length: 1.2}}
+  - id: coastal-truss
+    cover: true
+    at: [0, 0, 75]
+    parts:
+      - {id: upper-beam, at: [0, 11, 0], solid: {kind: box, finish: hot, size: [158, 0.7, 0.7]}}
+      - {id: lower-beam, at: [0, 4, 0], solid: {kind: box, finish: hot, size: [158, 0.7, 0.7]}}
+      - {id: column, at: [-75, 7.5, 0], repeat: {count: 16, step: [10, 0, 0]}, solid: {kind: box, finish: hot, size: [0.6, 7, 0.7]}}
+      - {id: service-pipe, at: [0, 8.5, -1], rotate-deg: [0, 90, 0], repeat: {count: 3, step: [0, 0.8, 0]}, solid: {kind: cylinder, finish: steel, radius: 0.23, length: 150}}
+  - id: service-light-poles
+    cover: true
+    parts:
+      - {id: pole, at: [-115, 4, 76], rotate-deg: [-90, 0, 0], repeat: {count: 6, step: [46, 0, 0]}, solid: {kind: cylinder, finish: steel, radius: 0.14, length: 8}}
+      - {id: fixture, at: [-115, 8.1, 76], repeat: {count: 6, step: [46, 0, 0]}, solid: {kind: box, finish: ceramic, size: [1.2, 0.3, 0.7]}}
+  - id: pavement-markings
+    cover: true
+    parts:
+      - {id: parking-bay, at: [83, 0.03, 24], repeat: {count: 9, step: [8, 0, 0]}, solid: {kind: box, finish: ceramic, size: [0.15, 0.04, 8]}}
+      - {id: service-lane-center, at: [-105, 0.03, 91], repeat: {count: 14, step: [16, 0, 0]}, solid: {kind: box, finish: ceramic, size: [6, 0.04, 0.16]}}
+      - {id: perimeter-curb, at: [0, 0.3, 93], solid: {kind: box, finish: concrete, size: [245, 0.6, 0.45]}}
+  - id: auxiliary-building-details
+    cover: true
+    parts:
+      - {id: wall-joint, at: [-54, 10, -53.85], repeat: {count: 13, step: [9, 0, 0]}, solid: {kind: box, finish: fin, size: [0.12, 19.7, 0.12]}}
+      - {id: roof-vent, at: [-49, 20.8, -66], rotate-deg: [-90, 0, 0], repeat: {count: 8, step: [14, 0, 0]}, solid: {kind: cylinder, finish: fin, radius: 0.7, length: 1.6}}
+      - {id: roof-line, at: [0, 20.1, -63], rotate-deg: [0, 90, 0], solid: {kind: cylinder, finish: steel, radius: 0.18, length: 102}}

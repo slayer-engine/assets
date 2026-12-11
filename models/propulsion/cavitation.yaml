@@ -1,0 +1,45 @@
+# The choices behind the Alfa's authored cavitation: a trail of gas
+# spheres behind the screw, and a vapor field at the propeller tips. They
+# are what manufactory's CavitationConfig, CavitationPose and
+# PropellerFieldConfig take, key for key. All of it is chosen by eye for a
+# shot; none of it is a cavitation prediction or a fluid solution. Metres,
+# seconds and map coordinates (east, north, up); the heading is clockwise
+# degrees from north.
+cloud:
+  config:
+    count: 32
+    seed: 7052026
+    speed-mps: 20
+    trail-seconds: 1.4
+    rise-mps: 3
+    length-m: 81.4
+    screw-aft-m: 79.6
+    screw-offset-m: 0.8
+    screw-up-m: 4.75
+    spread-m: 3.4
+    radius-min-m: 0.18
+    radius-max-m: 0.6
+  pose:
+    east-m: -1500
+    north-m: 0
+    keel-up-m: -18.24
+    heading-deg: 340
+field:
+  blades: 5
+  fragment-scale-m: 0.5
+  fragment-contrast: 0
+  fragment-seed: 705
+  east-m: -1486.6954
+  north-m: -36.554
+  up-m: -55.25
+  axis-east: 0.342
+  axis-north: -0.94
+  axis-up: 0
+  tip-radius-m: 2.1
+  rpm: 300
+  slipstream-mps: 20
+  length-m: 40
+  core-radius-m: 0.2
+  density-per-m: 0.8
+  pressure-deficit-pa: 12000
+  recovery-pa-per-m: 600

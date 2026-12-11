@@ -1,0 +1,1 @@
+models-gadgets-propulsion-mazda-20b-power-unit . :: sh tools/assess.sh models/gadgets/propulsion/mazda-20b-power-unit.yaml

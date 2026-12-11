@@ -1,0 +1,1 @@
+sets-vanguard-after . :: sh tools/assess.sh sets/vanguard/after.yaml

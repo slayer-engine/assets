@@ -1,0 +1,1 @@
+models-spacecraft-prima-spacecraft-material-study . :: sh tools/assess.sh models/spacecraft/prima-spacecraft-material-study.yaml

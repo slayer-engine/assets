@@ -1,0 +1,1 @@
+sets-signs-detail-close-screen . :: sh tools/assess.sh sets/signs-detail-close-screen.yaml

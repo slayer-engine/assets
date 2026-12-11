@@ -1,0 +1,1 @@
+sets-caprica-binary-system . :: sh tools/assess.sh sets/caprica-binary/system.yaml

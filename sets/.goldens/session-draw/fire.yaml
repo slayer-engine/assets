@@ -1,0 +1,46 @@
+# One seeded fire and smoke column from doc/fire-study.yaml, on a small slab.
+"$schema": https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: fire fixture
+  setting: space
+  seed: 7
+  light: none
+  film: {width: 96, height: 64, rays: 2, wide: 38, exposure: 100}
+  cameras:
+    front: {location: {at: [0, -3.7, 0.95]}, orientation: {look_at: [0, 0, 0.90]}}
+  recipes:
+    wood fire:
+      kind: fire
+      flame:
+        radius: {value: 0.45, unit: m}
+        height: {value: 1.5, unit: m}
+        absorption: {value: 1, unit: m^-1}
+        temperature: {value: 1750, unit: K}
+        edge-temperature: {value: 900, unit: K}
+      light-cells: 3
+      smoke:
+        heat-release: {value: 40, unit: kW}
+        convective-fraction: 0.71
+        soot-yield: 0.0024
+        combustion: {value: 21, unit: MJ/kg}
+        mass-extinction: {value: 10.6, unit: m^2/g}
+        air-temperature: {value: 288, unit: K}
+        air-density: {value: 1.2, unit: kg/m^3}
+        height: {value: 2.5, unit: m}
+        albedo: 0.3
+  set:
+    things:
+      fire: {recipe: wood fire, seed: 5, east: 0, north: 0, height: {value: 0, unit: m}}
+  world:
+    unit: 1
+    materials:
+      floor: {colour: {srgb_linear: [0.34, 0.26, 0.19]}, source: eye}
+    boxes:
+      slab: {material: floor, middle: [0, 0, -0.15], size: [14, 14, 0.3], source: eye}
+    sky:
+      horizon: {srgb_linear: [0.004, 0.005, 0.009]}
+      zenith: {srgb_linear: [0.002, 0.003, 0.009]}
+      ground: {srgb_linear: [0.002, 0.002, 0.003]}
+      source: eye
+    floods:
+      fill: {colour: {srgb_linear: [0.008, 0.01, 0.016]}, strength: 1, source: eye}

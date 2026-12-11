@@ -1,0 +1,1 @@
+sets-skyglow-air . :: sh tools/assess.sh sets/skyglow-air.yaml

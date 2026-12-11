@@ -1,0 +1,39 @@
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: "Garrett T76 / TPE331 (OV-10A family)"
+  setting: space
+  light: none
+  seed: 1
+  film: {width: 920, height: 620, rays: 2, wide: 51, exposure: 1.23}
+  cameras:
+    assembled:
+      title: "Garrett T76 / TPE331 (OV-10A family) assembled"
+      location: {at: [3.3490544, 3.0578323, 1.9657493]}
+      orientation: {look_at: [0, 0.1007234, -0.06043406]}
+    cutaway:
+      title: "Garrett T76 / TPE331 (OV-10A family) cutaway"
+      location: {at: [33.566086, 3.0578323, 1.9657493]}
+      orientation: {look_at: [30.217032, 0.1007234, -0.06043406]}
+    exploded:
+      title: "Garrett T76 / TPE331 (OV-10A family) exploded"
+      location: {at: [64.821325, 4.0057603, 2.5751316]}
+      orientation: {look_at: [60.434064, 0.1007234, -0.06043406]}
+  recipes:
+    assembled: {gadget-assembly: {name: garrett-t76, component: assembled}}
+    cutaway: {gadget-assembly: {name: garrett-t76, component: cutaway}}
+    exploded: {gadget-assembly: {name: garrett-t76, component: exploded}}
+  set:
+    things:
+      assembled: {recipe: assembled, seed: 1, complexity: quick, east: 0, north: 0}
+      cutaway: {recipe: cutaway, seed: 1, complexity: quick, east: 30.217032, north: 0}
+      exploded: {recipe: exploded, seed: 1, complexity: quick, east: 60.434064, north: 0}
+  world:
+    unit: 1
+    suns:
+      key: {toward: [-1.3, 1.4, 2.0], colour: {srgb_linear: [1.65, 1.50, 1.32]}, source: eye}
+      fill: {toward: [1.5, -0.5, 1], colour: {srgb_linear: [0.70, 0.79, 0.96]}, source: eye}
+    sky:
+      horizon: {srgb_linear: [0.083, 0.095, 0.118]}
+      zenith: {srgb_linear: [0.083, 0.095, 0.118]}
+      ground: {srgb_linear: [0.083, 0.095, 0.118]}
+      source: eye

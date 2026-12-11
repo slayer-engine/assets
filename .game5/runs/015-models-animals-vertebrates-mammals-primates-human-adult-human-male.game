@@ -1,0 +1,1 @@
+models-animals-vertebrates-mammals-primates-human-adult-human-male . :: sh tools/assess.sh models/animals/vertebrates/mammals/primates/human/adult-human-male.yaml

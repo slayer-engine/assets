@@ -1,0 +1,1 @@
+sets-terraces-groningen . :: sh tools/assess.sh sets/terraces-groningen.yaml

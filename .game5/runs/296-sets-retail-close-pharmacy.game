@@ -1,0 +1,1 @@
+sets-retail-close-pharmacy . :: sh tools/assess.sh sets/retail-close-pharmacy.yaml

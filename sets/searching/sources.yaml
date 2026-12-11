@@ -1,0 +1,25 @@
+sources:
+  - key: usgs-kilauea-2019-dem
+    title: "Digital elevation model of Kīlauea Volcano, 2019: the 1 m dem, zipped geotiff"
+    by: "Mosbrucker, Zoeller, Ramsey"
+    year: 2020
+    from: "https://www.sciencebase.gov/catalog/file/get/5eb19f3882cefae35a29c363?name=kil_2019dem.zip"
+    doi: 10.5066/P9F1ZU8O
+    licence: "a us government work (usgs). its readme: a derived product names it as its source, a change to it is described, nothing implies usgs approved a change; acknowledgement appreciated. sciencebase lists it cc0 1.0"
+    sha256: afdc2953435f3bf635d1fc9cce288cebe372575c1e06bf276c1ce41b3114b287
+    bytes: 1821440309
+    fetched: 2026-10-16
+    # the one member the sets read, unpacked to unpacked/ and then its path
+    unpack:
+      member: kil_2019dem/kil_2019dem.tif
+      sha256: 696a6ef3084bd871df8e51464c3b03084a47ad8625c5a32c094d613a20a959c4
+      bytes: 1931428216
+  - key: svs-moon-kit-color
+    title: "CGI Moon Kit: the lroc wac colour mosaic, 4k, 16-bit srgb"
+    by: "nasa's scientific visualization studio (ernie wright); lroc, nasa/gsfc/arizona state university"
+    year: 2019
+    from: https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_16bit_srgb_4k.tif
+    licence: "nasa content: credit nasa's svs and lroc (nasa/gsfc/asu), no endorsement implied, per nasa's media usage guidelines"
+    sha256: 9731fa8af425b6c2f88f277ecca82bf8c603f3743894f64ed7b25c5bfefa22ff
+    bytes: 61891324
+    fetched: 2026-10-16

@@ -1,0 +1,1 @@
+sets-village-block . :: sh tools/assess.sh sets/village-block.yaml

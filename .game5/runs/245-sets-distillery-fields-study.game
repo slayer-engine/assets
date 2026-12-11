@@ -1,0 +1,1 @@
+sets-distillery-fields-study . :: sh tools/assess.sh sets/distillery/fields-study.yaml

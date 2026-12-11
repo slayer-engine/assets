@@ -1,0 +1,1 @@
+sets-retail-sheet-a . :: sh tools/assess.sh sets/retail-sheet-a.yaml

@@ -1,0 +1,7 @@
+"$schema": https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {set: working-system-populated-epoch.yaml}
+renderer: cpu
+camera: {name: caprica-underwater-epoch}
+film: {width: 200, height: 112, rays: 1, exposure: 0.02}
+outputs:
+  picture: ../../out/caprica-water-epoch/caprica-underwater-epoch.png

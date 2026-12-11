@@ -1,0 +1,1 @@
+sets-terraces-portofino . :: sh tools/assess.sh sets/terraces-portofino.yaml

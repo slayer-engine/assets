@@ -1,0 +1,6 @@
+"$schema": https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {set: shoals.yaml}
+camera: {name: shoal-approach}
+film: {width: 320, height: 180, rays: 1}
+outputs:
+  picture: ../../../out/caprica-population/shoals-preview.png

@@ -1,0 +1,1 @@
+models-gadgets-afterburner-study . :: sh tools/assess.sh models/gadgets/afterburner-study.yaml

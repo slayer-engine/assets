@@ -1,0 +1,1 @@
+sets-distillery-buildings-study . :: sh tools/assess.sh sets/distillery/buildings-study.yaml

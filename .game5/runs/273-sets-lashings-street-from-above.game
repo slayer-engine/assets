@@ -1,0 +1,1 @@
+sets-lashings-street-from-above . :: sh tools/assess.sh sets/lashings-street-from-above.yaml

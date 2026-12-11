@@ -1,0 +1,1 @@
+sets-caprica-binary-azure-flock-plain-gpu-v2 . :: sh tools/assess.sh sets/caprica-binary/azure-flock-plain-gpu-v2.yaml

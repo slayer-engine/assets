@@ -1,0 +1,9 @@
+# vim: set filetype=game et ai ts=4 wrap
+
+
+# what is this for?
+#
+# the shared data of the slayer engine: scenes, models and rigs.
+name assets
+# slayer's assess on the big tidal basin sets is slow.
+timeout 30m

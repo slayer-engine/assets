@@ -1,0 +1,1 @@
+sets-caprica-binary-azure-flock-preview-job . :: sh tools/assess.sh sets/caprica-binary/azure-flock-preview-job.yaml

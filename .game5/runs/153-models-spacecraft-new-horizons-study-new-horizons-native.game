@@ -1,0 +1,1 @@
+models-spacecraft-new-horizons-study-new-horizons-native . :: sh tools/assess.sh models/spacecraft/new-horizons-study/new-horizons-native.yaml

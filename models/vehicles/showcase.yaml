@@ -1,0 +1,185 @@
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: Vehicle constructor studies
+  setting: space
+  light: none
+  seed: 5
+  film: {width: 832, height: 560, rays: 1, wide: 40, exposure: 1.07}
+  cameras:
+    ariel-atom-4-chassis:
+      title: "Ariel Atom 4 chassis"
+      location: {at: [-3.8435,4.1929,2.9622]}
+      orientation: {look_at: [0.1,0.1,0.37]}
+    dallara-f312-chassis:
+      title: "Dallara F312 Formula 3 chassis"
+      location: {at: [310.2533,5.1782,3.4267]}
+      orientation: {look_at: [315.11,0.11,0.29]}
+    shadow-mk1:
+      title: "Shadow Mk I"
+      location: {at: [625.8249,4.5546,3.0694]}
+      orientation: {look_at: [630.07,0.08,0.425]}
+    auto-union-type-c:
+      title: "Auto Union Type C"
+      location: {at: [940.4856,4.9248,3.3615]}
+      orientation: {look_at: [945.09,0.09,0.33]}
+    fiat-s76:
+      title: "Fiat S76"
+      location: {at: [1255.0937,5.3523,3.8764]}
+      orientation: {look_at: [1260.14,0.14,0.62]}
+    packard-bentley-mavis:
+      title: "Packard-Bentley Mavis"
+      location: {at: [1569.7665,5.7093,4.161]}
+      orientation: {look_at: [1575.12,0.12,0.68]}
+    f-104:
+      title: "Lockheed F-104"
+      location: {at: [1873.968,16.7,12.124]}
+      orientation: {look_at: [1890,0,1.77]}
+    xb-70:
+      title: "North American XB-70"
+      location: {at: [2164.392,53.58,50.398]}
+      orientation: {look_at: [2205,0,4.15]}
+    x-1:
+      title: "Bell X-1"
+      location: {at: [2510.9568,9.42,7.1904]}
+      orientation: {look_at: [2520,0,1.35]}
+    x-15:
+      title: "North American X-15"
+      location: {at: [2820.168,15.45,11.229]}
+      orientation: {look_at: [2835,0,1.65]}
+    x-31:
+      title: "X-31 Enhanced Fighter Maneuverability demonstrator"
+      location: {at: [3137.3184,13.21,9.8802]}
+      orientation: {look_at: [3150,0,1.69]}
+    su-57:
+      title: "Sukhoi Su-57"
+      location: {at: [3445.704,20.1,14.152]}
+      orientation: {look_at: [3465,0,1.69]}
+    su-34:
+      title: "Sukhoi Su-34"
+      location: {at: [3757.5936,23.34,16.2608]}
+      orientation: {look_at: [3780,0,1.79]}
+    yf-23:
+      title: "Northrop–McDonnell Douglas YF-23"
+      location: {at: [4080.204,19.5225,18.581]}
+      orientation: {look_at: [4095,0,1.73]}
+    f-22:
+      title: "Lockheed Martin F-22"
+      location: {at: [4391.8368,18.92,13.5104]}
+      orientation: {look_at: [4410,0,1.78]}
+    f-15:
+      title: "McDonnell Douglas F-15"
+      location: {at: [4706.3472,19.43,13.8966]}
+      orientation: {look_at: [4725,0,1.85]}
+    f-14:
+      title: "Grumman F-14"
+      location: {at: [5016.9154,24.0465,16.6888]}
+      orientation: {look_at: [5039.45,-0.66,1.78]}
+    mig-29:
+      title: "Mikoyan MiG-29"
+      location: {at: [5338.3728,17.32,12.3484]}
+      orientation: {look_at: [5355,0,1.61]}
+    ka-50:
+      title: "Kamov Ka-50"
+      location: {at: [5655.8966,18.6086,18.4922]}
+      orientation: {look_at: [5669.94,-0.06,2.01]}
+    ah-1z:
+      title: "Bell AH-1Z"
+      location: {at: [5970.8016,18.734,18.3604]}
+      orientation: {look_at: [5984.88,-0.12,1.82]}
+    mh-53e:
+      title: "Sikorsky MH-53E Sea Dragon"
+      location: {at: [6276.6828,30.7658,29.9657]}
+      orientation: {look_at: [6300.33,0.39,3.41]}
+    a380-800:
+      title: "Airbus A380-800"
+      location: {at: [6518.232,100.8,69.496]}
+      orientation: {look_at: [6612,-3.3,7]}
+    747-8:
+      title: "Boeing 747-8"
+      location: {at: [6837.7075,96.346,66.1056]}
+      orientation: {look_at: [6927.4,-3.44,6.5]}
+    caspian-sea-monster:
+      title: "Alexeyev KM Caspian Sea Monster"
+      location: {at: [7168.1616,101.384,96.2104]}
+      orientation: {look_at: [7245,0,8.7]}
+    tern-utility-twin:
+      title: "Tern utility twin"
+      location: {at: [7542.72,18,13.06]}
+      orientation: {look_at: [7560,0,1.9]}
+    km-banks:
+      title: KM forward and tail engine banks
+      location: {at: [7190.47,95.43,122.38]}
+      orientation: {look_at: [7245,1,8]}
+  recipes:
+    ariel-atom-4-chassis: {vehicle: {kind: ariel-atom-4-chassis}}
+    dallara-f312-chassis: {vehicle: {kind: dallara-f312-chassis}}
+    shadow-mk1: {vehicle: {kind: shadow-mk1}}
+    auto-union-type-c: {vehicle: {kind: auto-union-type-c}}
+    fiat-s76: {vehicle: {kind: fiat-s76}}
+    packard-bentley-mavis: {vehicle: {kind: packard-bentley-mavis}}
+    f-104: {vehicle: {kind: f-104}}
+    xb-70: {vehicle: {kind: xb-70}}
+    x-1: {vehicle: {kind: x-1}}
+    x-15: {vehicle: {kind: x-15}}
+    x-31: {vehicle: {kind: x-31}}
+    su-57: {vehicle: {kind: su-57}}
+    su-34: {vehicle: {kind: su-34}}
+    yf-23: {vehicle: {kind: yf-23}}
+    f-22: {vehicle: {kind: f-22}}
+    f-15: {vehicle: {kind: f-15}}
+    f-14: {vehicle: {kind: f-14}}
+    mig-29: {vehicle: {kind: mig-29}}
+    ka-50: {vehicle: {kind: ka-50}}
+    ah-1z: {vehicle: {kind: ah-1z}}
+    mh-53e: {vehicle: {kind: mh-53e}}
+    a380-800: {vehicle: {kind: a380-800}}
+    747-8: {vehicle: {kind: 747-8}}
+    caspian-sea-monster: {vehicle: {kind: caspian-sea-monster}}
+    tern-utility-twin: {vehicle: {file: tern-utility-twin.yaml}}
+  set:
+    things:
+      ariel-atom-4-chassis: {recipe: ariel-atom-4-chassis, seed: 5, complexity: quick, east: 0, north: 0}
+      dallara-f312-chassis: {recipe: dallara-f312-chassis, seed: 5, complexity: quick, east: 315, north: 0}
+      shadow-mk1: {recipe: shadow-mk1, seed: 5, complexity: quick, east: 630, north: 0}
+      auto-union-type-c: {recipe: auto-union-type-c, seed: 5, complexity: quick, east: 945, north: 0}
+      fiat-s76: {recipe: fiat-s76, seed: 5, complexity: quick, east: 1260, north: 0}
+      packard-bentley-mavis: {recipe: packard-bentley-mavis, seed: 5, complexity: quick, east: 1575, north: 0}
+      f-104: {recipe: f-104, seed: 5, complexity: quick, east: 1890, north: 0}
+      xb-70: {recipe: xb-70, seed: 5, complexity: quick, east: 2205, north: 0}
+      x-1: {recipe: x-1, seed: 5, complexity: quick, east: 2520, north: 0}
+      x-15: {recipe: x-15, seed: 5, complexity: quick, east: 2835, north: 0}
+      x-31: {recipe: x-31, seed: 5, complexity: quick, east: 3150, north: 0}
+      su-57: {recipe: su-57, seed: 5, complexity: quick, east: 3465, north: 0}
+      su-34: {recipe: su-34, seed: 5, complexity: quick, east: 3780, north: 0}
+      yf-23: {recipe: yf-23, seed: 5, complexity: quick, east: 4095, north: 0}
+      f-22: {recipe: f-22, seed: 5, complexity: quick, east: 4410, north: 0}
+      f-15: {recipe: f-15, seed: 5, complexity: quick, east: 4725, north: 0}
+      f-14: {recipe: f-14, seed: 5, complexity: quick, east: 5040, north: 0}
+      mig-29: {recipe: mig-29, seed: 5, complexity: quick, east: 5355, north: 0}
+      ka-50: {recipe: ka-50, seed: 5, complexity: quick, east: 5670, north: 0}
+      ah-1z: {recipe: ah-1z, seed: 5, complexity: quick, east: 5985, north: 0}
+      mh-53e: {recipe: mh-53e, seed: 5, complexity: quick, east: 6300, north: 0}
+      a380-800: {recipe: a380-800, seed: 5, complexity: quick, east: 6615, north: 0}
+      747-8: {recipe: 747-8, seed: 5, complexity: quick, east: 6930, north: 0}
+      caspian-sea-monster: {recipe: caspian-sea-monster, seed: 5, complexity: quick, east: 7245, north: 0}
+      tern-utility-twin: {recipe: tern-utility-twin, seed: 5, complexity: quick, east: 7560, north: 0}
+  world:
+    unit: 1
+    suns:
+      key:
+        toward: [-1.1, 1.35, 1.50]
+        colour: {srgb_linear: [2.15, 1.85, 1.58]}
+        source: eye
+      fill:
+        toward: [1.51, 0.41, 0.85]
+        colour: {srgb_linear: [0.80, 1.01, 1.29]}
+        source: eye
+      edge:
+        toward: [0.43, -1.96, 1.70]
+        colour: {srgb_linear: [1.21, 1.22, 1.40]}
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.061, 0.086, 0.125]}
+      zenith: {srgb_linear: [0.024, 0.039, 0.069]}
+      ground: {srgb_linear: [0.061, 0.086, 0.125]}
+      source: eye

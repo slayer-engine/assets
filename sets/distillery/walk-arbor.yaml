@@ -1,0 +1,132 @@
+# Metres. The arbor over the whole walk from the arrival court down to the
+# valley floor: over each of the hillside stair's eight flights and each of
+# the lower walk's four, in the stair's own frame (x east from its foot, y
+# up, z south), each flight's arbor turned and set where that flight is.
+#
+# Each flight's arbor is the old arbor's (arbor.yaml), pitched with the
+# flight: oak posts 0.15 m square on both edges of the walk, 1.6 m off its
+# middle, no more than 2.5 m apart; a beam along each side, rafters every
+# 0.5 m across and nine purlins along, all on the flight's pitch. The pitch
+# is the line from the flight's first tread to its last, raised until no
+# tread stands over it; the posts stand 2.6 m over that line and run 2.5 m
+# under it into the ground beside the treads. A post comes no nearer than
+# 1.33 m to another flight's middle, so it stands off that flight's treads
+# (1.175 m each side) by more than its own half diagonal, nor within a
+# landing; where the flights turn, the roof runs on 1.6 m past the end
+# posts over the landing. All of it computed from hillside-stair.yaml and
+# lower-walk.yaml; the sizes are arbor.yaml's.
+version: gadget-assembly/v1
+name: distillery-walk-arbor
+title: "The arbor over the walk, stair and lower walk"
+sources:
+  - "https://en.wikipedia.org/wiki/Pergola"
+geometry-notes: "The old arbor's posts, beams, rafters and purlins, pitched with each flight of the walk. Post spacing at most 2.5 m, picked as arbor.yaml's; posts 5.1 m long, 2.5 m of it under the walk's line, picked so a post reaches the ground beside a tread that stands under the line."
+parts:
+  - id: over-stair-1
+    at: [0.1000, 0.2000, -0.2000]
+    rotate-deg: [0, 65.2389, 0]
+    parts:
+      - {id: posts, at: [1.6000, 1.2346, -1.6], repeat: {count: 11, step: [2.4212, 0.7269, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: posts-across, at: [1.6000, 1.2346, 1.6], repeat: {count: 11, step: [2.4212, 0.7269, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: beams, at: [14.2061, 7.6489, -1.6], rotate-deg: [0, 0, 16.7098], repeat: {count: 2, step: [0, 0, 3.2]}, solid: {kind: box, finish: weathered-oak, size: [33.0059, 0.16, 0.1]}}
+      - {id: rafters, at: [-1.6000, 3.0439, 0], repeat: {count: 64, step: [0.5, 0.1501, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.06, 0.12, 3.8]}}
+      - {id: purlins, at: [14.2061, 7.8889, -1.6], rotate-deg: [0, 0, 16.7098], repeat: {count: 9, step: [0, 0, 0.4]}, solid: {kind: box, finish: weathered-oak, size: [33.0059, 0.04, 0.04]}}
+  - id: over-stair-2
+    at: [12.0000, 8.4000, -26.0000]
+    rotate-deg: [0, -56.8887, 0]
+    parts:
+      - {id: posts, at: [2.6000, 0.7155, -1.6], repeat: {count: 10, step: [2.4732, 0.6434, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: posts-across, at: [2.6000, 0.7155, 1.6], repeat: {count: 10, step: [2.4732, 0.6434, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: beams, at: [13.7295, 6.2407, -1.6], rotate-deg: [0, 0, 14.5818], repeat: {count: 2, step: [0, 0, 3.2]}, solid: {kind: box, finish: weathered-oak, size: [31.6795, 0.16, 0.1]}}
+      - {id: rafters, at: [-1.6000, 2.3929, 0], repeat: {count: 62, step: [0.5, 0.1301, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.06, 0.12, 3.8]}}
+      - {id: purlins, at: [13.7295, 6.4807, -1.6], rotate-deg: [0, 0, 14.5818], repeat: {count: 9, step: [0, 0, 0.4]}, solid: {kind: box, finish: weathered-oak, size: [31.6795, 0.04, 0.04]}}
+  - id: over-stair-3
+    at: [27.0000, 15.0000, -3.0000]
+    rotate-deg: [0, 64.1790, 0]
+    parts:
+      - {id: posts, at: [2.6000, 1.5701, -1.6], repeat: {count: 13, step: [2.4032, 1.1493, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: posts-across, at: [2.6000, 1.5701, 1.6], repeat: {count: 13, step: [2.4032, 1.1493, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: beams, at: [17.2192, 11.1915, -1.6], rotate-deg: [0, 0, 25.5590], repeat: {count: 2, step: [0, 0, 3.2]}, solid: {kind: box, finish: weathered-oak, size: [41.7211, 0.16, 0.1]}}
+      - {id: rafters, at: [-1.6000, 2.3315, 0], repeat: {count: 76, step: [0.5, 0.2391, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.06, 0.12, 3.8]}}
+      - {id: purlins, at: [17.2192, 11.4315, -1.6], rotate-deg: [0, 0, 25.5590], repeat: {count: 9, step: [0, 0, 0.4]}, solid: {kind: box, finish: weathered-oak, size: [41.7211, 0.04, 0.04]}}
+  - id: over-stair-4
+    at: [42.0000, 30.4000, -34.0000]
+    rotate-deg: [0, -63.4349, 0]
+    parts:
+      - {id: posts, at: [3.0000, 0.8853, -1.6], repeat: {count: 13, step: [2.2951, 0.7838, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: posts-across, at: [3.0000, 0.8853, 1.6], repeat: {count: 13, step: [2.2951, 0.7838, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: beams, at: [16.7705, 8.2182, -1.6], rotate-deg: [0, 0, 18.8559], repeat: {count: 2, step: [0, 0, 3.2]}, solid: {kind: box, finish: weathered-oak, size: [38.8246, 0.16, 0.1]}}
+      - {id: rafters, at: [-1.6000, 2.0843, 0], repeat: {count: 74, step: [0.5, 0.1708, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.06, 0.12, 3.8]}}
+      - {id: purlins, at: [16.7705, 8.4582, -1.6], rotate-deg: [0, 0, 18.8559], repeat: {count: 9, step: [0, 0, 0.4]}, solid: {kind: box, finish: weathered-oak, size: [38.8246, 0.04, 0.04]}}
+  - id: over-stair-5
+    at: [57.0000, 41.1000, -4.0000]
+    rotate-deg: [0, 64.1336, 0]
+    parts:
+      - {id: posts, at: [3.0000, 0.4863, -1.6], repeat: {count: 14, step: [2.3903, 0.8260, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: posts-across, at: [3.0000, 0.4863, 1.6], repeat: {count: 14, step: [2.3903, 0.8260, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: beams, at: [18.3371, 8.4164, -1.6], rotate-deg: [0, 0, 19.0638], repeat: {count: 2, step: [0, 0, 3.2]}, solid: {kind: box, finish: weathered-oak, size: [42.1880, 0.16, 0.1]}}
+      - {id: rafters, at: [-1.6000, 1.6666, 0], repeat: {count: 80, step: [0.5, 0.1728, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.06, 0.12, 3.8]}}
+      - {id: purlins, at: [18.3371, 8.6564, -1.6], rotate-deg: [0, 0, 19.0638], repeat: {count: 9, step: [0, 0, 0.4]}, solid: {kind: box, finish: weathered-oak, size: [42.1880, 0.04, 0.04]}}
+  - id: over-stair-6
+    at: [73.0000, 52.7000, -37.0000]
+    rotate-deg: [0, -56.9761, 0]
+    parts:
+      - {id: posts, at: [2.6000, 1.4706, -1.6], repeat: {count: 9, step: [2.4192, 0.8591, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: posts-across, at: [2.6000, 1.4706, 1.6], repeat: {count: 9, step: [2.4192, 0.8591, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: beams, at: [11.9269, 7.4129, -1.6], rotate-deg: [0, 0, 19.5514], repeat: {count: 2, step: [0, 0, 3.2]}, solid: {kind: box, finish: weathered-oak, size: [28.7090, 0.16, 0.1]}}
+      - {id: rafters, at: [-1.6000, 2.7491, 0], repeat: {count: 55, step: [0.5, 0.1776, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.06, 0.12, 3.8]}}
+      - {id: purlins, at: [11.9269, 7.6529, -1.6], rotate-deg: [0, 0, 19.5514], repeat: {count: 9, step: [0, 0, 0.4]}, solid: {kind: box, finish: weathered-oak, size: [28.7090, 0.04, 0.04]}}
+  - id: over-stair-7
+    at: [86.0000, 60.4000, -17.0000]
+    rotate-deg: [0, 49.3987, 0]
+    parts:
+      - {id: posts, at: [1.9000, 0.7903, -1.6], repeat: {count: 7, step: [2.4898, 0.6512, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: posts-across, at: [1.9000, 0.7903, 1.6], repeat: {count: 7, step: [2.4898, 0.6512, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: beams, at: [9.2195, 5.3348, -1.6], rotate-deg: [0, 0, 14.6578], repeat: {count: 2, step: [0, 0, 3.2]}, solid: {kind: box, finish: weathered-oak, size: [22.3670, 0.16, 0.1]}}
+      - {id: rafters, at: [-1.6000, 2.6449, 0], repeat: {count: 44, step: [0.5, 0.1308, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.06, 0.12, 3.8]}}
+      - {id: purlins, at: [9.2195, 5.5748, -1.6], rotate-deg: [0, 0, 14.6578], repeat: {count: 9, step: [0, 0, 0.4]}, solid: {kind: box, finish: weathered-oak, size: [22.3670, 0.04, 0.04]}}
+  - id: over-stair-8
+    at: [98.0000, 64.7000, -31.0000]
+    rotate-deg: [0, -9.4623, 0]
+    parts:
+      - {id: posts, at: [1.6000, 0.8002, -1.6], repeat: {count: 2, step: [1.9926, 1.7666, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: posts-across, at: [1.6000, 0.8002, 1.6], repeat: {count: 2, step: [1.9926, 1.7666, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: beams, at: [2.5963, 4.3135, -1.6], rotate-deg: [0, 0, 41.5582], repeat: {count: 2, step: [0, 0, 3.2]}, solid: {kind: box, finish: weathered-oak, size: [11.2159, 0.16, 0.1]}}
+      - {id: rafters, at: [-1.6000, 0.7333, 0], repeat: {count: 17, step: [0.5, 0.4433, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.06, 0.12, 3.8]}}
+      - {id: purlins, at: [2.5963, 4.5535, -1.6], rotate-deg: [0, 0, 41.5582], repeat: {count: 9, step: [0, 0, 0.4]}, solid: {kind: box, finish: weathered-oak, size: [11.2159, 0.04, 0.04]}}
+  - id: over-lower-1
+    at: [-9.9000, 0.0000, 31.0000]
+    rotate-deg: [0, 180.0000, 0]
+    parts:
+      - {id: posts, at: [1.6000, -0.4786, -1.6], repeat: {count: 9, step: [2.4000, -1.0929, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: posts-across, at: [1.6000, -0.4786, 1.6], repeat: {count: 9, step: [2.4000, -1.0929, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: beams, at: [11.2000, -2.2200, -1.6], rotate-deg: [0, 0, -24.4825], repeat: {count: 2, step: [0, 0, 3.2]}, solid: {kind: box, finish: weathered-oak, size: [28.1291, 0.16, 0.1]}}
+      - {id: rafters, at: [-1.6000, 3.7486, 0], repeat: {count: 52, step: [0.5, -0.2277, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.06, 0.12, 3.8]}}
+      - {id: purlins, at: [11.2000, -1.9800, -1.6], rotate-deg: [0, 0, -24.4825], repeat: {count: 9, step: [0, 0, 0.4]}, solid: {kind: box, finish: weathered-oak, size: [28.1291, 0.04, 0.04]}}
+  - id: over-lower-2
+    at: [-32.3000, 0.0000, 31.0000]
+    rotate-deg: [0, 180.0000, 0]
+    parts:
+      - {id: posts, at: [1.6000, -10.9140, -1.6], repeat: {count: 24, step: [2.4696, -1.4879, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: posts-across, at: [1.6000, -10.9140, 1.6], repeat: {count: 24, step: [2.4696, -1.4879, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: beams, at: [30.0000, -25.3950, -1.6], rotate-deg: [0, 0, -31.0690], repeat: {count: 2, step: [0, 0, 3.2]}, solid: {kind: box, finish: weathered-oak, size: [73.7846, 0.16, 0.1]}}
+      - {id: rafters, at: [-1.6000, -6.2160, 0], repeat: {count: 127, step: [0.5, -0.3012, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.06, 0.12, 3.8]}}
+      - {id: purlins, at: [30.0000, -25.1550, -1.6], rotate-deg: [0, 0, -31.0690], repeat: {count: 9, step: [0, 0, 0.4]}, solid: {kind: box, finish: weathered-oak, size: [73.7846, 0.04, 0.04]}}
+  - id: over-lower-3
+    at: [-92.3000, 0.0000, 31.0000]
+    rotate-deg: [0, 180.0000, 0]
+    parts:
+      - {id: posts, at: [1.6000, -46.5080, -1.6], repeat: {count: 32, step: [2.4774, -0.6317, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: posts-across, at: [1.6000, -46.5080, 1.6], repeat: {count: 32, step: [2.4774, -0.6317, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: beams, at: [40.0000, -53.6700, -1.6], rotate-deg: [0, 0, -14.3056], repeat: {count: 2, step: [0, 0, 3.2]}, solid: {kind: box, finish: weathered-oak, size: [85.8624, 0.16, 0.1]}}
+      - {id: rafters, at: [-1.6000, -42.9220, 0], repeat: {count: 167, step: [0.5, -0.1275, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.06, 0.12, 3.8]}}
+      - {id: purlins, at: [40.0000, -53.4300, -1.6], rotate-deg: [0, 0, -14.3056], repeat: {count: 9, step: [0, 0, 0.4]}, solid: {kind: box, finish: weathered-oak, size: [85.8624, 0.04, 0.04]}}
+  - id: over-lower-4
+    at: [-172.3000, 0.0000, 31.0000]
+    rotate-deg: [0, 180.0000, 0]
+    parts:
+      - {id: posts, at: [1.6000, -66.8240, -1.6], repeat: {count: 16, step: [2.4533, -0.4968, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: posts-across, at: [1.6000, -66.8240, 1.6], repeat: {count: 16, step: [2.4533, -0.4968, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.15, 5.1, 0.15]}}
+      - {id: beams, at: [20.0000, -67.9200, -1.6], rotate-deg: [0, 0, -11.4476], repeat: {count: 2, step: [0, 0, 3.2]}, solid: {kind: box, finish: weathered-oak, size: [44.0768, 0.16, 0.1]}}
+      - {id: rafters, at: [-1.6000, -63.4060, 0], repeat: {count: 87, step: [0.5, -0.1013, 0]}, solid: {kind: box, finish: weathered-oak, size: [0.06, 0.12, 3.8]}}
+      - {id: purlins, at: [20.0000, -67.6800, -1.6], rotate-deg: [0, 0, -11.4476], repeat: {count: 9, step: [0, 0, 0.4]}, solid: {kind: box, finish: weathered-oak, size: [44.0768, 0.04, 0.04]}}

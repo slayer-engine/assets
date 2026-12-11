@@ -1,0 +1,1 @@
+models-gadgets-propulsion-ns-savannah . :: sh tools/assess.sh models/gadgets/propulsion/ns-savannah.yaml

@@ -1,0 +1,1 @@
+sets-portofino-detail . :: sh tools/assess.sh sets/portofino-detail.yaml

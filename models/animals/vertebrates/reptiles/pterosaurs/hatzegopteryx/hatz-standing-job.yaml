@@ -1,0 +1,8 @@
+"$schema": https://github.com/janearc/slayer/schemas/job-v1.json
+scene: {set: hatz-standing.yaml}
+renderer: cpu
+film: {width: 960, height: 640, rays: 2}
+camera: {name: quarter}
+outputs:
+  picture: ../../out/hatz-standing/proof.png
+  raw: ../../out/hatz-standing/light.pfm

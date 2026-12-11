@@ -1,0 +1,33 @@
+version: gadget-assembly/v1
+name: distillery-upper-yard
+title: "Yard, entrances and landings on the distillery shelf"
+sources:
+  - "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N62_00_W008_00_DEM/Copernicus_DSM_COG_10_N62_00_W008_00_DEM.tif"
+geometry-notes: "The lower stair ends at the upper court. The stillhouse porch, warehouse loading apron and tasting-room and cooperage paths rise from surveyed shelf levels. Heights are in metres."
+parts:
+  - {id: arrival-court, at: [108, 64.8, -32.9], rotate-deg: [0, 0, 0], solid: {kind: box, finish: concrete, size: [10, 7, 10]}}
+  - {id: stillhouse-door-approach, at: [105.35, 68.125, -26.35], rotate-deg: [0, 0, 0], solid: {kind: box, finish: concrete, size: [3.4, 0.35, 4.05]}}
+  - {id: stillhouse-threshold, at: [105.2, 68.26, -25.24], rotate-deg: [0, -13, 0], solid: {kind: box, finish: concrete, size: [3.2, 0.48, 1.03]}}
+  - {id: porch-post-west, at: [104.05, 70.32, -27.27], solid: {kind: box, finish: weathered-oak, size: [0.18, 3.65, 0.18]}}
+  - {id: porch-post-east, at: [107.75, 70.32, -27.27], solid: {kind: box, finish: weathered-oak, size: [0.18, 3.65, 0.18]}}
+  - {id: porch-roof, at: [105.52, 72.14, -26.34], rotate-deg: [9, 0, 0], solid: {kind: box, finish: dark, size: [4.65, 0.16, 3.3]}}
+  - {id: porch-fascia, at: [105.9, 72.11, -27.87], solid: {kind: box, finish: weathered-oak, size: [4.65, 0.26, 0.12]}}
+  - {id: warehouse-yard-steps, at: [102.2, 67.37, -38.085], rotate-deg: [0, 90, 0], repeat: {count: 10, step: [0, -0.18, -0.47]}, solid: {kind: box, finish: concrete, size: [0.49, 1.5, 2.7]}}
+  - {id: warehouse-link, at: [102.2, 64.25, -46.2], rotate-deg: [0, 90, 0], solid: {kind: box, finish: concrete, size: [7.5, 4.5, 2.7]}}
+  - {id: loading-walk, at: [100.1, 66.03, -54.95], rotate-deg: [0, 103, 0], solid: {kind: box, finish: concrete, size: [14, 1, 3.4]}}
+  - {id: warehouse-door-apron, at: [98.8, 65.15, -62.62], rotate-deg: [0, -13, 0], solid: {kind: box, finish: concrete, size: [6, 3.1, 5.8]}}
+  - {id: warehouse-canopy, at: [98.31, 70.98, -62.76], rotate-deg: [0, -13, 7], solid: {kind: box, finish: dark, size: [3.9, 0.16, 5.6]}}
+  - {id: warehouse-canopy-post-south, at: [96.71, 68.78, -60.38], solid: {kind: box, finish: weathered-oak, size: [0.17, 4.15, 0.17]}}
+  - {id: warehouse-canopy-post-north, at: [97.76, 68.78, -65.13], solid: {kind: box, finish: weathered-oak, size: [0.17, 4.15, 0.17]}}
+  - {id: planter-south-wall, at: [105.6, 68.535, -29.9], rotate-deg: [0, 0, 0], solid: {kind: box, finish: casting, size: [4.1, 0.47, 1.12]}}
+  - {id: planter-south-soil, at: [105.6, 68.765, -29.9], rotate-deg: [0, 0, 0], solid: {kind: box, finish: sand, size: [3.86, 0.05, 0.86]}}
+  - {id: planter-north-wall, at: [105.6, 68.535, -36.7], rotate-deg: [0, 0, 0], solid: {kind: box, finish: casting, size: [4.1, 0.47, 1.12]}}
+  - {id: planter-north-soil, at: [105.6, 68.765, -36.7], rotate-deg: [0, 0, 0], solid: {kind: box, finish: sand, size: [3.86, 0.05, 0.86]}}
+  - {id: tasting-room-base, at: [122, 69.5, -35], rotate-deg: [0, -13, 0], solid: {kind: box, finish: asphalt, size: [8.4, 8, 12.4]}}
+  - {id: tasting-room-steps, at: [111.3146, 66.4733, -31.6889], rotate-deg: [0, 37.8145, 0], repeat: {count: 30, step: [0.2291, 0.1733, -0.1778]}, solid: {kind: box, finish: concrete, size: [0.31, 4, 2.25]}}
+  - {id: tasting-room-door-apron, at: [118.16, 71.45, -36.85], rotate-deg: [0, -13, 0], solid: {kind: box, finish: concrete, size: [0.88, 4.1, 3]}}
+  - {id: cooperage-base, at: [112.6, 61.3, -87.4], rotate-deg: [0, -13, 0], solid: {kind: box, finish: asphalt, size: [10.5, 11, 15.4]}}
+  - {id: workshop-service-path, at: [103.8, 64.15, -68.8], rotate-deg: [0, 73, 0], solid: {kind: box, finish: concrete, size: [14.6, 4.8, 2.9]}}
+  - {id: workshop-turn, at: [105.9, 64.04, -75.1], rotate-deg: [0, 0, 0], solid: {kind: box, finish: concrete, size: [3.1, 5, 3.2]}}
+  - {id: workshop-door-way, at: [108.3, 63.86, -77.1], rotate-deg: [0, 31, 0], solid: {kind: box, finish: concrete, size: [7.5, 5.4, 2.8]}}
+  - {id: workshop-door-stoop, at: [110.6, 64.05, -80.3], rotate-deg: [0, -13, 0], solid: {kind: box, finish: concrete, size: [3.5, 5.5, 2.8]}}

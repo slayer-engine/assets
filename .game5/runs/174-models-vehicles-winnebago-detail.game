@@ -1,0 +1,1 @@
+models-vehicles-winnebago-detail . :: sh tools/assess.sh models/vehicles/winnebago-detail.yaml

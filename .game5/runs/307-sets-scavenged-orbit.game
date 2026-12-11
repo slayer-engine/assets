@@ -1,0 +1,1 @@
+sets-scavenged-orbit . :: sh tools/assess.sh sets/scavenged-orbit.yaml

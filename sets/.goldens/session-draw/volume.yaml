@@ -1,0 +1,38 @@
+# Finite cloudy gas lit from the side. The foreground occluder crosses the gas.
+scene:
+  name: participating medium fixture
+  film: {width: 96, height: 64, rays: 2, wide: 44, exposure: 1.5}
+  cameras:
+    front: {location: {at: [0, -7, 1.6]}, orientation: {look_at: [0, 0, 1.5]}}
+  world:
+    unit: 1
+    sky:
+      horizon: {srgb_linear: [0.065, 0.085, 0.13]}
+      zenith: {srgb_linear: [0.033, 0.052, 0.09]}
+      ground: {srgb_linear: [0.04, 0.035, 0.03]}
+      source: eye
+    materials:
+      clay: {colour: {srgb_linear: [0.21, 0.11, 0.09]}, source: eye}
+    boxes:
+      occluder: {material: clay, middle: [0.48, -0.9, 0.9], size: [0.40, 0.6, 1.8], source: eye}
+    wisps:
+      cloud:
+        colour: {srgb_linear: [0.72, 0.77, 0.81]}
+        middle: [-0.35, 0, 1.65]
+        radius: 1.58
+        thick: 0.45
+        seed: 17
+        scale: 0.35
+        amount: 0.5
+        source: eye
+    spots:
+      key:
+        at: [-3, -1, 2.6]
+        aim: [1, 0.35, -0.35]
+        cone: 32
+        soft: 5
+        temperature: 3600
+        strength: 18
+        source: eye
+    floods:
+      fill: {colour: {srgb_linear: [0.19, 0.23, 0.38]}, strength: 1, source: eye}

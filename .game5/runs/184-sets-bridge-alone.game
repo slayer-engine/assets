@@ -1,0 +1,1 @@
+sets-bridge-alone . :: sh tools/assess.sh sets/bridge-alone.yaml

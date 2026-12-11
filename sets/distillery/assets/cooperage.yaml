@@ -1,0 +1,24 @@
+# 0.1 m voxels. The barrel workshop has a black timber upper storey,
+# a low pitched slate roof and double doors on its south gable.
+dims: [86, 134, 66]
+keep: grounded
+palette:
+  1: [37, 34, 31]
+  2: [53, 55, 60]
+  3: [179, 168, 141]
+  4: [84, 81, 74]
+  5: [59, 45, 32]
+  6: [48, 65, 70]
+ops:
+  - fill: {box: {min: [3, 3, 0], max: [83, 131, 12]}, paint: 4}
+  - fill: {box: {min: [3, 3, 12], max: [83, 131, 64]}, paint: 1}
+  - fill: {box: {min: [0, 0, 46], max: [86, 134, 66]}, paint: 2}
+  - carve: {ellipsoid: {centre: [-371391, 67, 928523], radii: [1000000, 1000000, 1000000]}}
+  - carve: {ellipsoid: {centre: [371477, 67, 928523], radii: [1000000, 1000000, 1000000]}}
+  - fill: {box: {min: [23, 2, 12], max: [63, 4, 42]}, paint: 3}
+  - fill: {box: {min: [25, 1, 12], max: [61, 3, 40]}, paint: 5}
+  - fill: {box: {min: [42, 0, 12], max: [44, 2, 40]}, paint: 1}
+  - fill: {box: {min: [2, 19, 24], max: [4, 49, 39]}, paint: 3}
+  - fill: {box: {min: [1, 21, 26], max: [3, 47, 37]}, paint: 6}
+  - fill: {box: {min: [2, 85, 24], max: [4, 115, 39]}, paint: 3}
+  - fill: {box: {min: [1, 87, 26], max: [3, 113, 37]}, paint: 6}
